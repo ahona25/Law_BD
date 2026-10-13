@@ -5548,1913 +5548,3443 @@
 - [5548] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
 - [5549] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
 - [5550] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5551] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5552] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5553] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5554] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5555] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5556] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5557] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5558] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5559] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5560] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5561] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5562] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5563] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5564] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5565] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5566] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5567] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5568] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5569] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5570] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5571] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5572] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5573] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5574] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5575] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5576] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5577] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5578] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5579] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5580] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5581] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5582] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5583] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5584] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5585] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5586] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5587] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5588] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5589] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5590] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5591] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5592] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5593] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5594] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5595] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5596] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5597] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5598] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5599] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5600] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5601] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5602] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5603] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5604] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5605] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5606] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5607] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5608] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5609] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5610] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5611] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5612] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5613] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5614] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5615] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5616] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5617] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5618] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5619] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5620] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5621] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5622] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5623] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5624] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5625] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5626] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5627] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5628] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5629] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5630] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5631] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5632] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5633] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5634] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5635] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5636] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5637] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5638] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5639] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5640] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5641] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5642] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5643] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5644] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5645] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5646] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5647] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5648] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5649] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5650] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5651] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5652] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5653] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5654] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5655] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5656] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5657] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5658] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5659] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5660] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5661] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5662] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5663] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5664] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5665] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5666] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5667] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5668] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5669] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5670] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5671] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5672] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5673] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5674] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5675] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5676] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5677] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5678] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5679] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5680] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5681] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5682] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5683] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5684] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5685] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5686] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5687] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5688] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5689] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5690] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5691] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5692] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5693] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5694] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5695] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5696] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5697] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5698] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5699] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5700] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5701] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5702] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5703] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5704] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5705] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5706] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5707] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5708] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5709] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5710] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5711] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5712] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5713] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5714] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5715] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5716] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5717] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5718] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5719] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5720] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5721] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5722] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5723] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5724] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5725] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5726] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5727] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5728] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5729] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5730] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5731] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5732] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5733] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5734] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5735] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5736] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5737] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5738] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5739] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5740] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5741] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5742] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5743] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5744] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5745] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5746] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5747] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5748] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5749] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5750] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5751] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5752] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5753] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5754] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5755] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5756] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5757] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5758] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5759] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5760] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5761] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5762] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5763] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5764] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5765] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5766] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5767] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5768] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5769] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5770] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5771] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5772] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5773] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5774] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5775] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5776] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5777] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5778] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5779] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5780] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5781] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5782] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5783] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5784] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5785] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5786] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5787] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5788] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5789] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5790] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5791] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5792] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5793] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5794] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5795] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5796] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5797] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5798] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5799] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5800] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5801] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5802] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5803] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5804] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5805] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5806] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5807] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5808] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5809] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5810] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5811] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5812] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5813] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5814] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5815] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5816] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5817] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5818] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5819] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5820] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5821] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5822] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5823] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5824] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5825] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5826] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5827] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5828] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5829] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5830] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5831] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5832] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5833] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5834] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5835] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5836] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5837] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5838] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5839] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5840] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5841] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5842] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5843] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5844] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5845] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5846] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5847] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5848] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5849] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5850] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5851] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5852] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5853] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5854] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5855] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5856] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5857] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5858] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5859] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5860] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5861] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5862] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5863] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5864] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5865] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5866] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5867] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5868] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5869] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5870] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5871] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5872] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5873] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5874] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5875] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5876] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5877] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5878] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5879] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5880] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5881] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5882] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5883] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5884] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5885] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5886] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5887] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5888] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5889] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5890] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5891] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5892] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5893] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5894] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5895] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5896] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5897] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5898] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5899] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5900] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5901] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5902] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5903] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5904] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5905] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5906] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5907] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5908] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5909] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5910] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5911] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5912] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5913] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5914] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5915] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5916] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5917] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5918] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5919] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5920] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5921] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5922] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5923] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5924] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5925] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5926] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5927] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5928] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5929] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5930] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5931] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5932] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5933] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5934] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5935] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5936] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5937] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5938] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5939] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5940] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5941] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5942] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5943] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5944] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5945] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5946] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5947] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5948] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5949] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5950] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5951] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5952] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5953] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5954] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5955] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5956] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5957] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5958] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5959] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5960] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5961] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5962] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5963] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5964] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5965] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5966] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5967] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5968] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5969] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [5970] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [5971] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [5972] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [5973] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [5974] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [5975] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [5976] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [5977] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [5978] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [5979] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [5980] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [5981] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [5982] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [5983] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [5984] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [5985] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [5986] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [5987] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [5988] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [5989] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [5990] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [5991] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [5992] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [5993] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [5994] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [5995] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [5996] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [5997] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [5998] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [5999] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6000] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6001] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6002] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6003] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6004] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6005] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6006] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6007] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6008] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6009] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6010] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6011] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6012] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6013] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6014] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6015] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6016] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6017] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6018] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6019] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6020] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6021] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6022] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6023] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6024] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6025] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6026] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6027] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6028] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6029] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6030] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6031] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6032] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6033] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6034] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6035] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6036] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6037] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6038] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6039] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6040] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6041] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6042] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6043] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6044] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6045] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6046] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6047] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6048] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6049] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6050] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6051] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6052] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6053] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6054] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6055] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6056] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6057] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6058] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6059] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6060] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6061] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6062] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6063] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6064] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6065] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6066] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6067] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6068] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6069] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6070] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6071] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6072] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6073] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6074] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6075] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6076] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6077] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6078] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6079] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6080] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6081] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6082] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6083] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6084] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6085] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6086] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6087] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6088] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6089] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6090] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6091] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6092] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6093] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6094] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6095] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6096] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6097] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6098] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6099] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6100] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6101] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6102] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6103] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6104] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6105] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6106] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6107] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6108] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6109] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6110] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6111] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6112] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6113] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6114] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6115] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6116] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6117] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6118] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6119] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6120] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6121] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6122] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6123] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6124] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6125] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6126] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6127] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6128] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6129] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6130] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6131] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6132] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6133] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6134] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6135] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6136] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6137] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6138] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6139] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6140] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6141] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6142] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6143] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6144] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6145] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6146] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6147] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6148] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6149] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6150] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6151] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6152] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6153] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6154] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6155] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6156] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6157] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6158] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6159] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6160] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6161] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6162] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6163] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6164] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6165] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6166] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6167] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6168] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6169] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6170] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6171] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6172] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6173] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6174] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6175] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6176] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6177] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6178] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6179] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6180] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6181] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6182] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6183] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6184] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6185] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6186] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6187] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6188] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6189] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6190] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6191] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6192] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6193] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6194] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6195] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6196] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6197] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6198] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6199] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6200] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6201] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6202] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6203] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6204] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6205] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6206] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6207] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6208] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6209] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6210] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6211] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6212] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6213] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6214] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6215] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6216] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6217] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6218] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6219] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6220] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6221] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6222] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6223] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6224] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6225] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6226] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6227] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6228] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6229] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6230] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6231] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6232] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6233] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6234] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6235] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6236] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6237] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6238] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6239] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6240] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6241] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6242] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6243] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6244] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6245] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6246] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6247] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6248] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6249] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6250] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6251] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6252] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6253] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6254] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6255] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6256] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6257] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6258] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6259] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6260] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6261] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6262] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6263] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6264] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6265] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6266] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6267] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6268] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6269] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6270] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6271] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6272] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6273] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6274] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6275] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6276] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6277] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6278] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6279] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6280] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6281] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6282] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6283] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6284] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6285] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6286] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6287] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6288] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6289] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6290] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6291] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6292] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6293] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6294] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6295] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6296] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6297] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6298] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6299] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6300] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6301] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6302] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6303] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6304] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6305] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6306] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6307] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6308] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6309] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6310] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6311] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6312] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6313] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6314] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6315] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6316] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6317] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6318] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6319] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6320] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6321] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6322] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6323] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6324] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6325] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6326] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6327] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6328] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6329] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6330] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6331] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6332] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6333] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6334] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6335] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6336] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6337] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6338] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6339] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6340] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6341] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6342] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6343] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6344] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6345] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6346] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6347] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6348] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6349] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6350] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6351] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6352] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6353] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6354] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6355] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6356] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6357] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6358] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6359] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6360] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6361] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6362] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6363] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6364] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6365] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6366] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6367] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6368] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6369] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6370] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6371] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6372] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6373] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6374] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6375] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6376] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6377] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6378] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6379] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6380] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6381] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6382] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6383] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6384] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6385] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6386] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6387] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6388] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6389] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6390] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6391] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6392] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6393] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6394] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6395] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6396] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6397] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6398] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6399] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6400] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6401] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6402] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6403] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6404] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6405] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6406] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6407] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6408] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6409] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6410] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6411] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6412] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6413] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6414] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6415] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6416] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6417] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6418] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6419] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6420] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6421] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6422] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6423] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6424] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6425] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6426] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6427] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6428] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6429] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6430] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6431] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6432] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6433] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6434] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6435] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6436] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6437] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6438] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6439] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6440] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6441] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6442] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6443] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6444] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6445] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6446] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6447] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6448] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6449] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6450] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6451] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6452] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6453] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6454] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6455] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6456] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6457] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6458] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6459] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6460] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6461] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6462] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6463] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6464] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6465] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6466] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6467] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6468] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6469] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6470] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6471] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6472] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6473] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6474] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6475] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6476] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6477] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6478] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6479] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6480] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6481] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6482] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6483] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6484] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6485] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6486] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6487] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6488] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6489] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6490] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6491] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6492] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6493] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6494] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6495] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6496] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6497] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6498] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6499] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6500] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6501] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6502] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6503] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6504] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6505] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6506] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6507] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6508] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6509] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6510] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6511] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6512] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6513] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6514] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6515] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6516] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6517] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6518] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6519] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6520] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6521] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6522] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6523] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6524] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6525] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6526] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6527] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6528] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6529] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6530] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6531] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6532] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6533] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6534] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6535] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6536] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6537] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6538] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6539] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6540] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6541] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6542] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6543] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6544] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6545] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6546] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6547] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6548] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6549] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6550] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6551] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6552] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6553] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6554] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6555] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6556] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6557] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6558] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6559] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6560] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6561] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6562] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6563] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6564] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6565] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6566] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6567] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6568] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6569] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6570] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6571] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6572] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6573] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6574] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6575] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6576] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6577] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6578] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6579] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6580] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6581] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6582] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6583] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6584] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6585] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6586] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6587] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6588] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6589] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6590] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6591] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6592] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6593] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6594] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6595] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6596] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6597] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6598] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6599] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6600] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6601] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6602] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6603] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6604] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6605] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6606] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6607] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6608] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6609] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6610] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6611] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6612] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6613] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6614] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6615] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6616] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6617] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6618] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6619] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6620] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6621] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6622] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6623] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6624] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6625] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6626] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6627] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6628] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6629] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6630] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6631] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6632] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6633] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6634] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6635] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6636] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6637] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6638] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6639] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6640] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6641] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6642] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6643] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6644] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6645] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6646] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6647] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6648] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6649] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6650] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6651] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6652] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6653] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6654] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6655] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6656] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6657] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6658] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6659] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6660] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6661] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6662] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6663] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6664] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6665] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6666] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6667] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6668] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6669] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6670] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6671] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6672] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6673] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6674] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6675] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6676] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6677] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6678] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6679] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6680] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6681] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6682] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6683] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6684] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6685] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6686] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6687] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6688] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6689] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6690] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6691] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6692] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6693] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6694] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6695] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6696] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6697] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6698] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6699] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6700] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6701] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6702] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6703] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6704] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6705] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6706] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6707] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6708] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6709] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6710] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6711] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6712] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6713] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6714] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6715] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6716] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6717] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6718] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6719] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6720] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6721] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6722] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6723] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6724] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6725] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6726] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6727] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6728] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6729] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6730] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6731] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6732] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6733] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6734] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6735] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6736] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6737] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6738] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6739] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6740] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6741] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6742] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6743] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6744] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6745] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6746] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6747] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6748] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6749] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6750] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6751] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6752] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6753] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6754] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6755] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6756] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6757] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6758] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6759] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6760] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6761] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6762] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6763] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6764] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6765] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6766] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6767] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6768] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6769] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6770] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6771] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6772] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6773] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6774] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6775] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6776] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6777] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6778] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6779] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6780] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6781] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6782] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6783] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6784] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6785] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6786] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6787] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6788] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6789] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6790] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6791] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6792] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6793] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6794] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6795] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6796] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6797] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6798] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6799] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6800] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6801] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6802] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6803] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6804] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6805] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6806] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6807] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6808] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6809] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6810] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6811] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6812] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6813] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6814] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6815] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6816] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6817] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6818] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6819] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6820] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6821] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6822] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6823] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6824] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6825] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6826] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6827] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6828] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6829] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6830] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6831] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6832] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6833] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6834] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6835] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6836] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6837] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6838] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6839] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6840] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6841] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6842] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6843] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6844] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6845] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6846] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6847] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6848] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6849] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6850] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6851] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6852] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6853] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6854] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6855] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6856] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6857] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6858] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6859] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6860] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6861] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6862] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6863] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6864] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6865] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6866] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6867] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6868] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6869] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6870] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6871] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6872] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6873] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6874] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6875] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6876] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6877] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6878] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6879] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6880] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6881] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6882] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6883] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6884] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6885] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6886] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6887] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6888] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6889] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6890] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6891] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6892] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6893] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6894] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6895] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6896] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6897] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6898] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6899] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6900] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6901] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6902] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6903] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6904] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6905] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6906] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6907] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6908] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6909] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6910] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6911] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6912] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6913] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6914] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6915] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6916] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6917] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6918] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6919] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6920] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6921] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6922] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6923] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6924] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6925] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6926] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6927] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6928] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6929] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6930] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6931] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6932] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6933] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6934] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6935] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6936] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6937] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6938] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6939] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6940] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6941] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6942] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6943] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6944] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6945] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6946] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6947] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6948] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6949] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6950] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6951] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6952] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6953] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6954] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6955] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6956] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6957] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6958] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6959] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6960] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6961] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6962] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6963] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6964] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6965] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6966] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6967] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6968] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6969] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [6970] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [6971] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [6972] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [6973] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [6974] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [6975] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [6976] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [6977] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [6978] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [6979] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [6980] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [6981] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [6982] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [6983] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [6984] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [6985] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [6986] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [6987] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [6988] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [6989] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [6990] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [6991] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [6992] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [6993] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [6994] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [6995] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [6996] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [6997] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [6998] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [6999] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7000] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7001] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7002] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7003] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7004] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7005] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7006] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7007] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7008] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7009] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7010] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7011] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7012] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7013] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7014] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7015] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7016] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7017] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7018] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7019] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7020] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7021] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7022] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7023] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7024] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7025] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7026] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7027] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7028] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7029] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7030] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7031] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7032] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7033] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7034] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7035] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7036] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7037] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7038] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7039] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7040] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7041] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7042] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7043] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7044] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7045] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7046] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7047] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7048] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7049] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7050] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7051] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7052] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7053] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7054] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7055] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7056] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7057] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7058] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7059] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7060] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7061] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7062] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7063] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7064] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7065] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7066] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7067] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7068] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7069] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7070] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7071] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7072] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7073] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7074] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7075] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7076] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7077] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7078] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7079] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7080] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7081] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7082] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7083] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7084] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7085] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7086] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7087] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7088] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7089] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7090] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7091] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7092] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7093] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7094] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7095] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7096] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7097] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7098] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7099] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7100] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7101] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7102] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7103] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7104] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7105] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7106] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7107] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7108] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7109] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7110] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7111] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7112] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7113] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7114] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7115] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7116] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7117] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7118] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7119] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7120] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7121] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7122] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7123] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7124] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7125] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7126] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7127] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7128] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7129] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7130] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7131] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7132] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7133] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7134] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7135] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7136] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7137] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7138] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7139] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7140] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7141] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7142] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7143] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7144] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7145] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7146] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7147] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7148] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7149] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7150] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7151] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7152] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7153] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7154] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7155] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7156] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7157] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7158] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7159] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7160] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7161] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7162] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7163] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7164] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7165] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7166] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7167] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7168] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7169] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7170] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7171] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7172] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7173] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7174] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7175] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7176] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7177] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7178] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7179] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7180] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7181] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7182] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7183] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7184] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7185] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7186] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7187] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7188] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7189] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7190] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7191] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7192] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7193] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7194] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7195] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7196] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7197] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7198] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7199] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7200] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7201] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7202] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7203] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7204] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7205] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7206] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7207] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7208] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7209] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7210] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7211] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7212] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7213] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7214] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7215] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7216] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7217] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7218] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7219] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7220] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7221] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7222] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7223] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7224] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7225] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7226] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7227] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7228] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7229] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7230] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7231] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7232] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7233] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7234] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7235] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7236] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7237] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7238] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7239] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7240] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7241] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7242] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7243] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7244] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7245] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7246] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7247] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7248] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7249] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7250] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7251] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7252] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7253] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7254] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7255] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7256] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7257] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7258] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7259] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7260] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7261] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7262] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7263] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7264] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7265] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7266] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7267] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7268] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7269] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7270] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7271] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7272] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7273] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7274] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7275] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7276] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7277] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7278] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7279] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7280] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7281] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7282] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7283] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7284] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7285] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7286] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7287] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7288] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7289] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7290] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7291] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7292] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7293] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7294] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7295] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7296] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7297] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7298] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7299] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7300] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7301] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7302] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7303] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7304] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7305] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7306] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7307] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7308] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7309] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7310] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7311] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7312] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7313] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7314] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7315] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7316] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7317] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7318] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7319] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7320] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7321] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7322] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7323] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7324] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7325] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7326] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7327] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7328] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7329] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7330] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7331] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7332] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7333] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7334] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7335] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7336] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7337] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7338] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7339] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7340] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7341] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7342] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7343] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7344] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7345] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7346] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7347] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7348] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7349] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7350] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7351] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7352] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7353] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7354] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7355] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7356] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7357] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7358] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7359] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7360] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7361] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7362] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7363] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7364] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7365] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7366] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7367] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7368] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7369] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7370] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7371] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7372] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7373] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7374] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7375] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7376] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7377] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7378] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7379] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7380] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7381] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7382] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7383] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7384] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7385] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7386] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7387] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7388] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7389] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7390] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7391] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7392] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7393] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7394] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7395] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7396] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7397] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7398] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7399] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7400] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7401] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7402] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7403] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7404] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7405] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7406] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7407] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7408] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7409] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7410] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7411] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7412] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7413] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7414] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7415] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7416] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7417] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7418] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7419] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7420] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7421] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7422] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7423] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7424] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7425] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7426] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7427] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7428] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7429] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7430] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
-- [7431] (Rev 3) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
-- [7432] (Rev 3) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
-- [7433] (Rev 3) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
-- [7434] (Rev 3) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
-- [7435] (Rev 3) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
-- [7436] (Rev 3) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
-- [7437] (Rev 3) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
-- [7438] (Rev 3) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
-- [7439] (Rev 3) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
-- [7440] (Rev 3) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
-- [7441] (Rev 3) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
-- [7442] (Rev 3) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
-- [7443] (Rev 3) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
-- [7444] (Rev 3) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
-- [7445] (Rev 3) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
-- [7446] (Rev 3) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
-- [7447] (Rev 3) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
-- [7448] (Rev 3) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
-- [7449] (Rev 3) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
-- [7450] (Rev 3) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
-- [7451] (Rev 3) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
-- [7452] (Rev 3) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
-- [7453] (Rev 3) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
-- [7454] (Rev 3) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
-- [7455] (Rev 3) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
-- [7456] (Rev 3) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
-- [7457] (Rev 3) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
-- [7458] (Rev 3) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
-- [7459] (Rev 3) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
-- [7460] (Rev 3) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5551] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5552] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5553] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5554] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5555] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5556] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5557] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5558] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5559] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5560] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5561] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5562] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5563] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5564] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5565] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5566] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5567] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5568] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5569] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5570] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5571] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5572] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5573] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5574] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5575] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5576] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5577] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5578] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5579] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5580] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5581] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5582] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5583] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5584] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5585] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5586] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5587] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5588] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5589] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5590] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5591] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5592] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5593] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5594] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5595] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5596] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5597] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5598] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5599] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5600] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5601] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5602] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5603] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5604] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5605] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5606] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5607] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5608] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5609] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5610] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5611] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5612] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5613] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5614] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5615] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5616] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5617] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5618] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5619] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5620] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5621] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5622] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5623] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5624] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5625] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5626] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5627] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5628] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5629] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5630] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5631] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5632] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5633] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5634] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5635] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5636] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5637] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5638] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5639] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5640] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5641] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5642] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5643] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5644] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5645] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5646] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5647] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5648] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5649] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5650] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5651] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5652] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5653] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5654] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5655] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5656] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5657] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5658] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5659] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5660] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5661] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5662] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5663] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5664] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5665] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5666] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5667] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5668] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5669] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5670] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5671] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5672] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5673] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5674] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5675] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5676] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5677] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5678] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5679] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5680] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5681] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5682] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5683] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5684] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5685] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5686] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5687] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5688] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5689] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5690] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5691] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5692] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5693] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5694] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5695] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5696] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5697] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5698] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5699] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5700] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5701] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5702] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5703] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5704] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5705] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5706] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5707] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5708] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5709] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5710] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5711] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5712] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5713] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5714] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5715] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5716] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5717] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5718] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5719] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5720] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5721] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5722] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5723] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5724] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5725] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5726] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5727] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5728] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5729] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5730] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5731] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5732] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5733] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5734] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5735] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5736] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5737] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5738] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5739] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5740] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5741] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5742] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5743] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5744] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5745] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5746] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5747] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5748] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5749] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5750] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5751] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5752] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5753] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5754] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5755] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5756] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5757] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5758] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5759] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5760] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5761] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5762] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5763] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5764] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5765] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5766] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5767] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5768] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5769] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5770] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5771] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5772] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5773] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5774] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5775] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5776] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5777] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5778] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5779] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5780] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5781] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5782] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5783] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5784] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5785] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5786] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5787] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5788] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5789] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5790] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5791] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5792] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5793] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5794] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5795] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5796] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5797] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5798] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5799] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5800] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5801] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5802] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5803] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5804] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5805] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5806] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5807] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5808] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5809] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5810] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5811] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5812] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5813] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5814] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5815] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5816] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5817] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5818] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5819] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5820] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5821] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5822] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5823] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5824] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5825] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5826] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5827] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5828] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5829] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5830] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5831] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5832] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5833] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5834] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5835] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5836] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5837] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5838] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5839] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5840] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5841] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5842] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5843] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5844] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5845] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5846] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5847] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5848] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5849] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5850] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5851] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5852] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5853] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5854] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5855] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5856] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5857] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5858] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5859] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5860] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5861] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5862] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5863] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5864] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5865] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5866] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5867] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5868] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5869] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5870] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5871] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5872] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5873] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5874] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5875] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5876] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5877] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5878] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5879] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5880] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5881] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5882] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5883] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5884] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5885] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5886] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5887] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5888] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5889] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5890] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5891] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5892] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5893] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5894] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5895] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5896] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5897] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5898] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5899] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5900] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5901] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5902] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5903] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5904] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5905] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5906] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5907] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5908] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5909] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5910] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5911] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5912] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5913] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5914] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5915] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5916] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5917] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5918] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5919] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5920] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5921] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5922] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5923] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5924] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5925] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5926] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5927] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5928] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5929] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5930] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5931] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5932] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5933] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5934] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5935] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5936] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5937] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5938] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5939] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5940] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5941] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5942] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5943] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5944] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5945] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5946] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5947] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5948] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5949] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5950] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5951] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5952] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5953] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5954] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5955] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5956] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5957] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5958] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5959] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5960] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5961] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5962] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5963] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5964] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5965] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5966] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5967] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5968] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5969] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [5970] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [5971] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [5972] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [5973] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [5974] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [5975] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [5976] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [5977] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [5978] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [5979] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [5980] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [5981] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [5982] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [5983] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [5984] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [5985] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [5986] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [5987] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [5988] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [5989] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [5990] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [5991] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [5992] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [5993] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [5994] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [5995] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [5996] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [5997] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [5998] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [5999] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6000] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6001] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6002] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6003] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6004] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6005] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6006] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6007] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6008] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6009] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6010] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6011] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6012] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6013] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6014] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6015] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6016] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6017] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6018] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6019] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6020] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6021] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6022] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6023] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6024] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6025] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6026] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6027] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6028] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6029] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6030] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6031] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6032] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6033] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6034] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6035] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6036] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6037] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6038] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6039] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6040] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6041] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6042] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6043] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6044] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6045] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6046] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6047] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6048] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6049] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6050] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6051] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6052] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6053] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6054] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6055] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6056] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6057] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6058] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6059] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6060] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6061] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6062] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6063] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6064] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6065] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6066] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6067] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6068] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6069] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6070] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6071] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6072] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6073] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6074] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6075] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6076] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6077] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6078] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6079] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6080] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6081] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6082] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6083] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6084] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6085] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6086] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6087] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6088] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6089] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6090] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6091] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6092] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6093] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6094] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6095] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6096] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6097] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6098] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6099] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6100] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6101] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6102] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6103] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6104] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6105] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6106] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6107] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6108] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6109] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6110] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6111] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6112] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6113] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6114] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6115] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6116] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6117] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6118] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6119] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6120] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6121] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6122] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6123] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6124] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6125] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6126] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6127] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6128] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6129] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6130] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6131] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6132] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6133] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6134] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6135] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6136] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6137] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6138] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6139] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6140] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6141] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6142] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6143] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6144] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6145] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6146] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6147] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6148] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6149] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6150] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6151] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6152] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6153] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6154] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6155] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6156] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6157] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6158] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6159] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6160] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6161] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6162] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6163] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6164] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6165] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6166] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6167] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6168] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6169] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6170] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6171] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6172] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6173] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6174] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6175] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6176] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6177] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6178] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6179] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6180] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6181] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6182] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6183] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6184] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6185] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6186] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6187] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6188] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6189] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6190] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6191] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6192] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6193] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6194] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6195] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6196] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6197] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6198] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6199] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6200] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6201] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6202] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6203] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6204] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6205] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6206] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6207] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6208] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6209] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6210] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6211] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6212] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6213] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6214] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6215] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6216] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6217] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6218] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6219] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6220] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6221] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6222] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6223] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6224] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6225] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6226] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6227] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6228] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6229] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6230] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6231] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6232] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6233] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6234] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6235] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6236] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6237] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6238] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6239] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6240] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6241] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6242] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6243] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6244] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6245] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6246] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6247] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6248] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6249] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6250] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6251] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6252] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6253] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6254] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6255] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6256] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6257] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6258] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6259] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6260] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6261] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6262] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6263] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6264] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6265] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6266] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6267] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6268] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6269] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6270] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6271] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6272] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6273] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6274] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6275] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6276] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6277] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6278] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6279] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6280] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6281] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6282] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6283] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6284] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6285] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6286] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6287] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6288] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6289] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6290] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6291] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6292] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6293] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6294] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6295] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6296] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6297] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6298] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6299] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6300] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6301] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6302] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6303] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6304] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6305] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6306] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6307] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6308] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6309] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6310] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6311] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6312] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6313] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6314] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6315] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6316] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6317] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6318] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6319] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6320] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6321] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6322] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6323] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6324] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6325] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6326] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6327] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6328] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6329] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6330] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6331] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6332] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6333] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6334] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6335] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6336] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6337] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6338] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6339] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6340] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6341] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6342] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6343] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6344] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6345] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6346] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6347] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6348] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6349] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6350] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6351] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6352] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6353] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6354] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6355] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6356] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6357] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6358] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6359] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6360] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6361] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6362] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6363] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6364] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6365] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6366] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6367] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6368] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6369] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6370] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6371] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6372] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6373] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6374] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6375] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6376] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6377] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6378] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6379] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6380] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6381] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6382] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6383] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6384] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6385] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6386] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6387] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6388] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6389] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6390] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6391] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6392] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6393] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6394] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6395] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6396] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6397] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6398] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6399] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6400] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6401] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6402] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6403] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6404] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6405] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6406] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6407] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6408] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6409] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6410] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6411] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6412] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6413] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6414] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6415] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6416] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6417] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6418] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6419] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6420] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6421] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6422] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6423] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6424] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6425] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6426] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6427] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6428] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6429] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6430] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6431] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6432] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6433] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6434] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6435] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6436] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6437] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6438] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6439] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6440] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6441] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6442] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6443] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6444] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6445] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6446] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6447] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6448] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6449] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6450] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6451] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6452] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6453] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6454] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6455] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6456] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6457] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6458] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6459] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6460] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6461] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6462] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6463] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6464] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6465] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6466] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6467] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6468] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6469] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6470] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6471] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6472] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6473] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6474] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6475] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6476] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6477] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6478] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6479] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6480] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6481] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6482] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6483] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6484] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6485] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6486] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6487] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6488] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6489] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6490] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6491] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6492] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6493] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6494] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6495] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6496] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6497] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6498] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6499] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6500] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6501] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6502] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6503] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6504] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6505] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6506] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6507] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6508] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6509] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6510] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6511] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6512] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6513] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6514] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6515] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6516] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6517] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6518] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6519] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6520] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6521] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6522] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6523] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6524] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6525] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6526] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6527] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6528] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6529] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6530] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6531] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6532] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6533] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6534] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6535] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6536] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6537] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6538] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6539] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6540] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6541] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6542] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6543] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6544] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6545] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6546] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6547] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6548] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6549] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6550] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6551] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6552] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6553] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6554] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6555] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6556] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6557] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6558] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6559] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6560] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6561] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6562] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6563] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6564] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6565] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6566] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6567] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6568] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6569] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6570] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6571] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6572] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6573] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6574] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6575] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6576] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6577] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6578] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6579] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6580] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6581] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6582] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6583] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6584] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6585] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6586] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6587] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6588] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6589] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6590] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6591] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6592] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6593] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6594] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6595] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6596] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6597] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6598] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6599] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6600] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6601] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6602] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6603] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6604] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6605] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6606] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6607] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6608] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6609] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6610] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6611] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6612] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6613] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6614] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6615] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6616] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6617] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6618] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6619] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6620] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6621] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6622] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6623] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6624] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6625] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6626] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6627] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6628] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6629] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6630] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6631] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6632] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6633] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6634] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6635] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6636] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6637] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6638] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6639] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6640] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6641] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6642] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6643] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6644] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6645] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6646] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6647] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6648] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6649] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6650] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6651] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6652] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6653] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6654] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6655] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6656] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6657] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6658] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6659] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6660] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6661] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6662] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6663] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6664] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6665] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6666] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6667] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6668] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6669] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6670] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6671] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6672] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6673] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6674] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6675] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6676] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6677] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6678] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6679] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6680] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6681] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6682] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6683] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6684] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6685] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6686] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6687] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6688] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6689] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6690] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6691] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6692] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6693] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6694] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6695] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6696] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6697] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6698] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6699] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6700] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6701] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6702] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6703] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6704] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6705] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6706] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6707] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6708] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6709] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6710] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6711] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6712] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6713] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6714] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6715] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6716] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6717] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6718] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6719] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6720] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6721] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6722] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6723] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6724] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6725] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6726] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6727] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6728] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6729] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6730] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6731] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6732] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6733] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6734] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6735] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6736] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6737] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6738] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6739] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6740] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6741] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6742] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6743] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6744] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6745] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6746] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6747] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6748] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6749] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6750] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6751] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6752] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6753] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6754] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6755] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6756] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6757] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6758] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6759] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6760] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6761] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6762] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6763] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6764] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6765] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6766] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6767] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6768] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6769] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6770] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6771] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6772] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6773] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6774] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6775] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6776] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6777] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6778] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6779] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6780] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6781] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6782] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6783] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6784] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6785] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6786] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6787] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6788] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6789] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6790] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6791] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6792] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6793] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6794] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6795] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6796] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6797] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6798] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6799] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6800] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6801] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6802] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6803] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6804] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6805] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6806] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6807] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6808] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6809] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6810] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6811] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6812] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6813] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6814] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6815] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6816] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6817] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6818] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6819] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6820] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6821] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6822] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6823] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6824] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6825] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6826] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6827] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6828] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6829] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6830] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6831] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6832] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6833] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6834] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6835] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6836] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6837] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6838] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6839] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6840] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6841] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6842] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6843] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6844] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6845] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6846] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6847] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6848] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6849] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6850] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6851] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6852] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6853] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6854] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6855] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6856] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6857] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6858] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6859] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6860] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6861] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6862] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6863] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6864] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6865] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6866] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6867] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6868] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6869] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6870] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6871] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6872] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6873] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6874] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6875] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6876] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6877] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6878] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6879] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6880] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6881] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6882] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6883] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6884] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6885] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6886] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6887] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6888] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6889] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6890] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6891] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6892] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6893] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6894] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6895] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6896] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6897] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6898] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6899] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6900] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6901] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6902] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6903] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6904] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6905] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6906] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6907] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6908] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6909] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6910] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6911] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6912] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6913] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6914] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6915] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6916] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6917] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6918] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6919] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6920] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6921] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6922] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6923] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6924] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6925] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6926] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6927] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6928] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6929] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6930] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6931] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6932] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6933] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6934] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6935] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6936] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6937] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6938] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6939] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6940] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6941] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6942] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6943] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6944] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6945] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6946] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6947] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6948] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6949] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6950] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6951] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6952] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6953] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6954] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6955] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6956] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6957] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6958] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6959] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6960] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6961] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6962] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6963] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6964] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6965] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6966] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6967] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6968] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6969] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [6970] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [6971] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [6972] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [6973] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [6974] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [6975] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [6976] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [6977] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [6978] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [6979] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [6980] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [6981] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [6982] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [6983] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [6984] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [6985] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [6986] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [6987] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [6988] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [6989] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [6990] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [6991] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [6992] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [6993] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [6994] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [6995] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [6996] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [6997] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [6998] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [6999] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7000] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7001] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7002] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7003] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7004] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7005] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7006] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7007] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7008] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7009] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7010] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7011] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7012] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7013] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7014] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7015] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7016] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7017] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7018] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7019] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7020] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7021] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7022] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7023] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7024] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7025] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7026] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7027] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7028] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7029] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7030] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7031] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7032] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7033] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7034] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7035] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7036] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7037] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7038] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7039] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7040] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7041] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7042] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7043] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7044] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7045] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7046] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7047] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7048] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7049] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7050] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7051] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7052] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7053] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7054] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7055] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7056] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7057] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7058] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7059] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7060] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7061] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7062] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7063] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7064] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7065] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7066] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7067] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7068] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7069] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7070] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7071] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7072] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7073] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7074] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7075] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7076] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7077] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7078] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7079] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7080] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7081] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7082] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7083] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7084] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7085] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7086] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7087] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7088] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7089] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7090] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7091] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7092] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7093] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7094] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7095] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7096] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7097] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7098] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7099] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7100] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7101] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7102] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7103] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7104] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7105] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7106] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7107] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7108] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7109] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7110] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7111] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7112] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7113] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7114] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7115] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7116] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7117] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7118] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7119] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7120] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7121] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7122] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7123] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7124] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7125] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7126] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7127] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7128] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7129] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7130] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7131] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7132] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7133] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7134] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7135] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7136] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7137] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7138] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7139] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7140] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7141] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7142] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7143] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7144] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7145] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7146] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7147] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7148] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7149] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7150] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7151] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7152] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7153] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7154] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7155] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7156] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7157] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7158] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7159] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7160] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7161] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7162] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7163] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7164] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7165] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7166] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7167] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7168] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7169] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7170] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7171] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7172] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7173] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7174] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7175] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7176] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7177] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7178] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7179] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7180] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7181] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7182] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7183] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7184] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7185] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7186] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7187] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7188] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7189] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7190] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7191] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7192] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7193] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7194] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7195] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7196] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7197] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7198] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7199] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7200] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7201] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7202] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7203] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7204] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7205] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7206] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7207] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7208] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7209] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7210] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7211] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7212] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7213] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7214] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7215] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7216] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7217] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7218] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7219] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7220] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7221] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7222] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7223] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7224] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7225] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7226] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7227] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7228] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7229] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7230] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7231] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7232] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7233] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7234] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7235] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7236] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7237] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7238] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7239] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7240] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7241] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7242] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7243] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7244] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7245] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7246] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7247] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7248] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7249] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7250] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7251] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7252] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7253] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7254] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7255] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7256] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7257] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7258] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7259] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7260] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7261] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7262] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7263] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7264] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7265] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7266] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7267] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7268] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7269] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7270] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7271] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7272] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7273] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7274] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7275] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7276] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7277] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7278] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7279] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7280] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7281] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7282] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7283] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7284] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7285] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7286] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7287] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7288] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7289] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7290] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7291] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7292] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7293] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7294] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7295] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7296] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7297] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7298] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7299] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7300] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7301] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7302] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7303] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7304] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7305] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7306] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7307] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7308] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7309] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7310] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7311] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7312] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7313] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7314] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7315] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7316] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7317] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7318] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7319] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7320] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7321] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7322] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7323] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7324] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7325] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7326] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7327] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7328] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7329] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7330] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7331] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7332] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7333] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7334] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7335] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7336] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7337] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7338] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7339] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7340] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7341] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7342] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7343] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7344] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7345] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7346] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7347] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7348] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7349] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7350] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7351] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7352] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7353] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7354] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7355] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7356] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7357] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7358] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7359] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7360] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7361] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7362] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7363] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7364] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7365] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7366] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7367] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7368] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7369] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7370] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7371] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7372] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7373] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7374] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7375] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7376] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7377] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7378] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7379] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7380] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7381] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7382] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7383] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7384] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7385] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7386] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7387] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7388] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7389] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7390] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7391] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7392] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7393] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7394] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7395] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7396] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7397] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7398] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7399] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7400] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7401] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7402] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7403] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7404] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7405] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7406] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7407] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7408] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7409] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7410] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7411] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7412] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7413] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7414] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7415] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7416] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7417] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7418] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7419] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7420] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7421] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7422] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7423] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7424] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7425] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7426] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7427] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7428] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7429] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7430] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7431] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7432] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7433] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7434] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7435] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7436] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7437] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7438] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7439] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7440] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7441] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7442] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7443] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7444] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7445] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7446] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7447] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7448] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7449] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7450] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7451] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7452] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7453] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7454] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7455] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7456] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7457] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7458] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7459] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7460] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7461] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7462] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7463] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7464] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7465] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7466] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7467] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7468] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7469] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7470] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7471] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7472] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7473] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7474] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7475] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7476] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7477] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7478] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7479] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7480] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7481] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7482] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7483] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7484] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7485] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7486] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7487] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7488] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7489] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7490] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7491] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7492] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7493] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7494] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7495] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7496] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7497] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7498] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7499] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7500] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7501] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7502] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7503] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7504] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7505] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7506] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7507] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7508] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7509] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7510] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7511] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7512] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7513] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7514] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7515] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7516] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7517] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7518] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7519] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7520] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7521] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7522] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7523] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7524] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7525] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7526] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7527] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7528] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7529] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7530] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7531] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7532] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7533] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7534] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7535] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7536] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7537] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7538] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7539] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7540] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7541] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7542] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7543] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7544] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7545] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7546] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7547] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7548] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7549] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7550] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7551] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7552] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7553] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7554] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7555] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7556] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7557] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7558] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7559] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7560] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7561] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7562] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7563] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7564] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7565] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7566] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7567] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7568] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7569] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7570] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7571] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7572] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7573] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7574] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7575] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7576] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7577] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7578] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7579] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7580] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7581] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7582] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7583] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7584] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7585] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7586] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7587] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7588] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7589] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7590] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7591] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7592] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7593] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7594] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7595] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7596] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7597] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7598] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7599] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7600] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7601] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7602] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7603] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7604] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7605] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7606] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7607] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7608] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7609] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7610] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7611] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7612] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7613] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7614] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7615] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7616] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7617] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7618] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7619] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7620] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7621] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7622] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7623] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7624] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7625] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7626] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7627] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7628] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7629] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7630] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7631] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7632] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7633] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7634] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7635] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7636] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7637] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7638] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7639] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7640] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7641] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7642] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7643] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7644] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7645] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7646] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7647] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7648] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7649] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7650] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7651] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7652] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7653] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7654] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7655] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7656] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7657] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7658] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7659] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7660] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7661] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7662] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7663] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7664] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7665] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7666] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7667] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7668] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7669] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7670] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7671] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7672] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7673] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7674] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7675] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7676] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7677] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7678] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7679] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7680] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7681] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7682] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7683] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7684] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7685] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7686] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7687] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7688] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7689] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7690] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7691] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7692] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7693] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7694] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7695] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7696] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7697] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7698] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7699] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7700] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7701] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7702] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7703] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7704] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7705] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7706] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7707] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7708] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7709] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7710] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7711] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7712] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7713] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7714] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7715] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7716] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7717] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7718] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7719] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7720] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7721] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7722] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7723] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7724] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7725] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7726] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7727] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7728] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7729] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7730] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7731] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7732] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7733] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7734] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7735] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7736] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7737] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7738] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7739] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7740] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7741] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7742] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7743] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7744] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7745] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7746] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7747] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7748] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7749] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7750] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7751] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7752] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7753] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7754] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7755] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7756] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7757] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7758] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7759] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7760] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7761] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7762] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7763] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7764] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7765] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7766] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7767] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7768] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7769] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7770] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7771] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7772] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7773] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7774] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7775] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7776] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7777] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7778] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7779] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7780] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7781] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7782] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7783] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7784] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7785] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7786] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7787] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7788] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7789] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7790] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7791] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7792] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7793] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7794] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7795] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7796] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7797] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7798] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7799] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7800] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7801] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7802] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7803] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7804] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7805] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7806] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7807] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7808] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7809] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7810] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7811] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7812] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7813] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7814] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7815] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7816] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7817] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7818] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7819] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7820] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7821] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7822] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7823] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7824] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7825] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7826] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7827] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7828] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7829] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7830] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7831] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7832] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7833] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7834] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7835] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7836] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7837] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7838] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7839] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7840] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7841] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7842] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7843] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7844] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7845] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7846] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7847] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7848] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7849] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7850] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7851] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7852] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7853] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7854] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7855] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7856] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7857] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7858] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7859] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7860] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7861] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7862] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7863] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7864] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7865] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7866] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7867] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7868] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7869] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7870] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7871] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7872] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7873] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7874] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7875] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7876] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7877] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7878] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7879] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7880] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7881] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7882] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7883] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7884] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7885] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7886] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7887] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7888] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7889] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7890] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7891] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7892] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7893] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7894] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7895] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7896] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7897] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7898] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7899] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7900] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7901] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7902] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7903] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7904] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7905] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7906] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7907] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7908] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7909] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7910] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7911] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7912] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7913] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7914] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7915] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7916] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7917] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7918] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7919] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7920] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7921] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7922] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7923] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7924] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7925] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7926] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7927] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7928] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7929] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7930] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7931] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7932] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7933] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7934] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7935] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7936] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7937] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7938] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7939] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7940] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7941] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7942] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7943] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7944] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7945] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7946] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7947] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7948] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7949] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7950] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7951] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7952] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7953] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7954] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7955] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7956] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7957] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7958] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7959] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7960] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7961] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7962] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7963] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7964] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7965] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7966] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7967] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7968] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7969] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [7970] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [7971] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [7972] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [7973] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [7974] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [7975] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [7976] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [7977] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [7978] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [7979] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [7980] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [7981] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [7982] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [7983] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [7984] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [7985] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [7986] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [7987] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [7988] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [7989] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [7990] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [7991] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [7992] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [7993] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [7994] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [7995] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [7996] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [7997] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [7998] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [7999] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8000] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8001] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8002] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8003] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8004] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8005] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8006] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8007] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8008] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8009] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8010] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8011] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8012] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8013] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8014] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8015] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8016] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8017] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8018] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8019] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8020] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8021] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8022] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8023] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8024] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8025] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8026] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8027] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8028] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8029] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8030] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8031] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8032] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8033] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8034] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8035] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8036] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8037] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8038] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8039] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8040] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8041] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8042] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8043] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8044] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8045] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8046] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8047] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8048] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8049] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8050] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8051] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8052] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8053] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8054] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8055] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8056] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8057] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8058] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8059] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8060] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8061] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8062] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8063] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8064] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8065] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8066] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8067] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8068] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8069] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8070] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8071] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8072] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8073] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8074] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8075] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8076] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8077] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8078] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8079] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8080] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8081] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8082] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8083] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8084] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8085] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8086] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8087] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8088] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8089] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8090] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8091] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8092] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8093] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8094] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8095] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8096] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8097] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8098] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8099] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8100] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8101] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8102] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8103] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8104] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8105] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8106] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8107] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8108] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8109] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8110] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8111] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8112] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8113] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8114] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8115] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8116] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8117] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8118] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8119] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8120] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8121] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8122] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8123] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8124] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8125] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8126] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8127] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8128] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8129] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8130] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8131] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8132] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8133] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8134] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8135] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8136] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8137] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8138] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8139] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8140] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8141] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8142] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8143] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8144] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8145] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8146] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8147] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8148] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8149] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8150] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8151] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8152] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8153] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8154] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8155] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8156] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8157] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8158] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8159] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8160] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8161] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8162] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8163] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8164] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8165] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8166] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8167] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8168] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8169] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8170] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8171] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8172] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8173] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8174] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8175] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8176] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8177] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8178] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8179] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8180] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8181] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8182] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8183] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8184] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8185] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8186] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8187] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8188] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8189] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8190] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8191] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8192] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8193] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8194] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8195] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8196] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8197] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8198] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8199] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8200] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8201] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8202] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8203] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8204] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8205] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8206] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8207] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8208] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8209] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8210] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8211] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8212] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8213] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8214] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8215] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8216] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8217] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8218] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8219] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8220] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8221] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8222] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8223] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8224] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8225] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8226] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8227] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8228] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8229] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8230] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8231] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8232] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8233] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8234] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8235] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8236] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8237] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8238] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8239] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8240] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8241] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8242] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8243] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8244] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8245] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8246] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8247] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8248] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8249] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8250] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8251] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8252] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8253] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8254] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8255] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8256] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8257] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8258] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8259] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8260] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8261] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8262] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8263] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8264] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8265] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8266] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8267] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8268] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8269] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8270] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8271] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8272] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8273] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8274] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8275] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8276] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8277] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8278] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8279] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8280] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8281] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8282] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8283] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8284] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8285] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8286] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8287] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8288] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8289] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8290] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8291] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8292] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8293] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8294] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8295] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8296] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8297] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8298] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8299] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8300] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8301] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8302] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8303] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8304] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8305] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8306] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8307] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8308] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8309] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8310] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8311] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8312] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8313] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8314] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8315] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8316] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8317] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8318] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8319] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8320] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8321] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8322] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8323] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8324] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8325] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8326] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8327] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8328] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8329] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8330] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8331] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8332] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8333] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8334] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8335] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8336] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8337] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8338] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8339] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8340] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8341] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8342] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8343] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8344] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8345] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8346] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8347] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8348] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8349] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8350] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8351] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8352] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8353] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8354] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8355] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8356] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8357] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8358] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8359] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8360] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8361] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8362] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8363] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8364] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8365] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8366] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8367] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8368] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8369] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8370] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8371] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8372] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8373] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8374] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8375] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8376] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8377] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8378] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8379] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8380] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8381] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8382] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8383] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8384] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8385] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8386] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8387] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8388] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8389] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8390] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8391] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8392] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8393] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8394] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8395] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8396] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8397] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8398] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8399] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8400] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8401] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8402] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8403] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8404] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8405] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8406] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8407] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8408] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8409] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8410] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8411] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8412] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8413] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8414] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8415] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8416] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8417] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8418] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8419] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8420] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8421] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8422] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8423] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8424] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8425] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8426] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8427] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8428] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8429] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8430] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8431] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8432] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8433] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8434] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8435] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8436] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8437] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8438] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8439] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8440] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8441] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8442] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8443] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8444] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8445] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8446] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8447] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8448] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8449] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8450] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8451] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8452] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8453] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8454] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8455] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8456] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8457] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8458] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8459] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8460] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8461] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8462] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8463] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8464] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8465] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8466] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8467] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8468] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8469] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8470] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8471] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8472] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8473] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8474] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8475] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8476] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8477] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8478] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8479] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8480] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8481] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8482] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8483] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8484] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8485] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8486] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8487] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8488] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8489] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8490] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8491] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8492] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8493] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8494] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8495] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8496] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8497] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8498] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8499] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8500] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8501] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8502] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8503] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8504] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8505] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8506] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8507] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8508] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8509] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8510] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8511] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8512] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8513] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8514] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8515] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8516] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8517] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8518] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8519] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8520] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8521] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8522] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8523] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8524] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8525] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8526] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8527] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8528] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8529] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8530] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8531] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8532] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8533] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8534] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8535] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8536] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8537] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8538] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8539] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8540] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8541] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8542] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8543] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8544] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8545] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8546] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8547] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8548] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8549] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8550] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8551] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8552] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8553] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8554] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8555] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8556] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8557] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8558] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8559] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8560] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8561] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8562] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8563] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8564] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8565] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8566] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8567] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8568] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8569] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8570] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8571] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8572] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8573] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8574] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8575] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8576] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8577] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8578] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8579] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8580] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8581] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8582] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8583] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8584] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8585] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8586] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8587] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8588] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8589] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8590] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8591] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8592] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8593] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8594] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8595] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8596] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8597] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8598] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8599] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8600] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8601] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8602] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8603] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8604] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8605] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8606] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8607] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8608] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8609] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8610] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8611] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8612] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8613] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8614] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8615] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8616] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8617] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8618] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8619] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8620] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8621] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8622] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8623] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8624] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8625] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8626] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8627] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8628] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8629] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8630] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8631] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8632] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8633] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8634] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8635] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8636] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8637] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8638] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8639] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8640] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8641] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8642] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8643] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8644] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8645] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8646] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8647] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8648] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8649] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8650] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8651] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8652] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8653] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8654] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8655] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8656] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8657] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8658] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8659] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8660] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8661] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8662] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8663] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8664] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8665] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8666] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8667] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8668] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8669] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8670] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8671] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8672] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8673] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8674] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8675] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8676] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8677] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8678] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8679] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8680] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8681] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8682] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8683] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8684] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8685] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8686] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8687] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8688] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8689] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8690] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8691] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8692] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8693] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8694] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8695] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8696] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8697] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8698] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8699] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8700] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8701] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8702] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8703] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8704] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8705] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8706] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8707] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8708] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8709] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8710] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8711] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8712] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8713] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8714] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8715] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8716] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8717] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8718] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8719] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8720] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8721] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8722] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8723] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8724] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8725] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8726] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8727] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8728] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8729] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8730] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8731] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8732] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8733] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8734] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8735] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8736] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8737] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8738] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8739] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8740] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8741] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8742] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8743] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8744] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8745] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8746] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8747] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8748] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8749] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8750] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8751] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8752] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8753] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8754] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8755] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8756] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8757] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8758] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8759] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8760] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8761] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8762] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8763] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8764] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8765] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8766] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8767] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8768] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8769] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8770] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8771] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8772] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8773] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8774] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8775] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8776] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8777] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8778] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8779] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8780] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8781] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8782] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8783] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8784] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8785] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8786] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8787] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8788] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8789] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8790] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8791] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8792] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8793] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8794] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8795] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8796] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8797] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8798] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8799] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8800] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8801] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8802] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8803] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8804] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8805] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8806] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8807] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8808] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8809] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8810] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8811] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8812] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8813] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8814] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8815] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8816] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8817] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8818] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8819] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8820] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8821] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8822] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8823] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8824] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8825] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8826] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8827] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8828] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8829] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8830] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8831] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8832] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8833] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8834] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8835] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8836] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8837] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8838] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8839] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8840] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8841] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8842] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8843] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8844] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8845] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8846] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8847] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8848] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8849] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8850] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8851] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8852] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8853] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8854] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8855] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8856] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8857] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8858] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8859] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8860] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8861] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8862] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8863] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8864] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8865] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8866] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8867] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8868] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8869] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8870] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8871] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8872] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8873] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8874] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8875] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8876] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8877] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8878] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8879] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8880] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8881] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8882] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8883] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8884] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8885] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8886] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8887] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8888] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8889] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8890] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8891] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8892] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8893] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8894] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8895] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8896] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8897] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8898] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8899] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8900] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8901] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8902] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8903] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8904] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8905] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8906] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8907] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8908] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8909] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8910] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8911] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8912] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8913] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8914] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8915] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8916] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8917] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8918] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8919] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8920] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8921] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8922] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8923] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8924] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8925] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8926] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8927] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8928] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8929] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8930] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8931] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8932] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8933] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8934] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8935] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8936] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8937] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8938] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8939] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8940] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8941] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8942] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8943] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8944] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8945] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8946] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8947] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8948] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8949] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8950] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8951] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8952] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8953] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8954] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8955] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8956] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8957] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8958] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8959] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8960] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
+- [8961] (Rev 4) Overseas Employment and Migrants Act, 2013: Manpower Fraud, Visa Scams & Migrant Rights | Category: immigration | Ref: Act No. XLVIII of 2013
+- [8962] (Rev 4) Administrative Tribunals Act, 1980 & Public Service Rules: Govt Service, Dismissal & Pension | Category: administrative | Ref: Act No. VII of 1981
+- [8963] (Rev 4) Representation of the People Order (RPO), 1972: Electoral Code, Disputes & Campaign Laws | Category: election-political | Ref: President’s Order No. 155 of 1972 (Amended 2023)
+- [8964] (Rev 4) Road Transport Act, 2018: Reckless Driving, Road Accidents, Driving Licenses & BRTA | Category: traffic-transport | Ref: Act No. XLVII of 2018
+- [8965] (Rev 4) Land Reforms Act, 2023: Agricultural Land Ceilings, Tenant Rights & Crop Protection | Category: agriculture | Ref: Act No. XXXVII of 2023
+- [8966] (Rev 4) Extradition Act, 1974 & Cross-Border Treaties: Mutual Legal Assistance & Interpol Red Notices | Category: international | Ref: Act No. LVIII of 1974
+- [8967] (Rev 4) Anti-Corruption Commission Act, 2004 & Money Laundering Prevention Act: Bribery & Asset Freeze | Category: anti-corruption | Ref: Act No. XXIII of 2004 & Act No. V of 2012
+- [8968] (Rev 4) Narcotics Control Act, 2018: Yaba, Heroin, Ice Trafficking & Non-Bailable Offenses | Category: drug-narcotics | Ref: Act No. LXIII of 2018 (Amended 2020)
+- [8969] (Rev 4) Anti-Terrorism Act, 2009 & Arms Act: Public Safety, Explosives, Sabotage & Special Tribunals | Category: public-safety | Ref: Act No. XVI of 2009 (Amended 2013) & Act XI of 1878
+- [8970] (Rev 4) Code of Criminal Procedure (CrPC), 1898 & Evidence Act: Arrest, Bail, FIR & Trial Rules | Category: court-procedure | Ref: Act V of 1898 & Act I of 1872 (Amended 2022)
+- [8971] (Rev 4) Constitution of the People’s Republic of Bangladesh | Category: constitutional | Ref: Enacted 4 November 1972 (17th Amendment 2018)
+- [8972] (Rev 4) The Penal Code, 1860: General Offences, Punishments & Criminal Defenses | Category: criminal | Ref: Act No. XLV of 1860
+- [8973] (Rev 4) Civil Procedure & Specific Relief: Injunctions, Declarations & Recovery Claims | Category: civil | Ref: Act V of 1908 & Act I of 1877
+- [8974] (Rev 4) Family Courts Act, 2023 & Domestic Violence Act: Maintenance, Guardianship & Redress | Category: family | Ref: Act No. VIII of 2023 & Act No. LVIII of 2010
+- [8975] (Rev 4) Muslim Family Laws & Special Marriage: Nikahnama, Talaq, Dower & Child Custody | Category: marriage-divorce | Ref: Ordinance VIII of 1961 & Act III of 1872
+- [8976] (Rev 4) The Succession Act & Islamic Faraiz: Inheritance, Wills, Gifts & Estate Partition | Category: inheritance | Ref: Act No. XXXIX of 1925
+- [8977] (Rev 4) Land Crime Prevention and Redress Act, 2023: Land Grabbing, Fake Deeds & Mutation | Category: property-land | Ref: Act No. XXVII of 2023
+- [8978] (Rev 4) Torture and Custodial Death (Prevention) Act, 2013 & Human Rights Safeguards | Category: human-rights | Ref: Act No. L of 2013
+- [8979] (Rev 4) Nari O Shishu Nirjatan Daman Ain, 2000 (Amended 2020): Sexual Violence, Dowry & Harassment | Category: women-child | Ref: Act No. VIII of 2000 (Amended 2020)
+- [8980] (Rev 4) Cyber Security Act, 2023: Online Fraud, Defamation, Hacking & Digital Safety | Category: cybercrime-it | Ref: Act No. XXVIII of 2023
+- [8981] (Rev 4) Bangladesh Labour Act, 2006 (Amended): Termination, Gratuity, Wages & Safety | Category: labour | Ref: Act No. XLII of 2006 (Amended 2013 & 2018)
+- [8982] (Rev 4) The Companies Act, 1994: Corporate Governance, Shareholder Rights & Winding Up | Category: business-corporate | Ref: Act No. XVIII of 1994
+- [8983] (Rev 4) The Contract Act, 1872: Commercial Agreements, Breach & Liquidated Damages | Category: contract | Ref: Act No. IX of 1872
+- [8984] (Rev 4) Negotiable Instruments Act (Sec 138) & Money Loan Courts (Artha Rin Adalat) | Category: banking-finance | Ref: Act XXVI of 1881 & Act VIII of 2003
+- [8985] (Rev 4) Income Tax Act, 2023 & VAT Act, 2012: Corporate Tax, Audits, Penalties & Appeals | Category: tax-vat | Ref: Act No. XII of 2023 & Act No. XLVII of 2012
+- [8986] (Rev 4) Consumer Rights Protection Act, 2009: Adulteration, Overpricing, Defective Goods & Redress | Category: consumer | Ref: Act No. XXVI of 2009
+- [8987] (Rev 4) Education Acts & High Court Directives: Anti-Ragging, Admission Fraud & Student Rights | Category: education | Ref: Private University Act 2010 & High Court Directives
+- [8988] (Rev 4) Bangladesh Medical and Dental Council Act, 2010: Medical Negligence, Malpractice & Patient Rights | Category: medical-healthcare | Ref: Act No. LXI of 2010
+- [8989] (Rev 4) Bangladesh Environment Conservation Act, 1995: Pollution, Hill Cutting & Environment Courts | Category: environmental | Ref: Act No. I of 1995 (Amended 2010)
+- [8990] (Rev 4) The Copyright Act, 2023 & Trade Marks Act, 2009: IP Infringement, Piracy & Counterfeits | Category: intellectual-property | Ref: Act No. XXVI of 2023 & Act No. XIX of 2009
