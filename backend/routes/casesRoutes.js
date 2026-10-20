@@ -394,6 +394,7 @@ router.post('/:id/documents', authenticate, requireEligibleClient, upload.single
     return res.status(400).json({ success: false, error: 'Please select a file or provide a document title' });
   }
 
+
   const nowIso = new Date().toISOString();
   const today = nowIso.split('T')[0];
   const docName = (title && title.trim()) || req.file?.originalname || 'Legal_Document.txt';
