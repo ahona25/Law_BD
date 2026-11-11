@@ -481,6 +481,7 @@ router.get('/:id/documents/:docId/download', authenticate, requireEligibleClient
     }
   }
 
+
   const content = [
     'LAW_BD — OFFICIAL CASE DOCUMENT RECORD',
     '======================================',
