@@ -463,11 +463,13 @@ router.get('/:id/documents/:docId/download', authenticate, requireEligibleClient
     return res.status(403).json({ success: false, error: 'Access denied for this case' });
   }
 
+
   const docs = normalizeDocuments(existing.documents, existing.id, existing.created_at);
   const doc = docs.find((d) => String(d.id) === String(docId));
   if (!doc) {
     return res.status(404).json({ success: false, error: 'Document not found' });
   }
+
 
   if (doc.storedFilename) {
     const filePath = path.join(CASE_UPLOADS_DIR, doc.storedFilename);
