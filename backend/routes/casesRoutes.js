@@ -451,7 +451,7 @@ router.post('/:id/documents', authenticate, requireEligibleClient, upload.single
   });
 });
 
-// Download or view a case document (supports uploaded files and seeded sample documents)
+
 router.get('/:id/documents/:docId/download', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const { id, docId } = req.params;
