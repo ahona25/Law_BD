@@ -66,7 +66,6 @@ function requireEligibleClient(req, res, next) {
   next();
 }
 
-// Check whether the authenticated user is an eligible client with a fixed lawyer case
 router.get('/eligibility', authenticate, (req, res) => {
   if (req.user.role !== 'client') {
     return res.json({
