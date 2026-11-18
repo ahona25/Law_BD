@@ -282,6 +282,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
     updates.title = title;
   }
 
+
   const prevStatus = normalizeStatus(existing.status);
   const nextStatus = status ? normalizeStatus(status) : prevStatus;
   if (status && nextStatus !== prevStatus) {
@@ -323,6 +324,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
       ? `Hearing updated: ${targetDate}${targetTime ? ` at ${targetTime}` : ''} · ${targetCourt}.`
       : `Court updated to ${targetCourt}.`;
 
+
     history.push({
       id: `hist-${Date.now()}-hearing`,
       date: today,
@@ -341,6 +343,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
       activeUser.name
     );
   }
+
 
   if (note && note.trim()) {
     const currentNotes = existing.private_notes || [];
@@ -363,6 +366,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
     );
   }
 
+
   updates.history = history;
   const updated = db.update('cases', id, updates);
 
@@ -373,7 +377,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
   });
 });
 
-// Upload document or court order to a case
+
 router.post('/:id/documents', authenticate, requireEligibleClient, upload.single('file'), (req, res) => {
   const activeUser = req.user;
   const { id } = req.params;
@@ -389,6 +393,7 @@ router.post('/:id/documents', authenticate, requireEligibleClient, upload.single
   if (!req.file && !title) {
     return res.status(400).json({ success: false, error: 'Please select a file or provide a document title' });
   }
+
 
   const nowIso = new Date().toISOString();
   const today = nowIso.split('T')[0];
@@ -446,7 +451,7 @@ router.post('/:id/documents', authenticate, requireEligibleClient, upload.single
   });
 });
 
-// Download or view a case document (supports uploaded files and seeded sample documents)
+
 router.get('/:id/documents/:docId/download', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const { id, docId } = req.params;
@@ -458,11 +463,13 @@ router.get('/:id/documents/:docId/download', authenticate, requireEligibleClient
     return res.status(403).json({ success: false, error: 'Access denied for this case' });
   }
 
+
   const docs = normalizeDocuments(existing.documents, existing.id, existing.created_at);
   const doc = docs.find((d) => String(d.id) === String(docId));
   if (!doc) {
     return res.status(404).json({ success: false, error: 'Document not found' });
   }
+
 
   if (doc.storedFilename) {
     const filePath = path.join(CASE_UPLOADS_DIR, doc.storedFilename);
@@ -473,6 +480,7 @@ router.get('/:id/documents/:docId/download', authenticate, requireEligibleClient
       return res.download(filePath, doc.originalName || doc.name);
     }
   }
+
 
   const content = [
     'LAW_BD — OFFICIAL CASE DOCUMENT RECORD',
