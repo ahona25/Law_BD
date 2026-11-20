@@ -221,6 +221,8 @@ export default function LawsPage() {
               </div>
             </div>
 
+
+
             {/* Matched Domain Banner (If filtering by category) */}
             {matchedCategoryObj && (
               <div className="p-5 rounded-3xl bg-white border border-emerald-200 shadow-xs space-y-2">
