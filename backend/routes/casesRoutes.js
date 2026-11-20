@@ -54,6 +54,8 @@ function requireEligibleClient(req, res, next) {
       error: 'Only clients can use Case Tracking.'
     });
   }
+
+
   if (!hasClientFixedCaseWithLawyer(req.user)) {
     return res.status(403).json({
       success: false,
