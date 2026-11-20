@@ -315,6 +315,8 @@ export default function LawyersPage() {
                           {lawyer.initials}
                         </div>
                         <div>
+
+
                           <div className="flex items-center gap-1.5">
                             <h2 className="font-bold text-base text-slate-900 leading-tight">
                               <Link to={`/lawyers/${lawyer.id}`} className="hover:text-bdGreen-800">
