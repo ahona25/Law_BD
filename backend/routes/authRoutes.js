@@ -26,10 +26,10 @@ router.post('/register', (req, res) => {
       name,
       email: email.toLowerCase(),
       password_hash,
-      role: role === 'lawyer' ? 'lawyer' : 'client',
+      role: role === 'lawyer' ? 'lawyer' : role === 'admin' ? 'admin' : 'client',
       phone: phone || '',
       location: location || 'Dhaka, Bangladesh',
-      avatar: `https://ui-avatars.com/api/?name=${encodeURIComponent(name)}&background=064E3B&color=fff`,
+      avatar: `https://ui-avatars.com/api/?name=${encodeURIComponent(name)}&background=${role === 'admin' ? '6B21A8' : role === 'lawyer' ? 'B45309' : '064E3B'}&color=fff`,
       status: 'active'
     });
 
