@@ -5,6 +5,144 @@ import { ALL_30_LEGAL_CATEGORIES } from '../config/legalCategories.js';
 
 const router = express.Router();
 
+// ── GET /api/laws/suggest?q=term  → autocomplete suggestions ──────────────
+// Must be registered BEFORE /:id to avoid "suggest" being caught as an id param
+router.get('/suggest', (req, res) => {
+  const { q = '' } = req.query;
+  const query = q.trim().toLowerCase();
+
+  if (query.length < 2) {
+    return res.json({ success: true, suggestions: [] });
+  }
+
+  const laws = db.find('laws');
+  const suggestions = [];
+  const seen = new Set();
+
+  const push = (item) => {
+    const key = `${item.type}::${item.value}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      suggestions.push(item);
+    }
+  };
+
+  laws.forEach(law => {
+    // 1. Law title match
+    if (law.title?.toLowerCase().includes(query)) {
+      push({
+        type: 'law',
+        label: law.title,
+        sublabel: law.category_label || law.category,
+        value: law.title,
+        lawId: law.id,
+        icon: 'scale',
+      });
+    }
+
+    // 2. Bangla title match
+    if (law.bangla_title?.toLowerCase().includes(query)) {
+      push({
+        type: 'law',
+        label: law.bangla_title,
+        sublabel: law.category_bangla || law.category_label,
+        value: law.bangla_title,
+        lawId: law.id,
+        icon: 'scale',
+      });
+    }
+
+    // 3. Category label match
+    if (law.category_label?.toLowerCase().includes(query)) {
+      push({
+        type: 'category',
+        label: law.category_label,
+        sublabel: `Browse all ${law.category_label} laws`,
+        value: law.category_label,
+        categoryId: law.category,
+        icon: 'folder',
+      });
+    }
+
+    // 4. Subcategories match
+    (law.subcategories || []).forEach(sub => {
+      if (sub.toLowerCase().includes(query)) {
+        push({
+          type: 'subcategory',
+          label: sub,
+          sublabel: `Incident in ${law.category_label || law.category}`,
+          value: sub,
+          categoryId: law.category,
+          icon: 'tag',
+        });
+      }
+    });
+
+    // 5. Bangla subcategories match
+    (law.bangla_subcategories || []).forEach(sub => {
+      if (sub.toLowerCase().includes(query)) {
+        push({
+          type: 'subcategory',
+          label: sub,
+          sublabel: law.category_bangla || law.category_label,
+          value: sub,
+          categoryId: law.category,
+          icon: 'tag',
+        });
+      }
+    });
+
+    // 6. Keywords match
+    (law.keywords || []).forEach(kw => {
+      if (kw.toLowerCase().includes(query)) {
+        push({
+          type: 'keyword',
+          label: kw,
+          sublabel: `Related: ${law.category_label || law.category}`,
+          value: kw,
+          lawId: law.id,
+          icon: 'search',
+        });
+      }
+    });
+
+    // 7. Acts match
+    (law.acts || []).forEach(act => {
+      if (act.toLowerCase().includes(query)) {
+        push({
+          type: 'act',
+          label: act,
+          sublabel: law.category_label || law.category,
+          value: act,
+          lawId: law.id,
+          icon: 'book',
+        });
+      }
+    });
+
+    // 8. Summary snippet match (first 80 chars around the keyword)
+    if (law.simple_summary?.toLowerCase().includes(query)) {
+      const idx = law.simple_summary.toLowerCase().indexOf(query);
+      const start = Math.max(0, idx - 20);
+      const snippet = '…' + law.simple_summary.slice(start, start + 80) + '…';
+      push({
+        type: 'snippet',
+        label: law.title,
+        sublabel: snippet,
+        value: law.title,
+        lawId: law.id,
+        icon: 'file',
+      });
+    }
+  });
+
+  // Sort: laws first, then categories, subcategories, keywords, acts, snippets
+  const ORDER = { law: 0, category: 1, subcategory: 2, keyword: 3, act: 4, snippet: 5 };
+  suggestions.sort((a, b) => (ORDER[a.type] ?? 9) - (ORDER[b.type] ?? 9));
+
+  res.json({ success: true, suggestions: suggestions.slice(0, 10) });
+});
+
 router.get('/categories', (req, res) => {
   const laws = db.find('laws');
   const categoryCounts = {};
@@ -29,45 +167,81 @@ router.get('/', (req, res) => {
   const { q, category, status, year, subcategory } = req.query;
   let laws = db.find('laws');
 
+  // ── Category filter: match by id OR any alias in the id/label ──
   if (category && category !== 'all' && category !== 'All Legal Areas') {
+    const catQ = category.toLowerCase();
+    // Build alias map so e.g. "medical-healthcare" matches laws with category "medical"
+    const catAliases = catQ.split(/[-_\s]+/);
     laws = laws.filter(l => {
-      const matchId = l.category && l.category.toLowerCase() === category.toLowerCase();
-      const matchLabel = l.category_label && l.category_label.toLowerCase().includes(category.toLowerCase());
-      return matchId || matchLabel;
+      const id = (l.category || '').toLowerCase();
+      const label = (l.category_label || '').toLowerCase();
+      const catBn = (l.category_bangla || '').toLowerCase();
+      // exact id match, or label contains any alias token, or id contains any alias token
+      const exactId = id === catQ;
+      const aliasMatch = catAliases.some(a => id.includes(a) || label.includes(a) || catBn.includes(a));
+      return exactId || aliasMatch;
     });
   }
 
+  // ── Subcategory filter: match against sub-arrays + all text fields ──
   if (subcategory && subcategory.trim()) {
     const subQ = subcategory.trim().toLowerCase();
     laws = laws.filter(l => {
-      const titleMatch = l.title?.toLowerCase().includes(subQ);
-      const bnMatch = l.bangla_title?.toLowerCase().includes(subQ);
-      const summMatch = l.simple_summary?.toLowerCase().includes(subQ);
-      const provMatch = l.key_provisions?.some(p => p.toLowerCase().includes(subQ));
-      const actsMatch = l.acts?.some(a => a.toLowerCase().includes(subQ));
-      return titleMatch || bnMatch || summMatch || provMatch || actsMatch;
+      return (
+        l.title?.toLowerCase().includes(subQ) ||
+        l.bangla_title?.toLowerCase().includes(subQ) ||
+        l.simple_summary?.toLowerCase().includes(subQ) ||
+        l.simple_summary_bn?.toLowerCase().includes(subQ) ||
+        l.key_provisions?.some(p => p.toLowerCase().includes(subQ)) ||
+        l.acts?.some(a => a.toLowerCase().includes(subQ)) ||
+        l.subcategories?.some(s => s.toLowerCase().includes(subQ)) ||
+        l.bangla_subcategories?.some(s => s.toLowerCase().includes(subQ)) ||
+        l.keywords?.some(k => k.toLowerCase().includes(subQ))
+      );
     });
   }
 
+  // ── Status filter ──
   if (status && status !== 'all') {
-    laws = laws.filter(l => l.status === status);
+    laws = laws.filter(l => {
+      const lawStatus = (l.status || 'active').toLowerCase();
+      const filterStatus = status.toLowerCase();
+      // "current" or "enacted" → match "active" or "current" or "enacted"
+      if (filterStatus === 'current') return ['active', 'current', 'enacted'].includes(lawStatus);
+      return lawStatus === filterStatus;
+    });
   }
 
+  // ── Year filter ──
   if (year) {
-    laws = laws.filter(l => (l.act_no_year && l.act_no_year.includes(year)) || (l.enactment_date && l.enactment_date.includes(year)));
+    laws = laws.filter(l =>
+      (l.act_no_year && l.act_no_year.includes(year)) ||
+      (l.enactment_date && l.enactment_date.includes(year))
+    );
   }
 
+  // ── Full-text search across ALL meaningful fields ──
   if (q && q.trim()) {
     const query = q.trim().toLowerCase();
     laws = laws.filter(l => {
-      const titleMatch = l.title && l.title.toLowerCase().includes(query);
-      const banglaTitleMatch = l.bangla_title && l.bangla_title.includes(query);
-      const summaryMatch = l.simple_summary && l.simple_summary.toLowerCase().includes(query);
-      const summaryBnMatch = l.simple_summary_bn && l.simple_summary_bn.includes(query);
-      const tagMatch = l.tag && l.tag.toLowerCase().includes(query);
-      const actsMatch = l.acts && l.acts.some(a => a.toLowerCase().includes(query));
-      const provisionsMatch = l.key_provisions && l.key_provisions.some(p => p.toLowerCase().includes(query));
-      return titleMatch || banglaTitleMatch || summaryMatch || summaryBnMatch || tagMatch || actsMatch || provisionsMatch;
+      return (
+        l.title?.toLowerCase().includes(query) ||
+        l.bangla_title?.toLowerCase().includes(query) ||
+        l.category?.toLowerCase().includes(query) ||
+        l.category_label?.toLowerCase().includes(query) ||
+        l.category_bangla?.toLowerCase().includes(query) ||
+        l.simple_summary?.toLowerCase().includes(query) ||
+        l.simple_summary_bn?.toLowerCase().includes(query) ||
+        l.tag?.toLowerCase().includes(query) ||
+        l.act_no_year?.toLowerCase().includes(query) ||
+        l.acts?.some(a => a.toLowerCase().includes(query)) ||
+        l.key_provisions?.some(p => p.toLowerCase().includes(query)) ||
+        l.subcategories?.some(s => s.toLowerCase().includes(query)) ||
+        l.bangla_subcategories?.some(s => s.toLowerCase().includes(query)) ||
+        l.keywords?.some(k => k.toLowerCase().includes(query)) ||
+        l.penalties?.toLowerCase().includes(query) ||
+        l.specialist_match?.toLowerCase().includes(query)
+      );
     });
   }
 
