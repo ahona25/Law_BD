@@ -76,6 +76,8 @@ router.get('/eligibility', authenticate, (req, res) => {
       fixedLawyers: []
     });
   }
+
+
   const fixedLawyers = getClientFixedLawyers(req.user);
   return res.json({
     success: true,
