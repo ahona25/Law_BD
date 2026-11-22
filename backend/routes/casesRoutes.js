@@ -152,7 +152,6 @@ router.patch('/notifications/read-all', authenticate, requireEligibleClient, (re
   res.json({ success: true, message: 'All notifications marked as read' });
 });
 
-// Mark a single notification as read
 router.patch('/notifications/:notifId/read', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const notif = db.findById('case_notifications', req.params.notifId);

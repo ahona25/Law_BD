@@ -207,16 +207,17 @@ export default function AuthModal({
         {/* Modal Body */}
         <div className="p-6 space-y-5">
 
-          {/* Role Selection Tabs: Citizen/Client vs Advocate/Lawyer */}
+          {/* Role Selection Tabs: Citizen/Client vs Advocate/Lawyer vs Admin Panel */}
           <div>
             <label className="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">
               {lang === 'bn' ? 'আপনার ভূমিকা নির্বাচন করুন:' : 'Select Your Account Type:'}
             </label>
-            <div className="grid grid-cols-2 gap-2.5">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-2.5">
+              {/* 1. Citizen / Client */}
               <button
                 type="button"
                 onClick={() => setSelectedRole('client')}
-                className={`p-3 rounded-2xl border text-left transition-all duration-200 transform active:scale-[0.98] flex items-start gap-3 ${
+                className={`p-3 rounded-2xl border text-left transition-all duration-200 transform active:scale-[0.98] flex items-start gap-2.5 ${
                   selectedRole === 'client'
                     ? 'border-bdGreen-700 dark:border-emerald-500 bg-emerald-50/90 dark:bg-emerald-950/70 ring-2 ring-emerald-500/20 shadow-xs'
                     : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 hover:bg-slate-50/60 dark:hover:bg-slate-900/40 bg-white dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'
@@ -240,15 +241,16 @@ export default function AuthModal({
                       ? 'text-bdGreen-800 dark:text-emerald-300'
                       : 'text-slate-500 dark:text-slate-400'
                   }`}>
-                    {lang === 'bn' ? 'আইনি সেবা ও পরামর্শ গ্রহীতা' : 'Legal help & consultations'}
+                    {lang === 'bn' ? 'আইনি সেবা ও পরামর্শ' : 'Legal consultations'}
                   </span>
                 </div>
               </button>
 
+              {/* 2. Advocate / Lawyer */}
               <button
                 type="button"
                 onClick={() => setSelectedRole('lawyer')}
-                className={`p-3 rounded-2xl border text-left transition-all duration-200 transform active:scale-[0.98] flex items-start gap-3 ${
+                className={`p-3 rounded-2xl border text-left transition-all duration-200 transform active:scale-[0.98] flex items-start gap-2.5 ${
                   selectedRole === 'lawyer'
                     ? 'border-bdGreen-700 dark:border-emerald-500 bg-emerald-50/90 dark:bg-emerald-950/70 ring-2 ring-emerald-500/20 shadow-xs'
                     : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 hover:bg-slate-50/60 dark:hover:bg-slate-900/40 bg-white dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'
@@ -265,7 +267,7 @@ export default function AuthModal({
                       ? 'text-bdGreen-950 dark:text-white'
                       : 'text-slate-900 dark:text-slate-200'
                   }`}>
-                    {lang === 'bn' ? 'আইনজীবী / এডভোকেট' : 'Advocate / Lawyer'}
+                    {lang === 'bn' ? 'বিজ্ঞ আইনজীবী' : 'Advocate / Lawyer'}
                   </span>
                   <span className={`text-[10px] leading-tight block font-medium ${
                     selectedRole === 'lawyer'
@@ -273,6 +275,39 @@ export default function AuthModal({
                       : 'text-slate-500 dark:text-slate-400'
                   }`}>
                     {lang === 'bn' ? 'বার কাউন্সিল সনদপ্রাপ্ত' : 'Bar Council Enrolled'}
+                  </span>
+                </div>
+              </button>
+
+              {/* 3. Platform Admin Panel */}
+              <button
+                type="button"
+                onClick={() => setSelectedRole('admin')}
+                className={`p-3 rounded-2xl border text-left transition-all duration-200 transform active:scale-[0.98] flex items-start gap-2.5 ${
+                  selectedRole === 'admin'
+                    ? 'border-purple-600 dark:border-purple-500 bg-purple-50/90 dark:bg-purple-950/70 ring-2 ring-purple-500/20 shadow-xs'
+                    : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 hover:bg-slate-50/60 dark:hover:bg-slate-900/40 bg-white dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                <div className={`p-2 rounded-xl shrink-0 transition-transform duration-200 ${
+                  selectedRole === 'admin' ? 'bg-purple-700 dark:bg-purple-600 text-white scale-105 shadow-xs' : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
+                }`}>
+                  <ShieldCheck className="w-4 h-4" />
+                </div>
+                <div>
+                  <span className={`block text-xs font-bold ${
+                    selectedRole === 'admin'
+                      ? 'text-purple-950 dark:text-white'
+                      : 'text-slate-900 dark:text-slate-200'
+                  }`}>
+                    {lang === 'bn' ? 'প্রশাসক / অ্যাডমিন' : 'Platform Admin'}
+                  </span>
+                  <span className={`text-[10px] leading-tight block font-medium ${
+                    selectedRole === 'admin'
+                      ? 'text-purple-700 dark:text-purple-300'
+                      : 'text-slate-500 dark:text-slate-400'
+                  }`}>
+                    {lang === 'bn' ? 'মন্ত্রণালয় ও ডিজি পোর্টাল' : 'Ministry & DG Portal'}
                   </span>
                 </div>
               </button>
@@ -287,7 +322,7 @@ export default function AuthModal({
             </div>
           )}
 
-          {/* 1-Click Fast Fill for Effortless Testing */}
+          {/* 1-Click Fast Fill for Effortless Testing (Citizens & Advocates) */}
           <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-[#081914] border border-slate-200 dark:border-slate-800">
             <div className="flex items-center justify-between mb-2">
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
@@ -297,12 +332,12 @@ export default function AuthModal({
               <span className="text-[10px] text-emerald-700 dark:text-emerald-400 font-bold">Ready</span>
             </div>
 
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 gap-2">
               <button
                 type="button"
                 disabled={loading}
                 onClick={() => handleQuickDemo('client')}
-                className={`group py-2 px-2.5 rounded-xl text-left border transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-xs active:translate-y-0 active:scale-[0.98] flex items-center justify-between text-xs font-bold ${
+                className={`group py-2 px-3 rounded-xl text-left border transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-xs active:translate-y-0 active:scale-[0.98] flex items-center justify-between text-xs font-bold ${
                   selectedRole === 'client'
                     ? 'bg-white dark:bg-emerald-950/80 border-emerald-500 text-bdGreen-900 dark:text-emerald-300 shadow-xs ring-1 ring-emerald-500/20'
                     : 'bg-white/80 dark:bg-[#0d231b] border-slate-200 dark:border-[#1e3d32] text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-[#142f25] hover:border-slate-300'
@@ -310,7 +345,7 @@ export default function AuthModal({
               >
                 <div className="flex items-center gap-1.5 truncate">
                   <User className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span className="truncate">Rahim</span>
+                  <span className="truncate">Rahim (Citizen)</span>
                 </div>
                 <ArrowRight className="w-3 h-3 text-slate-400 group-hover:translate-x-0.5 group-hover:text-bdGreen-700 dark:group-hover:text-emerald-300 transition-all shrink-0" />
               </button>
@@ -319,7 +354,7 @@ export default function AuthModal({
                 type="button"
                 disabled={loading}
                 onClick={() => handleQuickDemo('lawyer')}
-                className={`group py-2 px-2.5 rounded-xl text-left border transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-xs active:translate-y-0 active:scale-[0.98] flex items-center justify-between text-xs font-bold ${
+                className={`group py-2 px-3 rounded-xl text-left border transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-xs active:translate-y-0 active:scale-[0.98] flex items-center justify-between text-xs font-bold ${
                   selectedRole === 'lawyer'
                     ? 'bg-bdGreen-800 dark:bg-emerald-900 border-bdGreen-900 dark:border-emerald-500 text-white shadow-xs'
                     : 'bg-white/80 dark:bg-[#0d231b] border-slate-200 dark:border-[#1e3d32] text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-[#142f25] hover:border-slate-300'
@@ -327,22 +362,9 @@ export default function AuthModal({
               >
                 <div className="flex items-center gap-1.5 truncate">
                   <Briefcase className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span className="truncate">Tanvir</span>
+                  <span className="truncate">Tanvir (Advocate)</span>
                 </div>
                 <ArrowRight className="w-3 h-3 text-amber-400 dark:text-amber-300 group-hover:translate-x-0.5 transition-all shrink-0" />
-              </button>
-
-              <button
-                type="button"
-                disabled={loading}
-                onClick={() => handleQuickDemo('admin')}
-                className="group py-2 px-2.5 rounded-xl text-left border border-purple-200 dark:border-purple-800/60 bg-purple-50/70 dark:bg-purple-950/40 hover:bg-purple-100 dark:hover:bg-purple-900/50 hover:border-purple-300 transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-xs active:translate-y-0 active:scale-[0.98] flex items-center justify-between text-xs font-bold text-purple-900 dark:text-purple-300"
-              >
-                <div className="flex items-center gap-1.5 truncate">
-                  <ShieldCheck className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span className="truncate">Admin DG</span>
-                </div>
-                <ArrowRight className="w-3 h-3 text-purple-400 group-hover:translate-x-0.5 transition-all shrink-0" />
               </button>
             </div>
           </div>
