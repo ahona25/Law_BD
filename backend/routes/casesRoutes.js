@@ -168,7 +168,7 @@ router.patch('/notifications/:notifId/read', authenticate, requireEligibleClient
   res.json({ success: true, message: 'Notification marked as read' });
 });
 
-// Create new case (only eligible client; links to fixed lawyer)
+
 router.post('/', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   try {
