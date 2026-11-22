@@ -46,6 +46,7 @@ export const api = {
     return request(`/laws${query ? `?${query}` : ''}`);
   },
   getLawById: (id) => request(`/laws/${id}`),
+  suggestLaws: (q) => request(`/laws/suggest?q=${encodeURIComponent(q)}`),
   toggleLawBookmark: (id) => request(`/laws/${id}/bookmark`, { method: 'POST' }),
   createLaw: (body) => request('/laws', { method: 'POST', body: JSON.stringify(body) }),
   updateLaw: (id, body) => request(`/laws/${id}`, { method: 'PUT', body: JSON.stringify(body) }),
