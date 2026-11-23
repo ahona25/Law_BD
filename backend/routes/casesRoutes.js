@@ -134,7 +134,7 @@ router.get('/notifications', authenticate, requireEligibleClient, (req, res) => 
   });
 });
 
-// Mark all notifications read for eligible client
+
 router.patch('/notifications/read-all', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const cases = getUserCases(activeUser);
