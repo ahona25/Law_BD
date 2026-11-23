@@ -117,6 +117,8 @@ export default function AuthModal({
         onClose();
         if (selectedRole === 'lawyer') {
           navigate('/dashboard/lawyer');
+        } else if (selectedRole === 'admin') {
+          navigate('/dashboard/admin');
         } else {
           navigate('/dashboard/client');
         }

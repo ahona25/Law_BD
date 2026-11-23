@@ -113,7 +113,6 @@ router.get('/', authenticate, requireEligibleClient, (req, res) => {
   });
 });
 
-// Get notifications for eligible client's cases
 router.get('/notifications', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const cases = getUserCases(activeUser);
