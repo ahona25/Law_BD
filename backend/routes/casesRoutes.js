@@ -88,7 +88,8 @@ router.get('/eligibility', authenticate, (req, res) => {
   });
 });
 
-// List cases for eligible client
+
+
 router.get('/', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const rawCases = getUserCases(activeUser);

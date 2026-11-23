@@ -242,26 +242,26 @@ export default function ClientDashboardPage() {
               cases.map((c) => (
                 <div
                   key={c.id}
-                  className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs hover:shadow-md transition-all flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+                  className="bg-white dark:bg-[#0e221b] rounded-2xl p-6 border border-slate-200 dark:border-[#1e3d32] shadow-xs hover:shadow-md transition-all flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
                 >
                   <div className="space-y-2">
                     <div className="flex items-center gap-2">
-                      <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-emerald-100 text-bdGreen-800">
+                      <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-emerald-100 dark:bg-emerald-950/80 text-bdGreen-800 dark:text-emerald-300 border border-emerald-300/40">
                         {c.category}
                       </span>
-                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase ${c.status === 'ongoing' ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-700'
+                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase ${c.status === 'ongoing' ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-300/40' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'
                         }`}>
                         {c.status}
                       </span>
                     </div>
 
-                    <h3 className="font-bold text-base text-slate-900">{c.title}</h3>
-                    <p className="text-xs text-slate-600 line-clamp-2 max-w-2xl">{c.incident_description}</p>
+                    <h3 className="font-bold text-base text-slate-900 dark:text-white">{c.title}</h3>
+                    <p className="text-xs text-slate-600 dark:text-slate-300 line-clamp-2 max-w-2xl">{c.incident_description}</p>
 
-                    <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 pt-1">
-                      <span>Court: <strong>{c.court_name}</strong></span>
+                    <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 pt-1">
+                      <span>Court: <strong className="text-slate-800 dark:text-slate-200">{c.court_name}</strong></span>
                       {c.next_hearing_date && (
-                        <span>Next Hearing: <strong className="text-bdRed-600 font-bold">{c.next_hearing_date}</strong></span>
+                        <span>Next Hearing: <strong className="text-bdRed-600 dark:text-rose-400 font-bold">{c.next_hearing_date}</strong></span>
                       )}
                     </div>
                   </div>
@@ -269,7 +269,7 @@ export default function ClientDashboardPage() {
                   <div className="flex items-center gap-3 shrink-0">
                     <Link
                       to={`/laws?q=${encodeURIComponent(c.category || '')}`}
-                      className="px-4 py-2 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl text-xs font-semibold"
+                      className="px-4 py-2 border border-slate-200 dark:border-[#1e3d32] hover:bg-slate-50 dark:hover:bg-[#142f25] text-slate-700 dark:text-slate-200 rounded-xl text-xs font-semibold"
                     >
                       View Related Laws
                     </Link>
@@ -277,18 +277,62 @@ export default function ClientDashboardPage() {
                 </div>
               ))
             ) : (
-              <div className="text-center py-20 bg-white rounded-3xl border border-slate-200 p-8 space-y-3">
-                <Briefcase className="w-12 h-12 text-slate-300 mx-auto" />
-                <h3 className="font-bold text-base text-slate-800">No Active Case Records Found</h3>
-                <p className="text-xs text-slate-500 max-w-sm mx-auto">
-                  Create a private legal case record to track court appearances, documents, and assigned advocates.
-                </p>
-                <button
-                  onClick={() => setShowNewCaseModal(true)}
-                  className="px-4 py-2 bg-bdGreen-800 text-white rounded-xl text-xs font-bold"
-                >
-                  Create Case Record
-                </button>
+              <div className="bg-white dark:bg-[#0e221b] rounded-3xl border border-slate-200 dark:border-[#1e3d32] p-8 sm:p-12 text-center space-y-6">
+                <div className="max-w-md mx-auto space-y-3">
+                  <div className="w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-950/70 border border-emerald-200 dark:border-emerald-800/60 flex items-center justify-center text-bdGreen-800 dark:text-emerald-400 mx-auto shadow-2xs">
+                    <Briefcase className="w-7 h-7" />
+                  </div>
+                  <h3 className="font-serif font-bold text-xl text-slate-900 dark:text-white">
+                    {lang === 'bn' ? 'স্বাগতম! কোনো আইনি মামলা এখনো যুক্ত হয়নি' : 'Welcome! No Case Records Yet'}
+                  </h3>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                    {lang === 'bn'
+                      ? 'আপনার ভূমি সংক্রান্ত বিরোধ, চেক ডিজঅনার, পারিবারিক বা ফৌজদারি কোনো আইনি মামলা থাকলে ব্যক্তিগতভাবে নিরাপদে সংরক্ষণ ও ট্র্যাক করুন।'
+                      : 'Track court dates, case summaries, assigned advocates, and hearing notes in your private encrypted vault.'}
+                  </p>
+                </div>
+
+                {/* 3 Quick Start Action Cards */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 max-w-2xl mx-auto pt-2 text-left">
+                  <button
+                    onClick={() => setShowNewCaseModal(true)}
+                    className="p-4 rounded-2xl bg-emerald-50/60 dark:bg-[#142f25] border border-emerald-200 dark:border-emerald-800/60 hover:bg-emerald-50 dark:hover:bg-[#1a3d31] transition-all group cursor-pointer"
+                  >
+                    <Plus className="w-5 h-5 text-bdGreen-800 dark:text-emerald-400 mb-2 group-hover:scale-110 transition-transform" />
+                    <h4 className="font-bold text-xs text-slate-900 dark:text-white mb-0.5">
+                      {lang === 'bn' ? 'নতুন মামলা নথিভুক্ত করুন' : 'Start New Case Record'}
+                    </h4>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                      {lang === 'bn' ? 'শুনানির তারিখ ও আদালত নোট রাখুন' : 'Save court, dates & summary'}
+                    </p>
+                  </button>
+
+                  <Link
+                    to="/lawyers"
+                    className="p-4 rounded-2xl bg-slate-50 dark:bg-[#10241d] border border-slate-200 dark:border-[#1e3d32] hover:border-emerald-300 dark:hover:border-emerald-500/60 transition-all group"
+                  >
+                    <Scale className="w-5 h-5 text-amber-500 dark:text-amber-400 mb-2 group-hover:scale-110 transition-transform" />
+                    <h4 className="font-bold text-xs text-slate-900 dark:text-white mb-0.5">
+                      {lang === 'bn' ? '৩০০+ আইনজীবী থেকে বাছাই' : 'Find Supreme Court Lawyer'}
+                    </h4>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                      {lang === 'bn' ? 'নিশ্চিত ফি ও চেম্বার স্লট বুকিং' : 'Verified fees & instant slots'}
+                    </p>
+                  </Link>
+
+                  <Link
+                    to="/ai-assistant"
+                    className="p-4 rounded-2xl bg-slate-50 dark:bg-[#10241d] border border-slate-200 dark:border-[#1e3d32] hover:border-purple-300 dark:hover:border-purple-500/60 transition-all group"
+                  >
+                    <Sparkles className="w-5 h-5 text-purple-600 dark:text-purple-400 mb-2 group-hover:scale-110 transition-transform" />
+                    <h4 className="font-bold text-xs text-slate-900 dark:text-white mb-0.5">
+                      {lang === 'bn' ? '২৪/৭ এআই আইনি পরামর্শ' : '24/7 AI Legal Analysis'}
+                    </h4>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                      {lang === 'bn' ? 'আইনি ধারা ও প্রতিকার জানুন' : 'Instant legal analysis & guidance'}
+                    </p>
+                  </Link>
+                </div>
               </div>
             )}
           </div>
@@ -301,29 +345,29 @@ export default function ClientDashboardPage() {
               appointments.map((appt) => (
                 <div
                   key={appt.id}
-                  className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+                  className="bg-white dark:bg-[#0e221b] rounded-2xl p-6 border border-slate-200 dark:border-[#1e3d32] shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
                 >
                   <div className="space-y-2">
                     <div className="flex items-center gap-2">
-                      <span className="font-mono text-xs font-bold px-2 py-0.5 bg-emerald-100 text-bdGreen-900 rounded border border-emerald-300">
+                      <span className="font-mono text-xs font-bold px-2 py-0.5 bg-emerald-100 dark:bg-emerald-950/80 text-bdGreen-900 dark:text-emerald-300 rounded border border-emerald-300 dark:border-emerald-700/60">
                         {appt.token || appt.id}
                       </span>
-                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase ${appt.status === 'confirmed' ? 'bg-emerald-50 text-emerald-700' : 'bg-slate-100 text-slate-600'
+                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase ${appt.status === 'confirmed' ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
                         }`}>
                         {appt.status}
                       </span>
                       <span className="text-xs text-slate-400">· {appt.mode}</span>
                     </div>
 
-                    <h3 className="font-bold text-base text-slate-900 flex items-center gap-1.5">
+                    <h3 className="font-bold text-base text-slate-900 dark:text-white flex items-center gap-1.5">
                       Consultation with {appt.lawyer_name}
-                      <ShieldCheck className="w-4 h-4 text-bdGreen-600" />
+                      <ShieldCheck className="w-4 h-4 text-bdGreen-600 dark:text-emerald-400" />
                     </h3>
 
-                    <div className="flex flex-wrap items-center gap-4 text-xs text-slate-600">
-                      <span>Date: <strong>{appt.date}</strong></span>
-                      <span>Slot: <strong>{appt.time_slot}</strong></span>
-                      <span>Fee: <strong className="text-bdGreen-800">৳{appt.fee_amount}</strong> ({appt.payment_method})</span>
+                    <div className="flex flex-wrap items-center gap-4 text-xs text-slate-600 dark:text-slate-300">
+                      <span>Date: <strong className="text-slate-900 dark:text-white">{appt.date}</strong></span>
+                      <span>Slot: <strong className="text-slate-900 dark:text-white">{appt.time_slot}</strong></span>
+                      <span>Fee: <strong className="text-bdGreen-800 dark:text-emerald-400">৳{appt.fee_amount}</strong> ({appt.payment_method})</span>
                     </div>
                   </div>
 
@@ -338,7 +382,7 @@ export default function ClientDashboardPage() {
                     {appt.status !== 'cancelled' && (
                       <button
                         onClick={() => handleCancelAppointment(appt.id)}
-                        className="px-3 py-2.5 border border-slate-200 hover:bg-rose-50 hover:text-bdRed-600 text-slate-600 text-xs font-semibold rounded-xl"
+                        className="px-3 py-2.5 border border-slate-200 dark:border-[#1e3d32] hover:bg-rose-50 dark:hover:bg-rose-950/40 hover:text-bdRed-600 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-xl"
                       >
                         Cancel
                       </button>
@@ -347,17 +391,22 @@ export default function ClientDashboardPage() {
                 </div>
               ))
             ) : (
-              <div className="text-center py-20 bg-white rounded-3xl border border-slate-200 p-8 space-y-3">
-                <Calendar className="w-12 h-12 text-slate-300 mx-auto" />
-                <h3 className="font-bold text-base text-slate-800">No Consultations Scheduled</h3>
-                <p className="text-xs text-slate-500 max-w-sm mx-auto">
-                  Find and book a consultation with a verified Bar Council advocate to receive an official digital appointment pass.
+              <div className="bg-white dark:bg-[#0e221b] rounded-3xl border border-slate-200 dark:border-[#1e3d32] p-8 sm:p-12 text-center space-y-4">
+                <Calendar className="w-12 h-12 text-slate-300 dark:text-slate-600 mx-auto" />
+                <h3 className="font-serif font-bold text-lg text-slate-900 dark:text-white">
+                  {lang === 'bn' ? 'কোনো অ্যাপয়েন্টমেন্ট শিডিউল করা হয়নি' : 'No Consultations Scheduled'}
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto">
+                  {lang === 'bn'
+                    ? 'সুপ্রিম কোর্ট ও জেলা জজ আদালতের বিজ্ঞ আইনজীবীদের সাথে চেম্বার বা ভিডিও পরামর্শ বুক করুন এবং ডিজিটাল পাস সংগ্রহ করুন।'
+                    : 'Find and book a consultation with a verified Bar Council advocate to receive an official digital appointment pass.'}
                 </p>
                 <Link
                   to="/lawyers"
-                  className="px-4 py-2 bg-bdGreen-800 text-white rounded-xl text-xs font-bold inline-block"
+                  className="px-5 py-2.5 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl text-xs font-bold inline-flex items-center gap-2"
                 >
-                  Browse Advocates
+                  <Search className="w-3.5 h-3.5" />
+                  <span>{lang === 'bn' ? 'আইনজীবীদের তালিকা দেখুন' : 'Browse Advocates'}</span>
                 </Link>
               </div>
             )}
