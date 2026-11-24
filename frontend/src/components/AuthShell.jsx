@@ -14,30 +14,32 @@ export function AuthRoleTabs({ role, onChange }) {
     <div
       role="tablist"
       aria-label={isBn ? 'অ্যাকাউন্টের ধরন' : 'Account role'}
-      className="relative p-1 bg-slate-100 rounded-xl border border-slate-200/80 overflow-hidden select-none"
+      className="relative p-1 bg-slate-100 dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 overflow-hidden select-none"
     >
       {/* Smooth sliding pill indicator */}
       <div
-        className={`absolute top-1 bottom-1 w-[calc(50%-4px)] rounded-lg shadow-sm transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+        className={`absolute top-1 bottom-1 w-[calc(33.33%-4px)] rounded-lg shadow-sm transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${
           role === 'client'
-            ? 'left-1 bg-white ring-1 ring-slate-200/80'
-            : 'left-[calc(50%+2px)] bg-bdGreen-800 text-white'
+            ? 'left-1 bg-white dark:bg-emerald-950/80 ring-1 ring-slate-200/80'
+            : role === 'lawyer'
+            ? 'left-[calc(33.33%+2px)] bg-bdGreen-800 text-white'
+            : 'left-[calc(66.66%+2px)] bg-purple-700 text-white'
         }`}
       />
-      <div className="relative grid grid-cols-2 gap-1 z-10">
+      <div className="relative grid grid-cols-3 gap-1 z-10">
         <button
           type="button"
           role="tab"
           aria-selected={role === 'client'}
           onClick={() => onChange('client')}
-          className={`py-2 px-3 rounded-lg text-xs font-semibold transition-colors duration-200 flex items-center justify-center gap-2 ${
+          className={`py-2 px-2.5 rounded-lg text-xs font-semibold transition-colors duration-200 flex items-center justify-center gap-1.5 ${
             role === 'client'
-              ? 'text-bdGreen-900 font-bold'
-              : 'text-slate-600 hover:text-slate-900'
+              ? 'text-bdGreen-900 dark:text-emerald-300 font-bold'
+              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
           }`}
         >
-          <User className={`w-4 h-4 transition-transform duration-200 ${role === 'client' ? 'text-bdGreen-700 scale-105' : 'text-slate-400'}`} />
-          <span>{isBn ? 'নাগরিক / ক্লায়েন্ট' : 'Citizen / Client'}</span>
+          <User className={`w-3.5 h-3.5 transition-transform duration-200 ${role === 'client' ? 'text-bdGreen-700 dark:text-emerald-400 scale-105' : 'text-slate-400'}`} />
+          <span className="truncate">{isBn ? 'নাগরিক' : 'Citizen'}</span>
         </button>
 
         <button
@@ -45,14 +47,29 @@ export function AuthRoleTabs({ role, onChange }) {
           role="tab"
           aria-selected={role === 'lawyer'}
           onClick={() => onChange('lawyer')}
-          className={`py-2 px-3 rounded-lg text-xs font-semibold transition-colors duration-200 flex items-center justify-center gap-2 ${
+          className={`py-2 px-2.5 rounded-lg text-xs font-semibold transition-colors duration-200 flex items-center justify-center gap-1.5 ${
             role === 'lawyer'
               ? 'text-white font-bold'
-              : 'text-slate-600 hover:text-slate-900'
+              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
           }`}
         >
-          <Briefcase className={`w-4 h-4 transition-transform duration-200 ${role === 'lawyer' ? 'text-amber-300 scale-105' : 'text-slate-400'}`} />
-          <span>{isBn ? 'আইনজীবী / অ্যাডভোকেট' : 'Advocate / Lawyer'}</span>
+          <Briefcase className={`w-3.5 h-3.5 transition-transform duration-200 ${role === 'lawyer' ? 'text-amber-300 scale-105' : 'text-slate-400'}`} />
+          <span className="truncate">{isBn ? 'আইনজীবী' : 'Advocate'}</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          aria-selected={role === 'admin'}
+          onClick={() => onChange('admin')}
+          className={`py-2 px-2.5 rounded-lg text-xs font-semibold transition-colors duration-200 flex items-center justify-center gap-1.5 ${
+            role === 'admin'
+              ? 'text-white font-bold'
+              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
+          }`}
+        >
+          <ShieldCheck className={`w-3.5 h-3.5 transition-transform duration-200 ${role === 'admin' ? 'text-purple-200 scale-105' : 'text-slate-400'}`} />
+          <span className="truncate">{isBn ? 'প্রশাসক' : 'Admin'}</span>
         </button>
       </div>
     </div>

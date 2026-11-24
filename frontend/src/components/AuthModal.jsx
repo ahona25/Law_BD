@@ -373,8 +373,12 @@ export default function AuthModal({
           {activeTab === 'signin' && (
             <form onSubmit={handleSignIn} className="space-y-4 animate-tab-left">
               <div>
-                <label className="block text-xs font-bold text-slate-700 mb-1">
-                  {selectedRole === 'lawyer' ? 'Advocate Email / Bar Registry ID' : 'Client Email Address'}
+                <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                  {selectedRole === 'admin'
+                    ? (lang === 'bn' ? 'অ্যাডমিনের অফিশিয়াল ইমেইল' : 'Administrator Official Email')
+                    : selectedRole === 'lawyer'
+                    ? (lang === 'bn' ? 'আইনজীবীর ইমেইল / বার সনদ আইডি' : 'Advocate Email / Bar Registry ID')
+                    : (lang === 'bn' ? 'নাগরিকের ইমেইল অ্যাড্রেস' : 'Client Email Address')}
                 </label>
                 <div className="relative">
                   <Mail className="absolute left-3.5 top-3 w-4 h-4 text-slate-400 pointer-events-none" />
@@ -383,7 +387,7 @@ export default function AuthModal({
                     required
                     value={signInEmail}
                     onChange={(e) => setSignInEmail(e.target.value)}
-                    placeholder={selectedRole === 'lawyer' ? 'tanvir@lawbd.com' : 'client@lawbd.com'}
+                    placeholder={selectedRole === 'admin' ? 'admin@lawbd.com' : selectedRole === 'lawyer' ? 'tanvir@lawbd.com' : 'client@lawbd.com'}
                     className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-bdGreen-700 focus:ring-4 focus:ring-emerald-500/15 transition-all duration-200"
                   />
                 </div>
@@ -391,7 +395,7 @@ export default function AuthModal({
 
               <div>
                 <div className="flex items-center justify-between mb-1">
-                  <label className="block text-xs font-bold text-slate-700">
+                  <label className="block text-xs font-bold text-slate-700 dark:text-slate-300">
                     Password
                   </label>
                   <span className="text-[11px] text-slate-400">Default: password123</span>
@@ -412,12 +416,20 @@ export default function AuthModal({
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] shadow-md flex items-center justify-center gap-2"
+                className={`w-full py-3 text-white rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] shadow-md flex items-center justify-center gap-2 ${
+                  selectedRole === 'admin'
+                    ? 'bg-purple-700 hover:bg-purple-600'
+                    : 'bg-bdGreen-800 hover:bg-bdGreen-700'
+                }`}
               >
                 <span>
                   {loading
                     ? 'Signing In...'
-                    : (selectedRole === 'lawyer' ? 'Sign In to Advocate Portal' : 'Sign In as Citizen')}
+                    : (selectedRole === 'admin'
+                        ? (lang === 'bn' ? 'অ্যাডমিন কন্ট্রোল প্যানেলে প্রবেশ করুন' : 'Sign In as Platform Administrator')
+                        : selectedRole === 'lawyer'
+                        ? (lang === 'bn' ? 'আইনজীবী পোর্টালে প্রবেশ করুন' : 'Sign In to Advocate Portal')
+                        : (lang === 'bn' ? 'নাগরিক পোর্টালে প্রবেশ করুন' : 'Sign In as Citizen'))}
                 </span>
                 <ArrowRight className="w-4 h-4" />
               </button>

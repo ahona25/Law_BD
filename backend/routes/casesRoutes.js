@@ -208,6 +208,7 @@ router.post('/', authenticate, requireEligibleClient, (req, res) => {
       }
     ];
 
+
     if (next_hearing_date) {
       history.push({
         id: `hist-${Date.now()}-2`,
@@ -219,6 +220,7 @@ router.post('/', authenticate, requireEligibleClient, (req, res) => {
         actor: activeUser.name
       });
     }
+
 
     const newCase = db.insert('cases', {
       client_id: activeUser.id,
