@@ -261,7 +261,6 @@ router.post('/', authenticate, requireEligibleClient, (req, res) => {
   }
 });
 
-// Update case (status, hearing date/time, court name, activity note)
 router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
   const activeUser = req.user;
   const { id } = req.params;
