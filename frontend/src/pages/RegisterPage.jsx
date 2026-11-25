@@ -96,6 +96,7 @@ export default function RegisterPage() {
 
       if (res.success) {
         if (role === 'lawyer') navigate('/dashboard/lawyer');
+        else if (role === 'admin') navigate('/dashboard/admin');
         else navigate('/dashboard/client');
       }
     } catch (err) {
@@ -344,7 +345,11 @@ export default function RegisterPage() {
         <button
           type="submit"
           disabled={loading}
-          className="w-full py-3 px-4 bg-bdGreen-800 hover:bg-bdGreen-700 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] disabled:opacity-60 disabled:cursor-not-allowed text-white rounded-xl font-semibold text-sm transition-all duration-200 shadow-md shadow-bdGreen-900/15 flex items-center justify-center gap-2"
+          className={`w-full py-3 px-4 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] disabled:opacity-60 disabled:cursor-not-allowed text-white rounded-xl font-semibold text-sm transition-all duration-200 shadow-md flex items-center justify-center gap-2 ${
+            role === 'admin'
+              ? 'bg-purple-700 hover:bg-purple-600 shadow-purple-900/15'
+              : 'bg-bdGreen-800 hover:bg-bdGreen-700 shadow-bdGreen-900/15'
+          }`}
         >
           {loading ? (
             <>
@@ -354,7 +359,11 @@ export default function RegisterPage() {
           ) : (
             <>
               <span>
-                {role === 'lawyer'
+                {role === 'admin'
+                  ? isBn
+                    ? 'অ্যাডমিন অ্যাকাউন্ট তৈরি করুন'
+                    : 'Register as Administrator'
+                  : role === 'lawyer'
                   ? isBn
                     ? 'আইনজীবী অ্যাকাউন্ট তৈরি করুন'
                     : 'Register as Advocate'

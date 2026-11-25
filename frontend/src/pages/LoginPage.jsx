@@ -155,7 +155,11 @@ export default function LoginPage() {
       <form onSubmit={handleSubmit} className="space-y-4 animate-tab-left">
         <div>
           <label htmlFor="login-email" className="block text-xs font-semibold text-slate-700 mb-1.5">
-            {roleTab === 'lawyer'
+            {roleTab === 'admin'
+              ? isBn
+                ? 'অ্যাডমিন ইমেইল'
+                : 'Administrator Email'
+              : roleTab === 'lawyer'
               ? isBn
                 ? 'আইনজীবীর ইমেইল'
                 : 'Advocate Email Address'
@@ -171,7 +175,7 @@ export default function LoginPage() {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder={roleTab === 'lawyer' ? 'tanvir@lawbd.com' : 'client@lawbd.com'}
+              placeholder={roleTab === 'admin' ? 'admin@lawbd.com' : roleTab === 'lawyer' ? 'tanvir@lawbd.com' : 'client@lawbd.com'}
               className={AUTH_INPUT_CLASS}
               required
             />
@@ -237,7 +241,11 @@ export default function LoginPage() {
         <button
           type="submit"
           disabled={loading}
-          className="w-full py-3 px-4 bg-bdGreen-800 hover:bg-bdGreen-700 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] disabled:opacity-60 disabled:cursor-not-allowed text-white rounded-xl font-semibold text-sm transition-all duration-200 shadow-md shadow-bdGreen-900/15 flex items-center justify-center gap-2 cursor-pointer"
+          className={`w-full py-3 px-4 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] disabled:opacity-60 disabled:cursor-not-allowed text-white rounded-xl font-semibold text-sm transition-all duration-200 shadow-md flex items-center justify-center gap-2 cursor-pointer ${
+            roleTab === 'admin'
+              ? 'bg-purple-700 hover:bg-purple-600 shadow-purple-900/15'
+              : 'bg-bdGreen-800 hover:bg-bdGreen-700 shadow-bdGreen-900/15'
+          }`}
         >
           {loading ? (
             <>
@@ -247,7 +255,11 @@ export default function LoginPage() {
           ) : (
             <>
               <span>
-                {roleTab === 'lawyer'
+                {roleTab === 'admin'
+                  ? isBn
+                    ? 'অ্যাডমিন কন্ট্রোল প্যানেলে প্রবেশ করুন'
+                    : 'Sign In as Administrator'
+                  : roleTab === 'lawyer'
                   ? isBn
                     ? 'আইনজীবী চেম্বারে লগইন করুন'
                     : 'Sign In to Advocate Chamber'

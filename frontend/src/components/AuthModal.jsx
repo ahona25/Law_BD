@@ -555,12 +555,20 @@ export default function AuthModal({
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] shadow-md flex items-center justify-center gap-2 mt-2"
+                className={`w-full py-3 text-white rounded-xl font-bold text-xs sm:text-sm transition-all duration-200 transform hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.99] shadow-md flex items-center justify-center gap-2 mt-2 ${
+                  selectedRole === 'admin'
+                    ? 'bg-purple-700 hover:bg-purple-600'
+                    : 'bg-bdGreen-800 hover:bg-bdGreen-700'
+                }`}
               >
                 <span>
                   {loading
                     ? 'Creating Account...'
-                    : (selectedRole === 'lawyer' ? 'Register Advocate Account' : 'Register Citizen Account')}
+                    : (selectedRole === 'admin'
+                        ? (lang === 'bn' ? 'অ্যাডমিনিস্ট্রেটর অ্যাকাউন্ট তৈরি করুন' : 'Register Platform Administrator')
+                        : selectedRole === 'lawyer'
+                        ? (lang === 'bn' ? 'আইনজীবী অ্যাকাউন্ট নিবন্ধন করুন' : 'Register Advocate Account')
+                        : (lang === 'bn' ? 'নাগরিক অ্যাকাউন্ট নিবন্ধন করুন' : 'Register Citizen Account'))}
                 </span>
                 <CheckCircle2 className="w-4 h-4 text-emerald-300" />
               </button>
