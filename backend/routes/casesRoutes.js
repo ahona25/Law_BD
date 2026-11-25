@@ -282,6 +282,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
     updates.title = title;
   }
 
+
   const prevStatus = normalizeStatus(existing.status);
   const nextStatus = status ? normalizeStatus(status) : prevStatus;
   if (status && nextStatus !== prevStatus) {
