@@ -377,6 +377,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
   });
 });
 
+
 router.post('/:id/documents', authenticate, requireEligibleClient, upload.single('file'), (req, res) => {
   const activeUser = req.user;
   const { id } = req.params;
