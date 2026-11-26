@@ -335,7 +335,6 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
       actor: activeUser.name
     });
 
-
     addCaseNotification(
       existing,
       'hearing_change',
@@ -344,6 +343,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
       activeUser.name
     );
   }
+
 
   if (note && note.trim()) {
     const currentNotes = existing.private_notes || [];
