@@ -366,6 +366,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
     );
   }
 
+
   updates.history = history;
   const updated = db.update('cases', id, updates);
 
@@ -376,7 +377,6 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
   });
 });
 
-// Upload document or court order to a case
 router.post('/:id/documents', authenticate, requireEligibleClient, upload.single('file'), (req, res) => {
   const activeUser = req.user;
   const { id } = req.params;
