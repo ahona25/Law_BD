@@ -306,6 +306,8 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
     );
   }
 
+
+
   const hearingDateChanged =
     next_hearing_date !== undefined && next_hearing_date !== existing.next_hearing_date;
   const hearingTimeChanged =
