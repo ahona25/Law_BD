@@ -306,8 +306,6 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
     );
   }
 
-
-
   const hearingDateChanged =
     next_hearing_date !== undefined && next_hearing_date !== existing.next_hearing_date;
   const hearingTimeChanged =
@@ -326,6 +324,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
       ? `Hearing updated: ${targetDate}${targetTime ? ` at ${targetTime}` : ''} · ${targetCourt}.`
       : `Court updated to ${targetCourt}.`;
 
+
     history.push({
       id: `hist-${Date.now()}-hearing`,
       date: today,
@@ -335,6 +334,7 @@ router.put('/:id', authenticate, requireEligibleClient, (req, res) => {
       details: detail,
       actor: activeUser.name
     });
+
 
     addCaseNotification(
       existing,
