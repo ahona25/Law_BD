@@ -508,12 +508,17 @@ html.dark .text-purple-900 {
     visibility: hidden;
   }
   .printable-area, .printable-area * {
-    visibility: visible;
+    visibility: visible !important;
+    color: #000000 !important;
   }
   .printable-area {
     position: absolute;
     left: 0;
     top: 0;
     width: 100%;
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    box-shadow: none !important;
   }
 }
