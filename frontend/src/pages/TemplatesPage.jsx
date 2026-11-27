@@ -173,8 +173,8 @@ export default function TemplatesPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FAF9] py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-[#F8FAF9] py-12 print-reset-layout">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 print-reset-layout">
 
         {/* Header */}
         <div className="no-print mb-8">
@@ -191,7 +191,7 @@ export default function TemplatesPage() {
         </div>
 
         {/* Template Selector & Editor Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 print-reset-layout">
 
           {/* Left Column: Template List */}
           <div className="no-print space-y-3">
