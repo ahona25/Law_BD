@@ -109,6 +109,9 @@ export default function LawyersPage() {
     'Domestic Violence',
     'Dower & Denmohur',
     'Family & Divorce',
+    'Fundamental Rights',
+    'High Court Appeals',
+    'Industrial Disputes',
     'Labour & Workplace',
     'Land & Property'
   ];
