@@ -91,14 +91,18 @@ export default function LawyersPage() {
 
   const specialtiesList = [
     'All Specialties',
+    'Anticipatory Bail',
+    'Bail & Remand',
+    'Cheque Dishonour',
+    'Child Custody',
+    'Civil Law',
+    'Criminal Appeals',
     'Criminal Law',
-    'Land & Property',
-    'Family & Divorce',
     'Cybercrime',
     'Domestic Violence',
-    'Cheque Dishonour',
+    'Family & Divorce',
     'Labour & Workplace',
-    'Civil Law'
+    'Land & Property'
   ];
 
   const divisionsList = [
