@@ -103,8 +103,11 @@ export default function LawyersPage() {
     'Corporate & Company Law',
     'Criminal Appeals',
     'Criminal Law',
+    'Cyber Security Act 2023',
     'Cybercrime',
+    'Digital Safety',
     'Domestic Violence',
+    'Dower & Denmohur',
     'Family & Divorce',
     'Labour & Workplace',
     'Land & Property'
