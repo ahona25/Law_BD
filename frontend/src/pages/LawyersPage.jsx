@@ -117,7 +117,10 @@ export default function LawyersPage() {
     'Land Crime Act 2023',
     'Matrimonial Disputes',
     'Mutation & Khatian',
-    'Public Interest Litigation (PIL)'
+    'Public Interest Litigation (PIL)',
+    'Sessions Trial',
+    'Title Suits',
+    'Writ Petitions'
   ];
 
   const divisionsList = [
