@@ -376,7 +376,7 @@ export default function TemplatesPage() {
               )}
 
               {/* Printable Template Canvas — exact statutory format preserved */}
-              <div className="printable-area bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xs text-xs sm:text-sm font-mono leading-relaxed whitespace-pre-wrap text-slate-800 print:bg-white print:text-black print:border-0 print:shadow-none">
+              <div className="printable-area printable-template bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xs text-xs sm:text-sm font-mono leading-relaxed whitespace-pre-wrap text-slate-800 print:bg-white print:text-black print:border-0 print:shadow-none">
                 {renderedContent}
               </div>
 
