@@ -113,7 +113,9 @@ export default function LawyersPage() {
     'High Court Appeals',
     'Industrial Disputes',
     'Labour & Workplace',
-    'Land & Property'
+    'Land & Property',
+    'Land Crime Act 2023',
+    'Matrimonial Disputes'
   ];
 
   const divisionsList = [
