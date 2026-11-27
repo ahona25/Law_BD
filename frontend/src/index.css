@@ -486,6 +486,24 @@ html.dark .text-purple-900 {
 
 /* Print styling for Appointment Passes and Legal Templates */
 @media print {
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  header, nav, footer, .no-print {
+    display: none !important;
+  }
+
   body * {
     visibility: hidden;
   }
@@ -497,8 +515,5 @@ html.dark .text-purple-900 {
     left: 0;
     top: 0;
     width: 100%;
-  }
-  .no-print {
-    display: none !important;
   }
 }
