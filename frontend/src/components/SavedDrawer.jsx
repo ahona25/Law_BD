@@ -1,34 +1,51 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { X, Bookmark, Trash2, ArrowRight, Scale, User, ShieldCheck } from 'lucide-react';
+import { X, Bookmark, Trash2, ArrowRight, Scale, User, ShieldCheck, BookOpen } from 'lucide-react';
 import { useBookmarks } from '../context/BookmarkContext';
 import { useLanguage } from '../context/LanguageContext';
 import { api } from '../services/api';
 
 export default function SavedDrawer() {
-  const { savedLaws, savedLawyers, isSavedDrawerOpen, setIsSavedDrawerOpen, toggleLawBookmark, toggleLawyerBookmark } = useBookmarks();
+  const {
+    savedLaws,
+    savedLawyers,
+    savedTerms,
+    savedArticles,
+    savedGuides,
+    totalAwarenessSaved,
+    isSavedDrawerOpen,
+    setIsSavedDrawerOpen,
+    toggleLawBookmark,
+    toggleLawyerBookmark,
+    toggleTermBookmark,
+    toggleArticleBookmark,
+    toggleGuideBookmark
+  } = useBookmarks();
   const { lang } = useLanguage();
   const [activeTab, setActiveTab] = useState('laws');
   const [lawsData, setLawsData] = useState([]);
   const [lawyersData, setLawyersData] = useState([]);
+  const [termsData, setTermsData] = useState([]);
+  const [articlesData, setArticlesData] = useState([]);
+  const [guidesData, setGuidesData] = useState([]);
 
   useEffect(() => {
     if (isSavedDrawerOpen) {
-      // Load laws and lawyers to match IDs
-      api.getLaws().then(res => {
-        if (res.success) setLawsData(res.laws);
-      }).catch(() => { });
-
-      api.getLawyers().then(res => {
-        if (res.success) setLawyersData(res.lawyers);
-      }).catch(() => { });
+      api.getLaws().then((res) => { if (res.success) setLawsData(res.laws); }).catch(() => {});
+      api.getLawyers().then((res) => { if (res.success) setLawyersData(res.lawyers); }).catch(() => {});
+      api.getDictionary().then((res) => { if (res.success) setTermsData(res.terms || []); }).catch(() => {});
+      api.getArticles().then((res) => { if (res.success) setArticlesData(res.articles || []); }).catch(() => {});
+      api.getGuides().then((res) => { if (res.success) setGuidesData(res.guides || []); }).catch(() => {});
     }
   }, [isSavedDrawerOpen]);
 
   if (!isSavedDrawerOpen) return null;
 
-  const matchedLaws = lawsData.filter(l => savedLaws.includes(l.id));
-  const matchedLawyers = lawyersData.filter(l => savedLawyers.includes(Number(l.id)));
+  const matchedLaws = lawsData.filter((l) => savedLaws.includes(l.id));
+  const matchedLawyers = lawyersData.filter((l) => savedLawyers.includes(Number(l.id)));
+  const matchedTerms = termsData.filter((t) => savedTerms.includes(String(t.id)));
+  const matchedArticles = articlesData.filter((a) => savedArticles.includes(String(a.id)));
+  const matchedGuides = guidesData.filter((g) => savedGuides.includes(String(g.id)));
 
   return (
     <div className="fixed inset-0 z-50 overflow-hidden">
@@ -40,7 +57,6 @@ export default function SavedDrawer() {
 
       <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
         <div className="w-screen max-w-md bg-white shadow-2xl flex flex-col">
-
           {/* Header */}
           <div className="p-6 bg-bdGreen-800 text-white flex items-center justify-between">
             <div className="flex items-center gap-2.5">
@@ -49,10 +65,12 @@ export default function SavedDrawer() {
               </div>
               <div>
                 <h3 className="font-serif font-bold text-lg">
-                  {lang === 'bn' ? 'সংরক্ষিত আইনি বিষয় ও আইনজীবী' : 'Saved Laws & Advocates'}
+                  {lang === 'bn' ? 'সংরক্ষিত আইনি তালিকা' : 'Saved Bookmarks'}
                 </h3>
                 <p className="text-xs text-emerald-100">
-                  {savedLaws.length} {lang === 'bn' ? 'টি আইন' : 'Laws'} · {savedLawyers.length} {lang === 'bn' ? 'জন আইনজীবী' : 'Advocates'}
+                  {savedLaws.length} {lang === 'bn' ? 'আইন' : 'Laws'} · {savedLawyers.length}{' '}
+                  {lang === 'bn' ? 'আইনজীবী' : 'Advocates'} · {totalAwarenessSaved}{' '}
+                  {lang === 'bn' ? 'শিক্ষা' : 'Hub'}
                 </p>
               </div>
             </div>
@@ -68,31 +86,42 @@ export default function SavedDrawer() {
           <div className="flex border-b border-slate-200 bg-slate-50">
             <button
               onClick={() => setActiveTab('laws')}
-              className={`flex-1 py-3 text-xs font-bold uppercase tracking-wider transition-all border-b-2 flex items-center justify-center gap-2 ${activeTab === 'laws'
-                ? 'border-bdGreen-800 text-bdGreen-900 bg-white'
-                : 'border-transparent text-slate-500 hover:text-slate-800'
-                }`}
+              className={`flex-1 py-3 text-[11px] font-bold uppercase tracking-wider transition-all border-b-2 flex items-center justify-center gap-1.5 ${
+                activeTab === 'laws'
+                  ? 'border-bdGreen-800 text-bdGreen-900 bg-white'
+                  : 'border-transparent text-slate-500 hover:text-slate-800'
+              }`}
             >
-              <Scale className="w-4 h-4 text-bdGreen-700" />
-              <span>{lang === 'bn' ? 'সংরক্ষিত আইন' : 'Saved Laws'} ({savedLaws.length})</span>
+              <Scale className="w-3.5 h-3.5 text-bdGreen-700" />
+              <span>{lang === 'bn' ? 'আইন' : 'Laws'} ({savedLaws.length})</span>
             </button>
             <button
               onClick={() => setActiveTab('lawyers')}
-              className={`flex-1 py-3 text-xs font-bold uppercase tracking-wider transition-all border-b-2 flex items-center justify-center gap-2 ${activeTab === 'lawyers'
-                ? 'border-bdGreen-800 text-bdGreen-900 bg-white'
-                : 'border-transparent text-slate-500 hover:text-slate-800'
-                }`}
+              className={`flex-1 py-3 text-[11px] font-bold uppercase tracking-wider transition-all border-b-2 flex items-center justify-center gap-1.5 ${
+                activeTab === 'lawyers'
+                  ? 'border-bdGreen-800 text-bdGreen-900 bg-white'
+                  : 'border-transparent text-slate-500 hover:text-slate-800'
+              }`}
             >
-              <User className="w-4 h-4 text-bdGreen-700" />
-              <span>{lang === 'bn' ? 'সংরক্ষিত আইনজীবী' : 'Bookmarked Advocates'} ({savedLawyers.length})</span>
+              <User className="w-3.5 h-3.5 text-bdGreen-700" />
+              <span>{lang === 'bn' ? 'আইনজীবী' : 'Lawyers'} ({savedLawyers.length})</span>
+            </button>
+            <button
+              onClick={() => setActiveTab('hub')}
+              className={`flex-1 py-3 text-[11px] font-bold uppercase tracking-wider transition-all border-b-2 flex items-center justify-center gap-1.5 ${
+                activeTab === 'hub'
+                  ? 'border-bdGreen-800 text-bdGreen-900 bg-white'
+                  : 'border-transparent text-slate-500 hover:text-slate-800'
+              }`}
+            >
+              <BookOpen className="w-3.5 h-3.5 text-bdGreen-700" />
+              <span>{lang === 'bn' ? 'শিক্ষা' : 'Hub'} ({totalAwarenessSaved})</span>
             </button>
           </div>
 
-
-
           {/* List Content */}
           <div className="flex-1 overflow-y-auto p-4 space-y-3">
-            {activeTab === 'laws' ? (
+            {activeTab === 'laws' && (
               matchedLaws.length > 0 ? (
                 matchedLaws.map((law) => (
                   <div
@@ -140,10 +169,9 @@ export default function SavedDrawer() {
                   <p className="text-xs">Click the bookmark icon on any law to save it here for quick reference.</p>
                 </div>
               )
+            )}
 
-
-
-            ) : (
+            {activeTab === 'lawyers' && (
               matchedLawyers.length > 0 ? (
                 matchedLawyers.map((lawyer) => (
                   <div
@@ -158,9 +186,7 @@ export default function SavedDrawer() {
                         <div>
                           <div className="flex items-center gap-1.5">
                             <h4 className="font-bold text-sm text-slate-900">{lawyer.name}</h4>
-                            {lawyer.verified && (
-                              <ShieldCheck className="w-3.5 h-3.5 text-bdGreen-600" />
-                            )}
+                            {lawyer.verified && <ShieldCheck className="w-3.5 h-3.5 text-bdGreen-600" />}
                           </div>
                           <p className="text-[11px] text-slate-500">{lawyer.courtLevel}</p>
                         </div>
@@ -203,6 +229,108 @@ export default function SavedDrawer() {
                 </div>
               )
             )}
+
+            {activeTab === 'hub' && (
+              totalAwarenessSaved > 0 ? (
+                <div className="space-y-3">
+                  {matchedTerms.map((term) => (
+                    <div key={`term-${term.id}`} className="p-3.5 rounded-xl border border-slate-200 bg-slate-50/50 hover:bg-emerald-50/30 transition-all">
+                      <div className="flex items-start justify-between gap-2">
+                        <div>
+                          <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-100 text-bdGreen-800">
+                            {lang === 'bn' ? 'আইনি শব্দকোষ' : 'Dictionary'} · {term.category}
+                          </span>
+                          <h4 className="font-bold text-sm text-slate-900 mt-1">
+                            {lang === 'bn' ? term.bangla || term.term : term.term}
+                          </h4>
+                        </div>
+                        <button onClick={() => toggleTermBookmark(term.id)} className="text-slate-400 hover:text-bdRed-600 p-1">
+                          <Trash2 className="w-4 h-4" />
+                        </button>
+                      </div>
+                      <div className="mt-2 pt-2 border-t border-slate-200/60 flex justify-end">
+                        <Link
+                          to={`/awareness/term/${term.id}`}
+                          onClick={() => setIsSavedDrawerOpen(false)}
+                          className="text-xs text-bdGreen-800 font-semibold hover:underline flex items-center gap-1"
+                        >
+                          <span>{lang === 'bn' ? 'বিস্তারিত পড়ুন' : 'View Term'}</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      </div>
+                    </div>
+                  ))}
+
+                  {matchedArticles.map((art) => (
+                    <div key={`art-${art.id}`} className="p-3.5 rounded-xl border border-slate-200 bg-slate-50/50 hover:bg-emerald-50/30 transition-all">
+                      <div className="flex items-start justify-between gap-2">
+                        <div>
+                          <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-blue-100 text-blue-800">
+                            {lang === 'bn' ? 'আর্টিকেল' : 'Article'} · {art.category}
+                          </span>
+                          <h4 className="font-bold text-sm text-slate-900 mt-1">
+                            {lang === 'bn' ? art.bangla_title || art.title : art.title}
+                          </h4>
+                        </div>
+                        <button onClick={() => toggleArticleBookmark(art.id)} className="text-slate-400 hover:text-bdRed-600 p-1">
+                          <Trash2 className="w-4 h-4" />
+                        </button>
+                      </div>
+                      <div className="mt-2 pt-2 border-t border-slate-200/60 flex justify-end">
+                        <Link
+                          to={`/awareness/article/${art.id}`}
+                          onClick={() => setIsSavedDrawerOpen(false)}
+                          className="text-xs text-bdGreen-800 font-semibold hover:underline flex items-center gap-1"
+                        >
+                          <span>{lang === 'bn' ? 'আর্টিকেল পড়ুন' : 'Read Article'}</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      </div>
+                    </div>
+                  ))}
+
+                  {matchedGuides.map((guide) => (
+                    <div key={`guide-${guide.id}`} className="p-3.5 rounded-xl border border-slate-200 bg-slate-50/50 hover:bg-emerald-50/30 transition-all">
+                      <div className="flex items-start justify-between gap-2">
+                        <div>
+                          <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-100 text-amber-800">
+                            {lang === 'bn' ? 'ধাপে ধাপে গাইড' : 'Legal Guide'} · {guide.category}
+                          </span>
+                          <h4 className="font-bold text-sm text-slate-900 mt-1">
+                            {lang === 'bn' ? guide.bangla_title || guide.title : guide.title}
+                          </h4>
+                        </div>
+                        <button onClick={() => toggleGuideBookmark(guide.id)} className="text-slate-400 hover:text-bdRed-600 p-1">
+                          <Trash2 className="w-4 h-4" />
+                        </button>
+                      </div>
+                      <div className="mt-2 pt-2 border-t border-slate-200/60 flex justify-end">
+                        <Link
+                          to={`/awareness/guide/${guide.id}`}
+                          onClick={() => setIsSavedDrawerOpen(false)}
+                          className="text-xs text-bdGreen-800 font-semibold hover:underline flex items-center gap-1"
+                        >
+                          <span>{lang === 'bn' ? 'গাইড দেখুন' : 'Open Guide'}</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="text-center py-16 text-slate-400 space-y-2">
+                  <BookOpen className="w-10 h-10 mx-auto text-slate-300 stroke-[1.5]" />
+                  <p className="text-sm font-medium">
+                    {lang === 'bn' ? 'কোনো আইনি শব্দ, আর্টিকেল বা গাইড সংরক্ষিত নেই' : 'No saved education items yet'}
+                  </p>
+                  <p className="text-xs">
+                    {lang === 'bn'
+                      ? 'আইনি সচেতনতা কেন্দ্র থেকে শব্দকোষ, আর্টিকেল বা গাইড বুকমার্ক করুন।'
+                      : 'Bookmark terms, articles, or step-by-step guides from the Legal Awareness Hub.'}
+                  </p>
+                </div>
+              )
+            )}
           </div>
 
           {/* Drawer Footer */}
@@ -211,7 +339,7 @@ export default function SavedDrawer() {
               onClick={() => setIsSavedDrawerOpen(false)}
               className="w-full py-2 bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold text-xs rounded-lg transition-colors"
             >
-              Close Drawer
+              {lang === 'bn' ? 'বন্ধ করুন' : 'Close Drawer'}
             </button>
           </div>
         </div>

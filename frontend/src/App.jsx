@@ -20,6 +20,7 @@ import LawyerProfilePage from './pages/LawyerProfilePage';
 import BookingPage from './pages/BookingPage';
 import CourtsPage from './pages/CourtsPage';
 import AwarenessPage from './pages/AwarenessPage';
+import AwarenessDetailPage from './pages/AwarenessDetailPage';
 import TemplatesPage from './pages/TemplatesPage';
 import EmergencyPage from './pages/EmergencyPage';
 import AmendmentsPage from './pages/AmendmentsPage';
@@ -55,6 +56,7 @@ export default function App() {
                   <Route path="/courts" element={<CourtsPage />} />
                   <Route path="/compare-lawyers" element={<CourtsPage />} />
                   <Route path="/awareness" element={<AwarenessPage />} />
+                  <Route path="/awareness/:type/:id" element={<AwarenessDetailPage />} />
                   <Route path="/case-tracking" element={<CaseTrackingPage />} />
                   <Route path="/templates" element={<TemplatesPage />} />
                   <Route path="/emergency" element={<EmergencyPage />} />

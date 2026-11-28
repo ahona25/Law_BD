@@ -329,15 +329,15 @@ export const api = {
   updateUserStatus: (id, status) => request(`/admin/users/${id}/status`, { method: 'PATCH', body: JSON.stringify({ status }) }),
   getAuditLogs: () => request('/admin/audit-logs'),
 
-  // Content
+  // Content & Legal Awareness Hub
+  getAwarenessCategories: () => request('/content/categories'),
   getDictionary: (params = {}) => {
     const query = new URLSearchParams(params).toString();
-    return withSupabaseFallback(
-      () => getSupabaseDictionary(params),
-      () => request(`/content/dictionary${query ? `?${query}` : ''}`),
-      (res) => Array.isArray(res.terms) && res.terms.length > 0
+    return request(`/content/dictionary${query ? `?${query}` : ''}`).catch(() =>
+      isSupabaseConfigured() ? getSupabaseDictionary(params) : Promise.reject(new Error('Failed to load dictionary'))
     );
   },
+  getDictionaryTermById: (id) => request(`/content/dictionary/${encodeURIComponent(id)}`),
   getEmergencyResources: () =>
     withSupabaseFallback(
       () => getSupabaseEmergencyResources(),
@@ -350,10 +350,22 @@ export const api = {
       () => request('/content/checklists'),
       (res) => Array.isArray(res.checklists) && res.checklists.length > 0
     ),
-  getArticles: () =>
-    withSupabaseFallback(
-      () => getSupabaseArticles(),
-      () => request('/content/articles'),
-      (res) => Array.isArray(res.articles) && res.articles.length > 0
-    )
+  getArticles: (params = {}) => {
+    const query = new URLSearchParams(params).toString();
+    return request(`/content/articles${query ? `?${query}` : ''}`).catch(() =>
+      isSupabaseConfigured() ? getSupabaseArticles() : Promise.reject(new Error('Failed to load articles'))
+    );
+  },
+  getArticleById: (id) => request(`/content/articles/${encodeURIComponent(id)}`),
+  getGuides: (params = {}) => {
+    const query = new URLSearchParams(params).toString();
+    return request(`/content/guides${query ? `?${query}` : ''}`);
+  },
+  getGuideById: (id) => request(`/content/guides/${encodeURIComponent(id)}`),
+  getAwarenessBookmarks: () => request('/content/bookmarks'),
+  toggleAwarenessBookmark: (itemType, itemId) =>
+    request('/content/bookmarks/toggle', {
+      method: 'POST',
+      body: JSON.stringify({ itemType, itemId })
+    })
 };

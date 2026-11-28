@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   Sparkles,
   Send,
@@ -262,6 +262,9 @@ Describe your legal matter below to begin:`
     scrollToBottomIfNear();
   }, [messages, loading]);
 
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialPromptHandledRef = useRef(false);
+
   // Check backend AI readiness on mount
   useEffect(() => {
     api.getAiStatus()
@@ -273,6 +276,16 @@ Describe your legal matter below to begin:`
         setAiStatus({ activeProvider: 'Grounded BD Statutory Engine' });
       });
   }, []);
+
+  // Auto-submit contextual question when navigated via /ai-assistant?prompt=...
+  useEffect(() => {
+    const promptParam = searchParams.get('prompt');
+    if (promptParam && promptParam.trim() && !initialPromptHandledRef.current) {
+      initialPromptHandledRef.current = true;
+      handleSend(promptParam.trim());
+      setSearchParams({}, { replace: true });
+    }
+  }, [searchParams]);
 
   const handleSend = async (customPrompt) => {
     const textToSend = customPrompt || input;
