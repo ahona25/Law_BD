@@ -1,18 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
   Scale,
   Search,
-  Filter,
   Bookmark,
   ArrowRight,
   ShieldAlert,
-  CheckCircle,
-  FileText,
-  ChevronRight,
   Layers,
   PanelLeftClose,
-  PanelLeftOpen
+  PanelLeftOpen,
+  ChevronDown,
+  X,
+  SlidersHorizontal,
+  BookOpen,
+  Gavel
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useBookmarks } from '../context/BookmarkContext';
@@ -20,31 +21,155 @@ import { ALL_30_LEGAL_CATEGORIES } from '../data/categoriesData';
 import { api } from '../services/api';
 import SequentialSidebar from '../components/SequentialSidebar';
 
+// ─── Status options config ─────────────────────────────────────────────────
+const STATUS_OPTIONS = [
+  {
+    value: 'all',
+    label: 'All Legal Status',
+    label_bn: 'সকল আইনি অবস্থা',
+    color: 'text-slate-600',
+    dot: 'bg-slate-400',
+    desc: 'Show every statute regardless of status'
+  },
+  {
+    value: 'current',
+    label: 'Current / Enacted',
+    label_bn: 'বর্তমান / কার্যকর আইন',
+    color: 'text-emerald-700',
+    dot: 'bg-emerald-500',
+    desc: 'Laws actively in force today'
+  },
+  {
+    value: 'amended',
+    label: 'Amended',
+    label_bn: 'সংশোধিত আইন',
+    color: 'text-amber-700',
+    dot: 'bg-amber-500',
+    desc: 'Laws that have been modified since enactment'
+  },
+  {
+    value: 'repealed',
+    label: 'Repealed',
+    label_bn: 'বাতিল আইন',
+    color: 'text-rose-700',
+    dot: 'bg-rose-500',
+    desc: 'Laws no longer in force'
+  },
+];
+
+// ─── Status Badge ──────────────────────────────────────────────────────────
+function StatusBadge({ status }) {
+  const map = {
+    current: 'bg-emerald-100 text-emerald-800',
+    active: 'bg-emerald-100 text-emerald-800',
+    enacted: 'bg-emerald-100 text-emerald-800',
+    amended: 'bg-amber-100 text-amber-800',
+    repealed: 'bg-rose-100 text-rose-800',
+  };
+  const cls = map[(status || 'current').toLowerCase()] || 'bg-slate-100 text-slate-700';
+  return (
+    <span className={`px-2 py-0.5 text-[10px] font-bold uppercase rounded tracking-wide ${cls}`}>
+      {status || 'current'}
+    </span>
+  );
+}
+
+// ─── Custom Status Dropdown ────────────────────────────────────────────────
+function StatusDropdown({ value, onChange, lang }) {
+  const [open, setOpen] = useState(false);
+  const selected = STATUS_OPTIONS.find(o => o.value === value) || STATUS_OPTIONS[0];
+
+  const handleSelect = (val) => {
+    onChange(val);
+    setOpen(false);
+  };
+
+  return (
+    <div className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen(prev => !prev)}
+        className="flex items-center gap-2 px-3.5 py-2 rounded-xl border border-slate-200 bg-white
+                   text-xs font-semibold text-slate-700 hover:border-bdGreen-800 focus:outline-none
+                   focus:border-bdGreen-800 transition-colors shadow-xs min-w-[180px] justify-between
+                   dark:bg-slate-800 dark:border-slate-600 dark:text-slate-200"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+      >
+        <span className="flex items-center gap-2">
+          <span className={`w-2 h-2 rounded-full ${selected.dot} shrink-0`} />
+          <span>{lang === 'bn' ? selected.label_bn : selected.label}</span>
+        </span>
+        <ChevronDown className={`w-3.5 h-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
+      </button>
+
+      {open && (
+        <>
+          {/* Overlay to close on outside click */}
+          <div className="fixed inset-0 z-20" onClick={() => setOpen(false)} />
+          <div
+            role="listbox"
+            className="absolute right-0 top-full mt-1 z-30 bg-white dark:bg-slate-800 border
+                       border-slate-200 dark:border-slate-600 rounded-2xl shadow-xl overflow-hidden
+                       min-w-[220px]"
+          >
+            {STATUS_OPTIONS.map(opt => {
+              const isActive = opt.value === value;
+              return (
+                <button
+                  key={opt.value}
+                  role="option"
+                  aria-selected={isActive}
+                  onClick={() => handleSelect(opt.value)}
+                  className={`w-full flex items-start gap-3 px-4 py-3 text-left hover:bg-slate-50
+                              dark:hover:bg-slate-700 transition-colors border-b border-slate-100
+                              dark:border-slate-700 last:border-0
+                              ${isActive ? 'bg-emerald-50 dark:bg-emerald-900/30' : ''}`}
+                >
+                  <span className={`mt-1 w-2 h-2 rounded-full ${opt.dot} shrink-0`} />
+                  <span>
+                    <span className={`block text-xs font-bold ${opt.color} dark:brightness-125`}>
+                      {lang === 'bn' ? opt.label_bn : opt.label}
+                    </span>
+                    <span className="block text-[10px] text-slate-400 mt-0.5 dark:text-slate-500">
+                      {opt.desc}
+                    </span>
+                  </span>
+                  {isActive && (
+                    <span className="ml-auto text-bdGreen-800 dark:text-emerald-400 font-bold text-xs">✓</span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+// ─── Main Page ─────────────────────────────────────────────────────────────
 export default function LawsPage() {
   const { lang } = useLanguage();
   const { savedLaws, toggleLawBookmark } = useBookmarks();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const [laws, setLaws] = useState([]);
-  const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
   const [sidebarExpanded, setSidebarExpanded] = useState(true);
   const [drawerOpen, setDrawerOpen] = useState(false);
 
-  const currentCategory = searchParams.get('category') || 'all';
+  const currentCategory   = searchParams.get('category')    || 'all';
   const currentSubcategory = searchParams.get('subcategory') || '';
-  const currentSearch = searchParams.get('q') || '';
-  const currentStatus = searchParams.get('status') || 'all';
+  const currentSearch     = searchParams.get('q')           || '';
+  const currentStatus     = searchParams.get('status')      || 'all';
 
   const [searchInput, setSearchInput] = useState(currentSearch);
 
-  useEffect(() => {
+  // Sync local input if URL param changes from outside (e.g. sidebar click)
+  useEffect(() => { setSearchInput(currentSearch); }, [currentSearch]);
 
-    api.getCategories().then(res => {
-      if (res.success) setCategories(res.categories);
-    }).catch(() => { });
-  }, []);
-
+  // ── Fetch laws whenever any filter changes ──────────────────────────────
   useEffect(() => {
     setLoading(true);
     api.getLaws({
@@ -52,15 +177,13 @@ export default function LawsPage() {
       category: currentCategory,
       subcategory: currentSubcategory,
       status: currentStatus
-    }).then(res => {
-      if (res.success) setLaws(res.laws);
-    }).catch(err => {
-      console.error('Failed to load laws:', err);
-    }).finally(() => {
-      setLoading(false);
-    });
+    })
+      .then(res => { if (res.success) setLaws(res.laws); })
+      .catch(err => { console.error('Failed to load laws:', err); setLaws([]); })
+      .finally(() => setLoading(false));
   }, [currentCategory, currentSubcategory, currentSearch, currentStatus]);
 
+  // ── Handlers ────────────────────────────────────────────────────────────
   const handleSearch = (e) => {
     e.preventDefault();
     const params = new URLSearchParams(searchParams);
@@ -72,21 +195,16 @@ export default function LawsPage() {
     setSearchParams(params);
   };
 
-  const handleCategorySelect = (catId, subcategory = null) => {
+  const handleCategorySelect = useCallback((catId, subcategory = null) => {
     const params = new URLSearchParams();
-    if (catId && catId !== 'all') {
-      params.set('category', catId);
-    }
-    if (subcategory) {
-      params.set('subcategory', subcategory);
-    }
+    // Preserve status filter when switching categories
+    if (currentStatus && currentStatus !== 'all') params.set('status', currentStatus);
+    if (catId && catId !== 'all') params.set('category', catId);
+    if (subcategory) params.set('subcategory', subcategory);
     setSearchParams(params);
-  };
+  }, [currentStatus, setSearchParams]);
 
-
-
-
-  const handleStatusChange = (status) => {
+  const handleStatusChange = useCallback((status) => {
     const params = new URLSearchParams(searchParams);
     if (status === 'all') {
       params.delete('status');
@@ -94,41 +212,63 @@ export default function LawsPage() {
       params.set('status', status);
     }
     setSearchParams(params);
-  };
+  }, [searchParams, setSearchParams]);
 
   const clearAllFilters = () => {
     setSearchInput('');
     setSearchParams({});
   };
 
+  const removeFilter = (key) => {
+    const params = new URLSearchParams(searchParams);
+    params.delete(key);
+    if (key === 'q') setSearchInput('');
+    setSearchParams(params);
+  };
+
   const matchedCategoryObj = ALL_30_LEGAL_CATEGORIES.find(c => c.id === currentCategory);
+  const selectedStatusObj  = STATUS_OPTIONS.find(o => o.value === currentStatus) || STATUS_OPTIONS[0];
+
+  // Build active-filter pill list
+  const activeFilters = [];
+  if (currentCategory !== 'all')
+    activeFilters.push({ key: 'category', label: matchedCategoryObj?.name || currentCategory });
+  if (currentSubcategory)
+    activeFilters.push({ key: 'subcategory', label: `Incident: ${currentSubcategory}` });
+  if (currentSearch)
+    activeFilters.push({ key: 'q', label: `Search: "${currentSearch}"` });
+  if (currentStatus !== 'all')
+    activeFilters.push({ key: 'status', label: selectedStatusObj.label });
 
   return (
-    <div className="min-h-screen bg-[#F8FAF9] py-8">
+    <div className="min-h-screen bg-[#F8FAF9] dark:bg-slate-900 py-8 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Page Top Header */}
-        <div className="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+        {/* ── Page Header ─────────────────────────────────────────────── */}
+        <div className="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200 dark:border-slate-700">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold text-bdGreen-800 uppercase tracking-wider mb-1.5">
+            <div className="flex items-center gap-2 text-xs font-bold text-bdGreen-800 dark:text-emerald-400 uppercase tracking-wider mb-1.5">
               <Scale className="w-4 h-4" />
               <span>{lang === 'bn' ? 'বাংলাদেশ কোড আইন সংগ্রহশালা' : 'Official Bangladesh Law Library'}</span>
             </div>
-            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900">
+            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
               {lang === 'bn' ? 'বাংলাদেশের আইন ও বিধিমালার পূর্ণাঙ্গ লাইব্রেরি' : 'Comprehensive Bangladesh Legal Repository'}
             </h1>
-            <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl leading-relaxed">
-              Explore official acts, ordinances, constitutional provisions, penalties, and procedural timelines organized sequentially across 30 jurisdictions.
+            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-2xl leading-relaxed">
+              Explore official acts, ordinances, constitutional provisions, penalties, and procedural timelines organized across 30 legal domains.
             </p>
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            {/* Toggle Sequential Sidebar Button */}
             <button
               onClick={() => setSidebarExpanded(!sidebarExpanded)}
-              className="hidden lg:flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-emerald-500 text-slate-700 text-xs font-bold transition-all shadow-2xs"
+              className="hidden lg:flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800
+                         border border-slate-200 dark:border-slate-600 hover:border-emerald-500
+                         text-slate-700 dark:text-slate-200 text-xs font-bold transition-all shadow-xs"
             >
-              {sidebarExpanded ? <PanelLeftClose className="w-4 h-4 text-bdGreen-800" /> : <PanelLeftOpen className="w-4 h-4 text-bdGreen-800" />}
+              {sidebarExpanded
+                ? <PanelLeftClose className="w-4 h-4 text-bdGreen-800 dark:text-emerald-400" />
+                : <PanelLeftOpen  className="w-4 h-4 text-bdGreen-800 dark:text-emerald-400" />}
               <span>{sidebarExpanded ? 'Hide 30 Sidebar' : 'Show 30 Sidebar'}</span>
             </button>
 
@@ -142,10 +282,10 @@ export default function LawsPage() {
           </div>
         </div>
 
-        {/* Master Layout: Sequential Sidebar + Laws Catalog Grid */}
+        {/* ── Master Layout ───────────────────────────────────────────── */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-          {/* Left Column: Embedded Sequential Categories Sidebar (When Expanded) */}
+          {/* Left: Sequential Sidebar */}
           {sidebarExpanded && (
             <div className="hidden lg:block lg:col-span-4 sticky top-28 h-[calc(100vh-140px)]">
               <SequentialSidebar
@@ -156,13 +296,14 @@ export default function LawsPage() {
             </div>
           )}
 
+          {/* Right: Search + Filter + Results */}
+          <div className={`${sidebarExpanded ? 'lg:col-span-8' : 'lg:col-span-12'} space-y-5`}>
 
+            {/* ── Search & Filter Bar ──────────────────────────────────── */}
+            <div className="bg-white dark:bg-slate-800 rounded-3xl p-4 sm:p-5 border border-slate-200
+                            dark:border-slate-700 shadow-xs space-y-4">
 
-          {/* Right Column: Search Controls, Active Filters & Laws Grid */}
-          <div className={`${sidebarExpanded ? 'lg:col-span-8' : 'lg:col-span-12'} space-y-6`}>
-
-            {/* Search & Status Bar */}
-            <div className="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-xs space-y-4">
+              {/* Row 1: Search input + button */}
               <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-3">
                 <div className="relative flex-1">
                   <Search className="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -170,68 +311,104 @@ export default function LawsPage() {
                     type="text"
                     value={searchInput}
                     onChange={(e) => setSearchInput(e.target.value)}
-                    placeholder={lang === 'bn' ? 'আইনের নাম, ধারা বা ঘটনা দিয়ে খুঁজুন (যেমন: জমি, চেক, bail, 302)...' : 'Search by title, section, or incident keyword (e.g. land, cheque, bail, 302)...'}
-                    className="w-full pl-11 pr-4 py-3 rounded-2xl border border-slate-200 focus:outline-none focus:border-bdGreen-800 text-xs sm:text-sm"
+                    placeholder={
+                      lang === 'bn'
+                        ? 'আইনের নাম, ধারা বা ঘটনা দিয়ে খুঁজুন (যেমন: medical, জমি, cheque, bail)...'
+                        : 'Search by law name, section, keyword or incident (e.g. medical, land, cheque, bail)...'
+                    }
+                    className="w-full pl-11 pr-10 py-3 rounded-2xl border border-slate-200 dark:border-slate-600
+                               bg-white dark:bg-slate-700 text-slate-900 dark:text-white placeholder-slate-400
+                               focus:outline-none focus:border-bdGreen-800 dark:focus:border-emerald-500 text-xs sm:text-sm transition-colors"
                   />
-
-
+                  {searchInput && (
+                    <button
+                      type="button"
+                      onClick={() => { setSearchInput(''); removeFilter('q'); }}
+                      className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  )}
                 </div>
                 <button
                   type="submit"
-                  className="px-6 py-3 bg-bdGreen-800 hover:bg-bdGreen-700 text-white font-bold rounded-2xl text-xs sm:text-sm transition-colors shrink-0 shadow-xs"
+                  className="px-6 py-3 bg-bdGreen-800 hover:bg-bdGreen-700 text-white font-bold rounded-2xl
+                             text-xs sm:text-sm transition-colors shrink-0 shadow-xs"
                 >
                   {lang === 'bn' ? 'অনুসন্ধান' : 'Search'}
                 </button>
               </form>
 
-              {/* Status & Active Filter Badges */}
-              <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100 text-xs">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-slate-400 font-semibold">Active Filter:</span>
-                  {currentCategory !== 'all' && (
-                    <span className="px-2.5 py-1 rounded-lg bg-emerald-100 text-bdGreen-900 font-bold flex items-center gap-1">
-                      <span>Category: {matchedCategoryObj ? matchedCategoryObj.name : currentCategory}</span>
-                      <button onClick={() => handleCategorySelect('all')} className="hover:text-bdRed-600 ml-1">×</button>
+              {/* Row 2: Active filter pills + Status dropdown */}
+              <div className="flex flex-wrap items-center justify-between gap-3 pt-3
+                              border-t border-slate-100 dark:border-slate-700 text-xs">
+
+                {/* Active filter pills */}
+                <div className="flex flex-wrap items-center gap-2 min-h-[28px]">
+                  <span className="flex items-center gap-1 text-slate-400 dark:text-slate-500 font-semibold">
+                    <SlidersHorizontal className="w-3 h-3" />
+                    {lang === 'bn' ? 'সক্রিয় ফিল্টার:' : 'Active Filters:'}
+                  </span>
+
+                  {activeFilters.length === 0 ? (
+                    <span className="text-slate-400 dark:text-slate-500 italic">
+                      {lang === 'bn' ? 'সমস্ত ৩০টি আইনি ডোমেইন দেখাচ্ছে' : 'Showing all 30 legal domains'}
                     </span>
-                  )}
-                  {currentSubcategory && (
-                    <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-bdRed-700 font-bold flex items-center gap-1 border border-rose-200">
-                      <span>Incident: {currentSubcategory}</span>
-                      <button onClick={() => handleCategorySelect(currentCategory, null)} className="hover:text-bdRed-900 ml-1">×</button>
-                    </span>
-                  )}
-                  {currentCategory === 'all' && !currentSubcategory && !currentSearch && (
-                    <span className="text-slate-500 italic">Showing all statutes across all 30 jurisdictions</span>
+                  ) : (
+                    <>
+                      {activeFilters.map(f => (
+                        <span
+                          key={f.key}
+                          className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg font-semibold
+                            ${f.key === 'category' ? 'bg-emerald-100 dark:bg-emerald-900/40 text-bdGreen-900 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-700'
+                            : f.key === 'status'   ? 'bg-purple-50 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 border border-purple-200 dark:border-purple-700'
+                            : f.key === 'q'        ? 'bg-blue-50 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-700'
+                            :                        'bg-rose-50 dark:bg-rose-900/30 text-bdRed-700 dark:text-rose-300 border border-rose-200 dark:border-rose-700'}`}
+                        >
+                          <span>{f.label}</span>
+                          <button
+                            onClick={() => removeFilter(f.key)}
+                            className="hover:text-red-600 ml-0.5 leading-none"
+                            aria-label={`Remove ${f.key} filter`}
+                          >
+                            <X className="w-3 h-3" />
+                          </button>
+                        </span>
+                      ))}
+                      <button
+                        onClick={clearAllFilters}
+                        className="text-slate-400 dark:text-slate-500 hover:text-bdRed-600 dark:hover:text-rose-400 text-[10px] font-semibold underline underline-offset-2 ml-1"
+                      >
+                        {lang === 'bn' ? 'সব মুছুন' : 'Clear all'}
+                      </button>
+                    </>
                   )}
                 </div>
 
-                <div className="flex items-center gap-2">
-                  <span className="text-slate-400 font-semibold">Status:</span>
-                  <select
+                {/* ── Status Dropdown ─────────────────────────────────── */}
+                <div className="flex items-center gap-2 shrink-0">
+                  <span className="text-slate-400 dark:text-slate-500 font-semibold hidden sm:block">
+                    {lang === 'bn' ? 'অবস্থা:' : 'Status:'}
+                  </span>
+                  <StatusDropdown
                     value={currentStatus}
-                    onChange={(e) => handleStatusChange(e.target.value)}
-                    className="px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold focus:outline-none focus:border-bdGreen-800"
-                  >
-                    <option value="all">All Legal Status</option>
-                    <option value="current">Current / Enacted Law</option>
-                    <option value="amended">Amended</option>
-                    <option value="repealed">Repealed</option>
-                  </select>
+                    onChange={handleStatusChange}
+                    lang={lang}
+                  />
                 </div>
               </div>
             </div>
 
-
-
-            {/* Matched Domain Banner (If filtering by category) */}
+            {/* ── Category Domain Banner ───────────────────────────────── */}
             {matchedCategoryObj && (
-              <div className="p-5 rounded-3xl bg-white border border-emerald-200 shadow-xs space-y-2">
+              <div className="p-5 rounded-3xl bg-white dark:bg-slate-800 border border-emerald-200
+                              dark:border-emerald-700/50 shadow-xs space-y-2">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="font-mono text-xs font-bold px-2 py-0.5 rounded bg-bdGreen-800 text-white">
                       Jurisdiction #{String(matchedCategoryObj.seq).padStart(2, '0')}
                     </span>
-                    <h2 className="font-bold text-base text-slate-900">
+                    <h2 className="font-bold text-base text-slate-900 dark:text-white">
                       {matchedCategoryObj.name} ({matchedCategoryObj.bangla})
                     </h2>
                   </div>
@@ -240,11 +417,10 @@ export default function LawsPage() {
                   </button>
                 </div>
 
-                <p className="text-xs text-slate-600">
+                <p className="text-xs text-slate-600 dark:text-slate-400">
                   <strong>Primary Statute:</strong> {matchedCategoryObj.primaryAct}
                 </p>
 
-                {/* Subcategories pills inside domain */}
                 <div className="flex flex-wrap gap-1.5 pt-1">
                   {matchedCategoryObj.subcategories.map((sub, sIdx) => {
                     const isSubSelected = currentSubcategory === sub;
@@ -252,10 +428,10 @@ export default function LawsPage() {
                       <button
                         key={sIdx}
                         onClick={() => handleCategorySelect(matchedCategoryObj.id, isSubSelected ? null : sub)}
-                        className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${isSubSelected
-                          ? 'bg-bdRed-500 text-white shadow-2xs'
-                          : 'bg-slate-100 hover:bg-emerald-50 text-slate-700'
-                          }`}
+                        className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all
+                          ${isSubSelected
+                            ? 'bg-bdRed-500 text-white shadow-xs'
+                            : 'bg-slate-100 dark:bg-slate-700 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 text-slate-700 dark:text-slate-300'}`}
                       >
                         {sub}
                       </button>
@@ -265,65 +441,89 @@ export default function LawsPage() {
               </div>
             )}
 
-            {/* Laws Grid */}
+            {/* ── Results Count Bar ────────────────────────────────────── */}
+            {!loading && (
+              <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1">
+                <span className="font-semibold">
+                  {laws.length === 0
+                    ? (lang === 'bn' ? 'কোনো আইন পাওয়া যায়নি' : 'No results found')
+                    : lang === 'bn'
+                      ? `${laws.length}টি আইন পাওয়া গেছে`
+                      : `${laws.length} statute${laws.length !== 1 ? 's' : ''} found`}
+                </span>
+                {currentStatus !== 'all' && (
+                  <span className={`flex items-center gap-1.5 font-semibold ${selectedStatusObj.color}`}>
+                    <span className={`w-2 h-2 rounded-full ${selectedStatusObj.dot}`} />
+                    {lang === 'bn' ? selectedStatusObj.label_bn : selectedStatusObj.label}
+                  </span>
+                )}
+              </div>
+            )}
+
+            {/* ── Laws Grid ───────────────────────────────────────────── */}
             {loading ? (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {[1, 2, 3, 4].map((i) => (
-                  <div key={i} className="h-64 bg-slate-200/60 animate-pulse rounded-3xl"></div>
+                {[1, 2, 3, 4].map(i => (
+                  <div key={i} className="h-72 bg-slate-200/60 dark:bg-slate-700/40 animate-pulse rounded-3xl" />
                 ))}
               </div>
             ) : laws.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {laws.map((law) => {
+                {laws.map(law => {
                   const isSaved = savedLaws.includes(law.id);
                   return (
                     <div
                       key={law.id}
-                      className="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
+                      className="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200
+                                 dark:border-slate-700 shadow-xs hover:shadow-md transition-all flex flex-col justify-between
+                                 hover:border-emerald-200 dark:hover:border-emerald-700/50"
                     >
                       <div>
                         {/* Header Badges */}
                         <div className="flex items-center justify-between gap-2 mb-3">
-                          <div className="flex items-center gap-2">
-                            <span className="px-2.5 py-0.5 text-xs font-bold rounded-full bg-emerald-50 text-bdGreen-800 border border-emerald-200">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <span className="px-2.5 py-0.5 text-xs font-bold rounded-full bg-emerald-50
+                                             dark:bg-emerald-900/30 text-bdGreen-800 dark:text-emerald-400
+                                             border border-emerald-200 dark:border-emerald-700/50">
                               {law.category_label || law.category}
                             </span>
-                            <span className={`px-2 py-0.5 text-[10px] font-bold uppercase rounded ${law.status === 'current'
-                              ? 'bg-emerald-100 text-emerald-800'
-                              : law.status === 'repealed'
-                                ? 'bg-rose-100 text-rose-800'
-                                : 'bg-amber-100 text-amber-800'
-                              }`}>
-                              {law.status || 'current'}
-                            </span>
+                            <StatusBadge status={law.status} />
                           </div>
-                          <span className="text-[11px] font-mono text-slate-400">
+                          <span className="text-[11px] font-mono text-slate-400 dark:text-slate-500 shrink-0">
                             {law.act_no_year}
                           </span>
                         </div>
 
-                        {/* Law Title */}
-                        <h2 className="font-bold text-lg text-slate-900 mb-2">
-                          <Link to={`/laws/${law.id}`} className="hover:text-bdGreen-800 transition-colors">
+                        {/* Title */}
+                        <h2 className="font-bold text-base text-slate-900 dark:text-white mb-2 leading-snug">
+                          <Link
+                            to={`/laws/${law.id}`}
+                            className="hover:text-bdGreen-800 dark:hover:text-emerald-400 transition-colors"
+                          >
                             {lang === 'bn' ? law.bangla_title || law.title : law.title}
                           </Link>
                         </h2>
 
-                        {/* Associated Acts List */}
-                        {law.acts && law.acts.length > 0 && (
-                          <div className="mb-3 text-[11px] font-mono text-slate-500 bg-slate-50 px-2.5 py-1.5 rounded-xl border border-slate-100">
-                            <strong>Statutes:</strong> {law.acts.join('; ')}
+                        {/* Acts */}
+                        {law.acts?.length > 0 && (
+                          <div className="mb-3 text-[11px] font-mono text-slate-500 dark:text-slate-400
+                                          bg-slate-50 dark:bg-slate-700/50 px-2.5 py-1.5 rounded-xl
+                                          border border-slate-100 dark:border-slate-600 flex items-start gap-1.5">
+                            <BookOpen className="w-3 h-3 mt-0.5 shrink-0 text-bdGreen-800 dark:text-emerald-500" />
+                            <span className="line-clamp-2">{law.acts.join(' · ')}</span>
                           </div>
                         )}
 
-                        {/* Plain Language Summary */}
-                        <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed mb-4">
+                        {/* Summary */}
+                        <p className="text-xs text-slate-600 dark:text-slate-300 line-clamp-3 leading-relaxed mb-4">
                           {lang === 'bn' ? law.simple_summary_bn || law.simple_summary : law.simple_summary}
                         </p>
 
-                        {/* Penalties Box */}
-                        <div className="p-3 rounded-2xl bg-rose-50/60 border border-rose-100 text-xs text-slate-700 mb-4">
-                          <strong className="text-bdRed-600 font-semibold block mb-0.5 flex items-center gap-1">
+                        {/* Penalties */}
+                        <div className="p-3 rounded-2xl bg-rose-50/60 dark:bg-rose-900/20 border
+                                        border-rose-100 dark:border-rose-800/40 text-xs text-slate-700
+                                        dark:text-slate-300 mb-4">
+                          <strong className="text-bdRed-600 dark:text-rose-400 font-semibold flex items-center gap-1 mb-0.5">
                             <ShieldAlert className="w-3.5 h-3.5" />
                             <span>{lang === 'bn' ? 'আইনি দণ্ড ও শাস্তি:' : 'Statutory Penalties & Remedies:'}</span>
                           </strong>
@@ -333,18 +533,20 @@ export default function LawsPage() {
                         </div>
                       </div>
 
-                      {/* Card Footer */}
-                      <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                      {/* Footer */}
+                      <div className="pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between text-xs">
                         <button
                           onClick={() => toggleLawBookmark(law.id)}
-                          className={`font-semibold transition-colors ${isSaved ? 'text-bdRed-600 font-bold' : 'text-slate-500 hover:text-slate-800'
-                            }`}
+                          className={`font-semibold transition-colors ${isSaved
+                            ? 'text-bdRed-600 dark:text-rose-400 font-bold'
+                            : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white'}`}
                         >
                           {isSaved ? '★ Bookmarked' : '☆ Save to Bookmarks'}
                         </button>
                         <Link
                           to={`/laws/${law.id}`}
-                          className="px-4 py-2 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl font-bold flex items-center gap-1.5 transition-colors shadow-xs"
+                          className="px-4 py-2 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl
+                                     font-bold flex items-center gap-1.5 transition-colors shadow-xs"
                         >
                           <span>{lang === 'bn' ? 'পূর্ণাঙ্গ ধারা ও কার্যপ্রণালী' : 'View Sections & Steps'}</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -355,28 +557,51 @@ export default function LawsPage() {
                 })}
               </div>
             ) : (
-              <div className="text-center py-20 bg-white rounded-3xl border border-slate-200 p-8 space-y-3">
-                <Scale className="w-12 h-12 mx-auto text-slate-300 stroke-[1.5]" />
-                <h3 className="text-base font-bold text-slate-800">No laws found for selected criteria</h3>
-                <p className="text-xs text-slate-500 max-w-md mx-auto">
-                  Try clearing the category or incident filter, or select one of the 30 domains from the sidebar.
-                </p>
-                <button
-                  onClick={clearAllFilters}
-                  className="mt-3 px-4 py-2 bg-bdGreen-800 text-white rounded-xl text-xs font-semibold"
-                >
-                  Clear All Filters
-                </button>
+              /* ── Empty State ───────────────────────────────────────── */
+              <div className="text-center py-20 bg-white dark:bg-slate-800 rounded-3xl border
+                              border-slate-200 dark:border-slate-700 p-8 space-y-4">
+                <div className="flex justify-center">
+                  <div className="w-16 h-16 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center">
+                    <Gavel className="w-8 h-8 text-slate-300 dark:text-slate-500 stroke-[1.5]" />
+                  </div>
+                </div>
+                <div>
+                  <h3 className="text-base font-bold text-slate-800 dark:text-white mb-2">
+                    {lang === 'bn'
+                      ? 'নির্বাচিত মানদণ্ডে কোনো আইন পাওয়া যায়নি'
+                      : 'No laws found for selected criteria'}
+                  </h3>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 max-w-sm mx-auto leading-relaxed">
+                    {currentStatus !== 'all'
+                      ? `No "${selectedStatusObj.label}" laws match your current filters. Try switching to "All Legal Status" or clearing other filters.`
+                      : 'Try clearing the category or incident filter, or select one of the 30 domains from the sidebar.'}
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap gap-2 justify-center pt-2">
+                  {currentStatus !== 'all' && (
+                    <button
+                      onClick={() => handleStatusChange('all')}
+                      className="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-xl text-xs font-semibold transition-colors"
+                    >
+                      Show All Statuses
+                    </button>
+                  )}
+                  <button
+                    onClick={clearAllFilters}
+                    className="px-4 py-2 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl text-xs font-semibold transition-colors"
+                  >
+                    {lang === 'bn' ? 'সকল ফিল্টার সাফ করুন' : 'Clear All Filters'}
+                  </button>
+                </div>
               </div>
             )}
 
           </div>
-
         </div>
-
       </div>
 
-      {/* Mobile Drawer Version of Sequential Sidebar */}
+      {/* Mobile Drawer */}
       <SequentialSidebar
         isOpen={drawerOpen}
         onClose={() => setDrawerOpen(false)}
