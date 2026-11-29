@@ -1,34 +1,169 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import {
   FileText,
   Copy,
   Printer,
   Check,
-  Download,
   AlertCircle,
-  Scale
+  Pencil,
+  RotateCcw,
+  X
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { api } from '../services/api';
 
+function extractPlaceholders(content = '') {
+  const fields = [];
+  const regex = /\[([^\]]+)\]/g;
+  const totals = {};
+  let match;
+
+  while ((match = regex.exec(content)) !== null) {
+    const raw = match[0];
+    const label = match[1].trim();
+    totals[label] = (totals[label] || 0) + 1;
+
+    const lineStart = content.lastIndexOf('\n', match.index) + 1;
+    const lineEnd = content.indexOf('\n', match.index);
+    const lineSnippet = content
+      .slice(lineStart, lineEnd === -1 ? content.length : lineEnd)
+      .trim();
+
+    fields.push({
+      index: fields.length,
+      start: match.index,
+      end: match.index + raw.length,
+      raw,
+      label,
+      occurrence: totals[label],
+      lineSnippet
+    });
+  }
+
+  return fields.map((f) => ({
+    ...f,
+    hasDuplicates: totals[f.label] > 1
+  }));
+}
+
+function applyPlaceholderValues(content = '', fields = [], values = {}) {
+  if (!fields.length) return content;
+  let result = '';
+  let cursor = 0;
+
+  fields.forEach((field) => {
+    result += content.slice(cursor, field.start);
+    const customVal = values[field.index];
+    result += customVal && customVal.trim() !== '' ? customVal : field.raw;
+    cursor = field.end;
+  });
+
+  result += content.slice(cursor);
+  return result;
+}
+
 export default function TemplatesPage() {
   const { lang } = useLanguage();
+  const isBn = lang === 'bn';
   const [templates, setTemplates] = useState([]);
   const [selectedTemplate, setSelectedTemplate] = useState(null);
   const [copied, setCopied] = useState(false);
+  const [isEditing, setIsEditing] = useState(false);
+  const [editTab, setEditTab] = useState('fields'); // 'fields' | 'text'
+  const [drafts, setDrafts] = useState({});
 
   useEffect(() => {
-    api.getChecklists().then(res => {
-      if (res.success && res.checklists.length > 0) {
-        setTemplates(res.checklists);
-        setSelectedTemplate(res.checklists[0]);
-      }
-    }).catch(() => { });
+    api
+      .getChecklists()
+      .then((res) => {
+        if (res.success && res.checklists.length > 0) {
+          setTemplates(res.checklists);
+          setSelectedTemplate(res.checklists[0]);
+        }
+      })
+      .catch(() => {});
   }, []);
+
+  const currentDraft = selectedTemplate ? drafts[selectedTemplate.id] || {} : {};
+
+  const placeholderFields = useMemo(
+    () => (selectedTemplate ? extractPlaceholders(selectedTemplate.content) : []),
+    [selectedTemplate]
+  );
+
+  const renderedContent = useMemo(() => {
+    if (!selectedTemplate) return '';
+    if (typeof currentDraft.customText === 'string') {
+      return currentDraft.customText;
+    }
+    return applyPlaceholderValues(
+      selectedTemplate.content,
+      placeholderFields,
+      currentDraft.fieldValues || {}
+    );
+  }, [selectedTemplate, placeholderFields, currentDraft]);
+
+  const hasEdits = Boolean(
+    selectedTemplate &&
+      (typeof currentDraft.customText === 'string' ||
+        Object.values(currentDraft.fieldValues || {}).some((v) => v && v.trim() !== ''))
+  );
+
+  const handleFieldChange = (fieldIndex, value) => {
+    if (!selectedTemplate) return;
+    setDrafts((prev) => {
+      const existing = prev[selectedTemplate.id] || {};
+      const nextFields = { ...(existing.fieldValues || {}), [fieldIndex]: value };
+      return {
+        ...prev,
+        [selectedTemplate.id]: {
+          ...existing,
+          fieldValues: nextFields,
+          customText: undefined
+        }
+      };
+    });
+  };
+
+  const handleCustomTextChange = (value) => {
+    if (!selectedTemplate) return;
+    setDrafts((prev) => {
+      const existing = prev[selectedTemplate.id] || {};
+      return {
+        ...prev,
+        [selectedTemplate.id]: {
+          ...existing,
+          customText: value
+        }
+      };
+    });
+  };
+
+  const handleSwitchEditTab = (tab) => {
+    if (tab === 'text' && selectedTemplate && typeof currentDraft.customText !== 'string') {
+      handleCustomTextChange(renderedContent);
+    }
+    setEditTab(tab);
+  };
+
+  const handleResetTemplate = () => {
+    if (!selectedTemplate) return;
+    setDrafts((prev) => {
+      const copy = { ...prev };
+      delete copy[selectedTemplate.id];
+      return copy;
+    });
+    setEditTab('fields');
+  };
+
+  const handleSelectTemplate = (tpl) => {
+    setSelectedTemplate(tpl);
+    setEditTab(typeof drafts[tpl.id]?.customText === 'string' ? 'text' : 'fields');
+  };
 
   const handleCopy = () => {
     if (!selectedTemplate) return;
-    navigator.clipboard.writeText(selectedTemplate.content);
+    navigator.clipboard.writeText(renderedContent);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
