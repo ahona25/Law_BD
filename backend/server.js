@@ -102,8 +102,16 @@ app.use((err, req, res, next) => {
   });
 });
 
-app.listen(PORT, () => {
+const server = app.listen(PORT, () => {
   console.log(`⚖️ Law_BD Combined Server is running on http://localhost:${PORT}`);
   console.log(`📡 API Endpoints available at http://localhost:${PORT}/api`);
   console.log(`💻 Frontend application accessible at http://localhost:${PORT}`);
+});
+
+server.on('error', (err) => {
+  if (err.code === 'EADDRINUSE') {
+    console.error(`⚠️ Port ${PORT} is already in use by another process. Please free port ${PORT} or restart.`);
+  } else {
+    console.error('Unhandled server error:', err);
+  }
 });

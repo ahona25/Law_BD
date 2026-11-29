@@ -14,8 +14,8 @@ console.log('\x1b[32m%s\x1b[0m', '═══════════════�
 const isWin = process.platform === 'win32';
 const npmCmd = isWin ? 'npm.cmd' : 'npm';
 
-// Start Backend API Server
-const backend = spawn('node', ['--watch', 'server.js'], {
+// Start Backend API Server (exclude data/database.json to prevent crash loops on DB writes)
+const backend = spawn('node', ['--watch', '--watch-path=server.js', '--watch-path=routes', '--watch-path=services', '--watch-path=middleware', 'server.js'], {
   cwd: path.join(__dirname, 'backend'),
   stdio: 'pipe',
   shell: true,
