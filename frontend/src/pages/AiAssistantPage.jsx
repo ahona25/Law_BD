@@ -34,32 +34,62 @@ function FormattedLegalContent({ text, isDark }) {
   const lines = text.split('\n');
   const elements = [];
   let currentList = [];
+  let currentListType = null; // 'ul' | 'ol'
   let listKey = 0;
 
   const flushList = () => {
     if (currentList.length > 0) {
-      elements.push(
-        <ul key={`list-${listKey++}`} className="space-y-1.5 my-2.5 pl-1">
-          {currentList.map((item, idx) => (
-            <li
-              key={idx}
-              className={`flex items-start gap-2 text-xs sm:text-sm leading-relaxed ${
-                isDark ? 'text-slate-200' : 'text-slate-700'
-              }`}
-            >
-              <span
-                className={`font-bold shrink-0 mt-0.5 ${
-                  isDark ? 'text-emerald-400' : 'text-bdGreen-700'
+      if (currentListType === 'ol') {
+        elements.push(
+          <ol key={`list-${listKey++}`} className="space-y-2 my-2.5 pl-0.5">
+            {currentList.map((item, idx) => (
+              <li
+                key={idx}
+                className={`flex items-start gap-2.5 text-xs sm:text-sm leading-relaxed p-2 rounded-xl border ${
+                  isDark
+                    ? 'bg-bdDark-950/60 border-emerald-900/50 text-slate-200'
+                    : 'bg-white border-emerald-100 text-slate-700'
                 }`}
               >
-                •
-              </span>
-              <div>{renderInline(item)}</div>
-            </li>
-          ))}
-        </ul>
-      );
+                <span
+                  className={`w-5 h-5 rounded-full font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5 ${
+                    isDark
+                      ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'
+                      : 'bg-bdGreen-800 text-white'
+                  }`}
+                >
+                  {idx + 1}
+                </span>
+                <div className="flex-1">{renderInline(item)}</div>
+              </li>
+            ))}
+          </ol>
+        );
+      } else {
+        elements.push(
+          <ul key={`list-${listKey++}`} className="space-y-1.5 my-2.5 pl-1">
+            {currentList.map((item, idx) => (
+              <li
+                key={idx}
+                className={`flex items-start gap-2 text-xs sm:text-sm leading-relaxed ${
+                  isDark ? 'text-slate-200' : 'text-slate-700'
+                }`}
+              >
+                <span
+                  className={`font-bold shrink-0 mt-0.5 ${
+                    isDark ? 'text-emerald-400' : 'text-bdGreen-700'
+                  }`}
+                >
+                  •
+                </span>
+                <div>{renderInline(item)}</div>
+              </li>
+            ))}
+          </ul>
+        );
+      }
       currentList = [];
+      currentListType = null;
     }
   };
 
@@ -148,9 +178,20 @@ function FormattedLegalContent({ text, isDark }) {
       return;
     }
 
-    // List item (•, -, or 1.)
-    if (/^[•\-\*]\s+/.test(trimmed) || /^\d+\.\s+/.test(trimmed)) {
-      const content = trimmed.replace(/^[•\-\*]\s+/, '').replace(/^\d+\.\s+/, '');
+    // Numbered sequential list item (1. , 2. , etc.)
+    if (/^\d+\.\s+/.test(trimmed)) {
+      if (currentListType && currentListType !== 'ol') flushList();
+      currentListType = 'ol';
+      const content = trimmed.replace(/^\d+\.\s+/, '');
+      currentList.push(content);
+      return;
+    }
+
+    // Bullet list item (•, -, *)
+    if (/^[•\-\*]\s+/.test(trimmed)) {
+      if (currentListType && currentListType !== 'ul') flushList();
+      currentListType = 'ul';
+      const content = trimmed.replace(/^[•\-\*]\s+/, '');
       currentList.push(content);
       return;
     }

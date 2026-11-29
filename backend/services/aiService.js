@@ -255,91 +255,141 @@ function buildSystemPrompt(groundedLaw, matchingLawyers, isBangla) {
     + '- Adapt naturally to the specific situation \u2014 do not use a rigid template.\n'
     + '- If the message is too short or vague, ask one specific follow-up question.';
 }
+// Format a single procedure step safely (handles both { step, title, desc } objects and strings)
+function formatProcedureStep(stepItem, index) {
+  const num = index + 1;
+  if (!stepItem) return null;
+  if (typeof stepItem === 'string') {
+    const cleaned = stepItem.replace(/^\d+\.\s*/, '').trim();
+    return cleaned ? `${num}. ${cleaned}` : null;
+  }
+  if (typeof stepItem === 'object') {
+    const title = (stepItem.title || stepItem.name || stepItem.heading || '').trim();
+    const desc = (stepItem.desc || stepItem.description || stepItem.details || stepItem.detail || '').trim();
+    if (title && desc) return `${num}. **${title}** — ${desc}`;
+    if (title) return `${num}. **${title}**`;
+    if (desc) return `${num}. ${desc}`;
+  }
+  return null;
+}
+
+// Safely stringify list items (prevents [object Object] in all sections)
+function formatBulletItem(item) {
+  if (!item) return null;
+  if (typeof item === 'string') return item.trim();
+  if (typeof item === 'object') {
+    const title = (item.title || item.name || item.label || '').trim();
+    const desc = (item.desc || item.description || item.details || '').trim();
+    if (title && desc) return `**${title}:** ${desc}`;
+    return title || desc || null;
+  }
+  return String(item);
+}
+
 // Friendly Grounded Bangladesh Legal Analysis (Fallback Engine)
 function generateGroundedLegalAnalysis(userMessage, conversationHistory, groundedLaw, categoryInfo, isBangla) {
   const isInsufficient = userMessage.trim().length < 25;
   const lawTitle = isBangla ? (groundedLaw.bangla_title || groundedLaw.title) : groundedLaw.title;
-  const actRef = groundedLaw.acts ? groundedLaw.acts.join(', ') : groundedLaw.title;
+  const actRef = Array.isArray(groundedLaw.acts) && groundedLaw.acts.length > 0
+    ? groundedLaw.acts.join(', ')
+    : groundedLaw.title;
+
+  const formattedProvisions = Array.isArray(groundedLaw.key_provisions) && groundedLaw.key_provisions.length > 0
+    ? groundedLaw.key_provisions.map(formatBulletItem).filter(Boolean).map(p => '\u2022 ' + p).join('\n')
+    : '';
+
+  const formattedSteps = Array.isArray(groundedLaw.procedure_steps) && groundedLaw.procedure_steps.length > 0
+    ? groundedLaw.procedure_steps.map((s, i) => formatProcedureStep(s, i)).filter(Boolean).join('\n')
+    : '';
+
+  const formattedDocs = Array.isArray(groundedLaw.required_documents) && groundedLaw.required_documents.length > 0
+    ? groundedLaw.required_documents.map(formatBulletItem).filter(Boolean).map(d => '\u2022 ' + d).join('\n')
+    : '';
+
+  const rawPenalties = isBangla
+    ? (groundedLaw.penalties_bn || groundedLaw.penalties || '')
+    : (groundedLaw.penalties || '');
+  const penaltiesText = Array.isArray(rawPenalties)
+    ? rawPenalties.map(formatBulletItem).filter(Boolean).join('; ')
+    : String(rawPenalties || '').trim();
+
+  const summaryText = isBangla
+    ? (groundedLaw.simple_summary_bn || groundedLaw.simple_summary || '')
+    : (groundedLaw.simple_summary || '');
 
   let reply = '';
 
   if (isBangla) {
-    const provisions = groundedLaw.key_provisions
-      ? groundedLaw.key_provisions.map(p => '\u2022 ' + p).join('\n')
-      : '\u2022 এই বিষয়ে বাংলাদেশ আইনে প্রাসঙ্গিক ধারা রয়েছে।';
-    const steps = groundedLaw.procedure_steps
-      ? groundedLaw.procedure_steps.map((s, i) => (i + 1) + '. ' + s).join('\n')
-      : '1. নিকটস্থ থানায় সাধারণ ডায়েরি (GD) বা এজাহার (FIR) দিন।\n2. থানা না নিলে সরাসরি ম্যাজিস্ট্রেট আদালতে নালিশ করুন।\n3. আইনজীবীর মাধ্যমে ৩০ দিনের আইনি নোটিশ পাঠান।';
-    const docs = groundedLaw.required_documents
-      ? groundedLaw.required_documents.map(d => '\u2022 ' + d).join('\n')
-      : '\u2022 জাতীয় পরিচয়পত্র (NID)\n\u2022 ঘটনার তারিখ ও স্থানের বিবরণ\n\u2022 যেকোনো লিখিত চুক্তি, রশিদ বা প্রমাণ';
-    const penaltiesText = groundedLaw.penalties_bn || groundedLaw.penalties || '';
+    const provisions = formattedProvisions || '\u2022 এই বিষয়ে বাংলাদেশ আইনে প্রাসঙ্গিক সুরক্ষামূলক ধারা রয়েছে।';
+    const steps = formattedSteps || [
+      '1. **প্রাথমিক অভিযোগ নথিভুক্ত করুন** — নিকটস্থ থানায় সাধারণ ডায়েরি (GD) বা এজাহার (FIR) দায়ের করুন এবং একটি রিসিভড কপি সংরক্ষণ করুন।',
+      '2. **প্রমাণ গুছিয়ে রাখুন** — ঘটনার তারিখ, সময়, রশিদ, স্ক্রিনশট ও সাক্ষীদের তথ্য একত্রে সাজিয়ে রাখুন।',
+      '3. **আইনি নোটিশ বা আদালতে আবেদন** — একজন নিবন্ধিত আইনজীবীর মাধ্যমে আইনি নোটিশ পাঠান অথবা থানা মামলা না নিলে সরাসরি ম্যাজিস্ট্রেট আদালতে নালিশি মামলা (CR Case) করুন।'
+    ].join('\n');
+    const docs = formattedDocs || '\u2022 জাতীয় পরিচয়পত্র (NID)\n\u2022 ঘটনার তারিখ ও স্থানের লিখিত বিবরণ\n\u2022 যেকোনো লিখিত চুক্তি, রশিদ, ছবি বা প্রমাণ';
     const followUp = isInsufficient
-      ? '\u2753 **আরেকটু জানালে ভালো হয়:**\nঘটনাটা ঠিক কতদিন আগে হয়েছে এবং আপনার কাছে কোনো লিখিত প্রমাণ বা সাক্ষী আছে কি? এটা জানলে আরও নির্দিষ্টভাবে সাহায্য করতে পারব।'
-      : '\u2753 **একটা প্রশ্ন:**\nবিপক্ষ পক্ষের পূর্ণ ঠিকানা এবং কোনো প্রত্যক্ষদর্শী আছেন কি? এটা মামলার কৌশলে কাজে লাগবে।';
+      ? '\u2753 **আরেকটু জানালে ভালো হয়:**\nঘটনাটি ঠিক কবে ঘটেছে এবং আপনার কাছে কোনো লিখিত প্রমাণ বা সাক্ষী আছে কি? এটা জানালে আরও নির্দিষ্টভাবে সাহায্য করতে পারব।'
+      : '\u2753 **পরবর্তী পদক্ষেপের জন্য যাচাই করুন:**\nবিপক্ষ পক্ষের পূর্ণ ঠিকানা এবং কোনো প্রত্যক্ষদর্শী আছেন কি? এটি মামলার কৌশলে খুব কাজে লাগবে।';
 
     reply = [
-      '\uD83D\uDCA1 **আপনার পরিস্থিতি সম্পর্কে:**',
-      'আপনার বর্ণিত বিষয়টি **' + lawTitle + '** (' + actRef + ')-এর আওতায় পড়ে। এই আইনটি আপনাকে সুরক্ষা দেওয়ার জন্যই তৈরি।',
+      '### \uD83D\uDCA1 ধাপ ১: আপনার পরিস্থিতি ও প্রযোজ্য আইন',
+      'আপনার বর্ণিত বিষয়টি **' + lawTitle + '** (' + actRef + ')-এর আওতায় পড়ে।',
+      summaryText ? summaryText : '',
       '',
+      '**গুরুত্বপূর্ণ আইনি ধারা:**',
       provisions,
-      '',
-      penaltiesText ? '**' + penaltiesText + '**' : '',
+      penaltiesText ? '\n**সম্ভাব্য শাস্তি ও প্রতিকার:** ' + penaltiesText : '',
       '',
       '---',
       '',
-      '\u2705 **এখনই যা করতে পারেন:**',
+      '### \u2705 ধাপ ২: এখনই ধারাবাহিকভাবে যা করবেন',
       steps,
       '',
       '---',
       '',
-      '\uD83D\uDCCB **যে কাগজপত্র গুছিয়ে রাখবেন:**',
+      '### \uD83D\uDCCB ধাপ ৩: যে কাগজপত্র গুছিয়ে রাখবেন',
       docs,
       '',
       '---',
       followUp,
       '',
-      '---',
-      '> \u26A0\uFE0F এটি Law_BD ডেটাবেজের আইনি তথ্য \u2014 ব্যক্তিগত মামলার আগে অবশ্যই একজন নিবন্ধিত আইনজীবীর পরামর্শ নিন।'
+      '> \u26A0\uFE0F এটি Law_BD ডেটাবেজের আইনি তথ্য \u2014 চূড়ান্ত আইনি পদক্ষেপ নেওয়ার আগে একজন নিবন্ধিত আইনজীবীর পরামর্শ নিন।'
     ].filter(l => l !== null && l !== undefined).join('\n');
   } else {
-    const provisions = groundedLaw.key_provisions
-      ? groundedLaw.key_provisions.map(p => '\u2022 ' + p).join('\n')
-      : '\u2022 Relevant statutory provisions apply under Bangladesh law.';
-    const steps = groundedLaw.procedure_steps
-      ? groundedLaw.procedure_steps.map((s, i) => (i + 1) + '. ' + s).join('\n')
-      : '1. Go to your local police station and file a General Diary (GD) or FIR report.\n2. If the police refuse, file a complaint directly at the Magistrate Court (CR Case).\n3. Have your lawyer send a formal 30-day legal notice to the other party.';
-    const docs = groundedLaw.required_documents
-      ? groundedLaw.required_documents.map(d => '\u2022 ' + d).join('\n')
-      : '\u2022 Your National ID Card (NID)\n\u2022 Exact dates, times, and location of the incident\n\u2022 Any written agreements, receipts, messages, or photos';
-    const penaltiesText = groundedLaw.penalties || '';
+    const provisions = formattedProvisions || '\u2022 Relevant protective statutory provisions apply under Bangladesh law.';
+    const steps = formattedSteps || [
+      '1. **Document the Incident & File a Report** — Visit your local Police Station to file a General Diary (GD) or FIR, and keep a stamped receipt copy.',
+      '2. **Preserve All Evidence** — Organize dates, receipts, agreements, screenshots, and witness contact details in chronological order.',
+      '3. **Send Legal Notice or File in Court** — Have a registered advocate serve a formal legal notice, or file a direct complaint (CR Case) before the Magistrate Court if the police refuse.'
+    ].join('\n');
+    const docs = formattedDocs || '\u2022 Your National ID Card (NID)\n\u2022 Exact dates, times, and location of the incident\n\u2022 Any written agreements, receipts, messages, or photos';
     const followUp = isInsufficient
-      ? '\u2753 **Quick question:** How long ago did this happen, and do you have any written evidence or witnesses? Knowing this will help me give you more accurate guidance.'
-      : '\u2753 **One thing to check:** Do you have the other party\'s full address, and are there any eyewitnesses? This matters a lot for your legal strategy.';
+      ? '\u2753 **Quick question:** When did this happen, and do you have any written evidence or witnesses? Sharing this will help me give you more tailored guidance.'
+      : '\u2753 **One thing to check:** Do you have the other party\'s full address and any eyewitnesses? This helps your lawyer prepare a stronger case.';
 
     reply = [
-      '\uD83D\uDCA1 **Here\'s what\'s happening legally:**',
-      'Your situation falls under the **' + lawTitle + '** (' + actRef + '). This law is designed to protect people in exactly your position.',
+      '### \uD83D\uDCA1 Step 1: Understanding Your Legal Situation',
+      'Your situation falls under the **' + lawTitle + '** (' + actRef + ').',
+      summaryText ? summaryText : '',
       '',
+      '**Key Legal Rights & Provisions:**',
       provisions,
-      '',
-      penaltiesText ? '**' + penaltiesText + '**' : '',
+      penaltiesText ? '\n**Legal Penalties & Remedies:** ' + penaltiesText : '',
       '',
       '---',
       '',
-      '\u2705 **What you can do right now:**',
+      '### \u2705 Step 2: What You Can Do Right Now (In Order)',
       steps,
       '',
       '---',
       '',
-      '\uD83D\uDCCB **Documents to keep ready:**',
+      '### \uD83D\uDCCB Step 3: Documents to Keep Ready',
       docs,
       '',
       '---',
       followUp,
       '',
-      '---',
-      '> \u26A0\uFE0F This is legal information from the Law_BD database \u2014 always consult a registered Bangladesh Bar Council advocate before taking legal action.'
+      '> \u26A0\uFE0F This is legal information from the Law_BD database \u2014 always consult a registered Bangladesh Bar Council advocate before taking formal legal action.'
     ].filter(l => l !== null && l !== undefined).join('\n');
   }
 
