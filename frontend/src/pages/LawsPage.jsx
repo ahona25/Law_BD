@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
   Scale,
@@ -13,7 +13,12 @@ import {
   X,
   SlidersHorizontal,
   BookOpen,
-  Gavel
+  Gavel,
+  Tag,
+  Folder,
+  FileText,
+  Hash,
+  TrendingUp
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useBookmarks } from '../context/BookmarkContext';
@@ -148,6 +153,118 @@ function StatusDropdown({ value, onChange, lang }) {
   );
 }
 
+// ─── Icon map for suggestion types ─────────────────────────────────────────
+const SUGGESTION_ICONS = {
+  law:        <Scale className="w-4 h-4 text-bdGreen-800 dark:text-emerald-400 shrink-0" />,
+  category:   <Folder className="w-4 h-4 text-blue-500 shrink-0" />,
+  subcategory:<Tag className="w-4 h-4 text-purple-500 shrink-0" />,
+  keyword:    <Hash className="w-4 h-4 text-amber-500 shrink-0" />,
+  act:        <BookOpen className="w-4 h-4 text-teal-500 shrink-0" />,
+  snippet:    <FileText className="w-4 h-4 text-slate-400 shrink-0" />,
+};
+
+const TYPE_LABEL = {
+  law:        { text: 'Law',       cls: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300' },
+  category:   { text: 'Domain',   cls: 'bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300' },
+  subcategory:{ text: 'Incident', cls: 'bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300' },
+  keyword:    { text: 'Keyword',  cls: 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300' },
+  act:        { text: 'Act',      cls: 'bg-teal-100 text-teal-700 dark:bg-teal-900/40 dark:text-teal-300' },
+  snippet:    { text: 'Match',    cls: 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-300' },
+};
+
+// ─── Highlight matching characters ─────────────────────────────────────────
+function Highlight({ text = '', query = '' }) {
+  if (!query || !text) return <span>{text}</span>;
+  const idx = text.toLowerCase().indexOf(query.toLowerCase());
+  if (idx === -1) return <span>{text}</span>;
+  return (
+    <span>
+      {text.slice(0, idx)}
+      <mark className="bg-amber-200 dark:bg-amber-700/60 text-inherit rounded px-0.5">
+        {text.slice(idx, idx + query.length)}
+      </mark>
+      {text.slice(idx + query.length)}
+    </span>
+  );
+}
+
+// ─── Suggestion Dropdown ────────────────────────────────────────────────────
+function SearchSuggestions({ suggestions, query, onSelect, activeIdx, lang }) {
+  if (!suggestions.length) return null;
+
+  return (
+    <div
+      className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white dark:bg-slate-800
+                 border border-slate-200 dark:border-slate-600 rounded-2xl shadow-2xl
+                 overflow-hidden"
+      role="listbox"
+      aria-label="Search suggestions"
+    >
+      {/* Header */}
+      <div className="flex items-center justify-between px-4 py-2 bg-slate-50 dark:bg-slate-700/60
+                      border-b border-slate-100 dark:border-slate-600">
+        <span className="flex items-center gap-1.5 text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+          <TrendingUp className="w-3 h-3" />
+          {lang === 'bn' ? 'পরামর্শ' : 'Suggestions'} ({suggestions.length})
+        </span>
+        <span className="text-[10px] text-slate-400 dark:text-slate-500">
+          ↑↓ navigate · Enter to select · Esc to close
+        </span>
+      </div>
+
+      {/* Suggestion rows */}
+      {suggestions.map((s, idx) => {
+        const { text: typeText, cls: typeCls } = TYPE_LABEL[s.type] || TYPE_LABEL.snippet;
+        const isActive = idx === activeIdx;
+        return (
+          <button
+            key={`${s.type}-${s.value}-${idx}`}
+            role="option"
+            aria-selected={isActive}
+            onClick={() => onSelect(s)}
+            className={`w-full flex items-center gap-3 px-4 py-3 text-left transition-colors
+                        border-b border-slate-50 dark:border-slate-700/50 last:border-0
+                        ${isActive
+                          ? 'bg-emerald-50 dark:bg-emerald-900/30'
+                          : 'hover:bg-slate-50 dark:hover:bg-slate-700/40'}`}
+          >
+            {/* Icon */}
+            <div className="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center
+                            justify-center shrink-0">
+              {SUGGESTION_ICONS[s.type]}
+            </div>
+
+            {/* Text */}
+            <div className="flex-1 min-w-0">
+              <div className="text-xs font-semibold text-slate-900 dark:text-white truncate">
+                <Highlight text={s.label} query={query} />
+              </div>
+              {s.sublabel && (
+                <div className="text-[11px] text-slate-400 dark:text-slate-500 truncate mt-0.5">
+                  {s.sublabel}
+                </div>
+              )}
+            </div>
+
+            {/* Type badge */}
+            <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold shrink-0 ${typeCls}`}>
+              {typeText}
+            </span>
+          </button>
+        );
+      })}
+
+      {/* Footer hint */}
+      <div className="px-4 py-2 bg-slate-50 dark:bg-slate-700/60 border-t border-slate-100
+                      dark:border-slate-700 text-[10px] text-slate-400 dark:text-slate-500">
+        {lang === 'bn'
+          ? 'Enter চাপুন বা উপরের যেকোনো পরামর্শ ক্লিক করুন'
+          : 'Press Enter to search all results, or click a suggestion above'}
+      </div>
+    </div>
+  );
+}
+
 // ─── Main Page ─────────────────────────────────────────────────────────────
 export default function LawsPage() {
   const { lang } = useLanguage();
@@ -159,6 +276,15 @@ export default function LawsPage() {
   const [sidebarExpanded, setSidebarExpanded] = useState(true);
   const [drawerOpen, setDrawerOpen] = useState(false);
 
+  // ── Autocomplete state ──────────────────────────────────────────────────
+  const [suggestions, setSuggestions] = useState([]);
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  const [activeIdx, setActiveIdx] = useState(-1);
+  const [suggestLoading, setSuggestLoading] = useState(false);
+  const suggestTimer = useRef(null);
+  const searchBoxRef = useRef(null);
+  const suggestRef = useRef(null);
+
   const currentCategory   = searchParams.get('category')    || 'all';
   const currentSubcategory = searchParams.get('subcategory') || '';
   const currentSearch     = searchParams.get('q')           || '';
@@ -167,7 +293,95 @@ export default function LawsPage() {
   const [searchInput, setSearchInput] = useState(currentSearch);
 
   // Sync local input if URL param changes from outside (e.g. sidebar click)
-  useEffect(() => { setSearchInput(currentSearch); }, [currentSearch]);
+  useEffect(() => { setSearchInput(currentSearch); setShowSuggestions(false); }, [currentSearch]);
+
+  // ── Close suggestions on outside click ─────────────────────────────────
+  useEffect(() => {
+    const handler = (e) => {
+      if (
+        searchBoxRef.current && !searchBoxRef.current.contains(e.target) &&
+        suggestRef.current   && !suggestRef.current.contains(e.target)
+      ) {
+        setShowSuggestions(false);
+        setActiveIdx(-1);
+      }
+    };
+    document.addEventListener('mousedown', handler);
+    return () => document.removeEventListener('mousedown', handler);
+  }, []);
+
+  // ── Debounced suggestion fetch ─────────────────────────────────────────
+  const fetchSuggestions = useCallback((val) => {
+    clearTimeout(suggestTimer.current);
+    if (val.trim().length < 2) {
+      setSuggestions([]);
+      setShowSuggestions(false);
+      return;
+    }
+    setSuggestLoading(true);
+    suggestTimer.current = setTimeout(async () => {
+      try {
+        const res = await api.suggestLaws(val.trim());
+        if (res.success) {
+          setSuggestions(res.suggestions || []);
+          setShowSuggestions((res.suggestions || []).length > 0);
+          setActiveIdx(-1);
+        }
+      } catch {
+        setSuggestions([]);
+      } finally {
+        setSuggestLoading(false);
+      }
+    }, 220);
+  }, []);
+
+  // ── Handle suggestion selection ─────────────────────────────────────────
+  const handleSuggestionSelect = useCallback((s) => {
+    setShowSuggestions(false);
+    setActiveIdx(-1);
+    const params = new URLSearchParams(searchParams);
+
+    if (s.type === 'category' && s.categoryId) {
+      const p = new URLSearchParams();
+      if (currentStatus !== 'all') p.set('status', currentStatus);
+      p.set('category', s.categoryId);
+      setSearchParams(p);
+      setSearchInput('');
+    } else if (s.type === 'subcategory' && s.categoryId) {
+      const p = new URLSearchParams();
+      if (currentStatus !== 'all') p.set('status', currentStatus);
+      p.set('category', s.categoryId);
+      p.set('subcategory', s.value);
+      setSearchParams(p);
+      setSearchInput('');
+    } else if ((s.type === 'law' || s.type === 'act' || s.type === 'snippet') && s.lawId) {
+      setSearchInput(s.label);
+      params.set('q', s.label);
+      setSearchParams(params);
+    } else {
+      setSearchInput(s.value);
+      params.set('q', s.value);
+      setSearchParams(params);
+    }
+  }, [searchParams, currentStatus, setSearchParams]);
+
+  // ── Keyboard navigation ─────────────────────────────────────────────────
+  const handleKeyDown = useCallback((e) => {
+    if (!showSuggestions || suggestions.length === 0) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setActiveIdx(i => Math.min(i + 1, suggestions.length - 1));
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      setActiveIdx(i => Math.max(i - 1, -1));
+    } else if (e.key === 'Enter' && activeIdx >= 0) {
+      e.preventDefault();
+      handleSuggestionSelect(suggestions[activeIdx]);
+    } else if (e.key === 'Escape') {
+      setShowSuggestions(false);
+      setActiveIdx(-1);
+    }
+  }, [showSuggestions, suggestions, activeIdx, handleSuggestionSelect]);
 
   // ── Fetch laws whenever any filter changes ──────────────────────────────
   useEffect(() => {
@@ -186,6 +400,8 @@ export default function LawsPage() {
   // ── Handlers ────────────────────────────────────────────────────────────
   const handleSearch = (e) => {
     e.preventDefault();
+    setShowSuggestions(false);
+    setActiveIdx(-1);
     const params = new URLSearchParams(searchParams);
     if (searchInput.trim()) {
       params.set('q', searchInput.trim());
@@ -305,12 +521,27 @@ export default function LawsPage() {
 
               {/* Row 1: Search input + button */}
               <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-3">
-                <div className="relative flex-1">
-                  <Search className="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                <div className="relative flex-1" ref={searchBoxRef}>
+                  {/* Search icon or spinner */}
+                  {suggestLoading
+                    ? <div className="w-5 h-5 border-2 border-bdGreen-800 border-t-transparent rounded-full animate-spin absolute left-3.5 top-1/2 -translate-y-1/2" />
+                    : <Search className="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                  }
                   <input
+                    ref={searchBoxRef}
                     type="text"
                     value={searchInput}
-                    onChange={(e) => setSearchInput(e.target.value)}
+                    onChange={(e) => {
+                      setSearchInput(e.target.value);
+                      fetchSuggestions(e.target.value);
+                    }}
+                    onFocus={() => {
+                      if (searchInput.trim().length >= 2 && suggestions.length > 0) {
+                        setShowSuggestions(true);
+                      }
+                    }}
+                    onKeyDown={handleKeyDown}
+                    autoComplete="off"
                     placeholder={
                       lang === 'bn'
                         ? 'আইনের নাম, ধারা বা ঘটনা দিয়ে খুঁজুন (যেমন: medical, জমি, cheque, bail)...'
@@ -319,15 +550,36 @@ export default function LawsPage() {
                     className="w-full pl-11 pr-10 py-3 rounded-2xl border border-slate-200 dark:border-slate-600
                                bg-white dark:bg-slate-700 text-slate-900 dark:text-white placeholder-slate-400
                                focus:outline-none focus:border-bdGreen-800 dark:focus:border-emerald-500 text-xs sm:text-sm transition-colors"
+                    aria-autocomplete="list"
+                    aria-expanded={showSuggestions}
+                    aria-controls="law-suggestions"
                   />
                   {searchInput && (
                     <button
                       type="button"
-                      onClick={() => { setSearchInput(''); removeFilter('q'); }}
+                      onClick={() => {
+                        setSearchInput('');
+                        setSuggestions([]);
+                        setShowSuggestions(false);
+                        removeFilter('q');
+                      }}
                       className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
                     >
                       <X className="w-4 h-4" />
                     </button>
+                  )}
+
+                  {/* ── Autocomplete Suggestions Dropdown ─────────────── */}
+                  {showSuggestions && (
+                    <div ref={suggestRef} id="law-suggestions">
+                      <SearchSuggestions
+                        suggestions={suggestions}
+                        query={searchInput}
+                        onSelect={handleSuggestionSelect}
+                        activeIdx={activeIdx}
+                        lang={lang}
+                      />
+                    </div>
                   )}
                 </div>
                 <button

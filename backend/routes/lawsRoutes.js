@@ -5,6 +5,144 @@ import { ALL_30_LEGAL_CATEGORIES } from '../config/legalCategories.js';
 
 const router = express.Router();
 
+// ── GET /api/laws/suggest?q=term  → autocomplete suggestions ──────────────
+// Must be registered BEFORE /:id to avoid "suggest" being caught as an id param
+router.get('/suggest', (req, res) => {
+  const { q = '' } = req.query;
+  const query = q.trim().toLowerCase();
+
+  if (query.length < 2) {
+    return res.json({ success: true, suggestions: [] });
+  }
+
+  const laws = db.find('laws');
+  const suggestions = [];
+  const seen = new Set();
+
+  const push = (item) => {
+    const key = `${item.type}::${item.value}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      suggestions.push(item);
+    }
+  };
+
+  laws.forEach(law => {
+    // 1. Law title match
+    if (law.title?.toLowerCase().includes(query)) {
+      push({
+        type: 'law',
+        label: law.title,
+        sublabel: law.category_label || law.category,
+        value: law.title,
+        lawId: law.id,
+        icon: 'scale',
+      });
+    }
+
+    // 2. Bangla title match
+    if (law.bangla_title?.toLowerCase().includes(query)) {
+      push({
+        type: 'law',
+        label: law.bangla_title,
+        sublabel: law.category_bangla || law.category_label,
+        value: law.bangla_title,
+        lawId: law.id,
+        icon: 'scale',
+      });
+    }
+
+    // 3. Category label match
+    if (law.category_label?.toLowerCase().includes(query)) {
+      push({
+        type: 'category',
+        label: law.category_label,
+        sublabel: `Browse all ${law.category_label} laws`,
+        value: law.category_label,
+        categoryId: law.category,
+        icon: 'folder',
+      });
+    }
+
+    // 4. Subcategories match
+    (law.subcategories || []).forEach(sub => {
+      if (sub.toLowerCase().includes(query)) {
+        push({
+          type: 'subcategory',
+          label: sub,
+          sublabel: `Incident in ${law.category_label || law.category}`,
+          value: sub,
+          categoryId: law.category,
+          icon: 'tag',
+        });
+      }
+    });
+
+    // 5. Bangla subcategories match
+    (law.bangla_subcategories || []).forEach(sub => {
+      if (sub.toLowerCase().includes(query)) {
+        push({
+          type: 'subcategory',
+          label: sub,
+          sublabel: law.category_bangla || law.category_label,
+          value: sub,
+          categoryId: law.category,
+          icon: 'tag',
+        });
+      }
+    });
+
+    // 6. Keywords match
+    (law.keywords || []).forEach(kw => {
+      if (kw.toLowerCase().includes(query)) {
+        push({
+          type: 'keyword',
+          label: kw,
+          sublabel: `Related: ${law.category_label || law.category}`,
+          value: kw,
+          lawId: law.id,
+          icon: 'search',
+        });
+      }
+    });
+
+    // 7. Acts match
+    (law.acts || []).forEach(act => {
+      if (act.toLowerCase().includes(query)) {
+        push({
+          type: 'act',
+          label: act,
+          sublabel: law.category_label || law.category,
+          value: act,
+          lawId: law.id,
+          icon: 'book',
+        });
+      }
+    });
+
+    // 8. Summary snippet match (first 80 chars around the keyword)
+    if (law.simple_summary?.toLowerCase().includes(query)) {
+      const idx = law.simple_summary.toLowerCase().indexOf(query);
+      const start = Math.max(0, idx - 20);
+      const snippet = '…' + law.simple_summary.slice(start, start + 80) + '…';
+      push({
+        type: 'snippet',
+        label: law.title,
+        sublabel: snippet,
+        value: law.title,
+        lawId: law.id,
+        icon: 'file',
+      });
+    }
+  });
+
+  // Sort: laws first, then categories, subcategories, keywords, acts, snippets
+  const ORDER = { law: 0, category: 1, subcategory: 2, keyword: 3, act: 4, snippet: 5 };
+  suggestions.sort((a, b) => (ORDER[a.type] ?? 9) - (ORDER[b.type] ?? 9));
+
+  res.json({ success: true, suggestions: suggestions.slice(0, 10) });
+});
+
 router.get('/categories', (req, res) => {
   const laws = db.find('laws');
   const categoryCounts = {};
