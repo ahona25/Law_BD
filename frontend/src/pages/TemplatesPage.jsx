@@ -203,12 +203,12 @@ export default function TemplatesPage() {
               return (
                 <button
                   key={tpl.id}
-                  onClick={() => setSelectedTemplate(tpl)}
-                  className={`w-full p-4 rounded-2xl border text-left transition-all ${isSelected
-                    ? 'bg-bdGreen-800 text-white border-bdGreen-800 shadow-sm'
-                    : 'bg-white text-slate-800 border-slate-200 hover:border-emerald-400'
-                    }`}
-
+                  onClick={() => handleSelectTemplate(tpl)}
+                  className={`w-full p-4 rounded-2xl border text-left transition-all cursor-pointer ${
+                    isSelected
+                      ? 'bg-bdGreen-800 text-white border-bdGreen-800 shadow-sm'
+                      : 'bg-white text-slate-800 border-slate-200 hover:border-emerald-400'
+                  }`}
                 >
                   <span className={`text-[10px] font-bold uppercase block mb-1 ${isSelected ? 'text-emerald-200' : 'text-slate-400'}`}>
                     {tpl.category}
