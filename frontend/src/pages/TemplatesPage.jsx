@@ -177,13 +177,13 @@ export default function TemplatesPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
-        <div className="mb-8">
+        <div className="no-print mb-8">
           <div className="flex items-center gap-2 text-xs font-bold text-bdGreen-800 uppercase tracking-wider mb-2">
             <FileText className="w-4 h-4" />
-            <span>{lang === 'bn' ? 'আইনি নোটিশ ও আবেদনপত্রের নমুনা' : 'Official Legal Notice & Application Templates'}</span>
+            <span>{isBn ? 'আইনি নোটিশ ও আবেদনপত্রের নমুনা' : 'Official Legal Notice & Application Templates'}</span>
           </div>
           <h1 className="font-serif text-3xl sm:text-4xl font-bold text-slate-900">
-            {lang === 'bn' ? 'আইনি খসড়া ও দলিল ফরম কেন্দ্র' : 'Legal Document & Template Center'}
+            {isBn ? 'আইনি খসড়া ও দলিল ফরম কেন্দ্র' : 'Legal Document & Template Center'}
           </h1>
           <p className="text-sm text-slate-500 mt-2 max-w-2xl leading-relaxed">
             Download and customize standard legal notice drafts, General Diary (GD) applications, and court petitions under Bangladeshi law.
