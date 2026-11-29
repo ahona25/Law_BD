@@ -233,18 +233,52 @@ export default function TemplatesPage() {
                   <span className="text-[11px] text-slate-400">{selectedTemplate.format}</span>
                 </div>
 
-
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <button
+                    type="button"
+                    onClick={() => setIsEditing((prev) => !prev)}
+                    className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer border ${
+                      isEditing
+                        ? 'bg-emerald-50 border-emerald-400 text-bdGreen-900'
+                        : 'bg-slate-100 hover:bg-slate-200 border-transparent text-slate-700'
+                    }`}
+                  >
+                    <Pencil className="w-3.5 h-3.5" />
+                    <span>
+                      {isEditing
+                        ? isBn
+                          ? 'সম্পাদনা বন্ধ'
+                          : 'Done Editing'
+                        : isBn
+                        ? 'তথ্য সম্পাদনা'
+                        : 'Edit Details'}
+                    </span>
+                  </button>
+
+                  {hasEdits && (
+                    <button
+                      type="button"
+                      onClick={handleResetTemplate}
+                      className="flex items-center gap-1 px-3 py-2 bg-white hover:bg-rose-50 border border-slate-200 hover:border-rose-300 text-slate-600 hover:text-bdRed-600 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
+                      title={isBn ? 'মূল ফরমেটে ফিরে যান' : 'Reset to original format'}
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>{isBn ? 'রিসেট' : 'Reset'}</span>
+                    </button>
+                  )}
+
+                  <button
+                    type="button"
                     onClick={handleCopy}
-                    className="flex items-center gap-1.5 px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition-colors"
+                    className="flex items-center gap-1.5 px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
                   >
                     {copied ? <Check className="w-3.5 h-3.5 text-bdGreen-700" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copied ? 'Copied Draft!' : 'Copy Text'}</span>
                   </button>
                   <button
+                    type="button"
                     onClick={handlePrint}
-                    className="flex items-center gap-1.5 px-4 py-2 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl text-xs font-semibold transition-colors shadow-xs"
+                    className="flex items-center gap-1.5 px-4 py-2 bg-bdGreen-800 hover:bg-bdGreen-700 text-white rounded-xl text-xs font-semibold transition-colors shadow-xs cursor-pointer"
                   >
                     <Printer className="w-3.5 h-3.5" />
                     <span>Print Format</span>
