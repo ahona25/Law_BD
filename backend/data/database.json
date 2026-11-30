@@ -90,6 +90,19 @@
       "id": 101,
       "created_at": "2026-11-29T14:22:36.303Z",
       "updated_at": "2026-11-29T14:22:36.303Z"
+    },
+    {
+      "name": "tanvir",
+      "email": "tanvir@gmail.com",
+      "password_hash": "$2a$10$PW0OqKWQ9klABwg0fBvsdexzO4kwvok5T4h14Su6oTdplTfAsPVcu",
+      "role": "admin",
+      "phone": "01432567554",
+      "location": "Dhaka",
+      "avatar": "https://ui-avatars.com/api/?name=tanvir&background=6B21A8&color=fff",
+      "status": "active",
+      "id": 102,
+      "created_at": "2026-11-29T17:48:14.946Z",
+      "updated_at": "2026-11-29T17:48:14.946Z"
     }
   ],
   "lawyers": [
@@ -3968,7 +3981,7 @@
       "sourceCode": 180,
       "sourceFlags": "G AD",
       "created_at": "2026-11-28T07:59:14.381Z",
-      "updated_at": "2026-11-28T07:59:14.381Z"
+      "updated_at": "2026-11-29T17:50:12.176Z"
     },
     {
       "id": 75,
@@ -18638,6 +18651,39 @@
       "created_at": "2026-11-29T14:22:36.304Z",
       "id": 3,
       "updated_at": "2026-11-29T14:22:36.304Z"
+    },
+    {
+      "user_id": 102,
+      "action": "USER_REGISTER",
+      "target_type": "USERS",
+      "target_id": 102,
+      "details": "User registered as admin",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-11-29T17:48:14.958Z",
+      "id": 4,
+      "updated_at": "2026-11-29T17:48:14.958Z"
+    },
+    {
+      "user_id": 102,
+      "action": "LAWYER_REJECTED",
+      "target_type": "LAWYERS",
+      "target_id": "74",
+      "details": "Admin set verified=false for Adv. Md. Sultan Mahmud",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-11-29T17:50:06.186Z",
+      "id": 5,
+      "updated_at": "2026-11-29T17:50:06.186Z"
+    },
+    {
+      "user_id": 102,
+      "action": "LAWYER_VERIFIED",
+      "target_type": "LAWYERS",
+      "target_id": "74",
+      "details": "Admin set verified=true for Adv. Md. Sultan Mahmud",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-11-29T17:50:12.176Z",
+      "id": 6,
+      "updated_at": "2026-11-29T17:50:12.176Z"
     }
   ],
   "case_notifications": [
