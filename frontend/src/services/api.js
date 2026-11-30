@@ -1,3 +1,5 @@
+import { isSupabaseConfigured, getSupabaseLawyers, getSupabaseLawyerById } from './supabase';
+
 const API_BASE = '/api';
 
 function getAuthHeaders() {
@@ -60,11 +62,28 @@ export const api = {
   getAiStatus: () => request('/ai/status'),
 
   // Lawyers
-  getLawyers: (params = {}) => {
+  getLawyers: async (params = {}) => {
+    if (isSupabaseConfigured()) {
+      try {
+        return await getSupabaseLawyers(params);
+      } catch (err) {
+        console.warn('Supabase getLawyers failed, falling back to backend API:', err);
+      }
+    }
     const query = new URLSearchParams(params).toString();
     return request(`/lawyers${query ? `?${query}` : ''}`);
   },
-  getLawyerById: (id) => request(`/lawyers/${id}`),
+  getLawyerById: async (id) => {
+    if (isSupabaseConfigured()) {
+      try {
+        const res = await getSupabaseLawyerById(id);
+        if (res && res.lawyer) return res;
+      } catch (err) {
+        console.warn('Supabase getLawyerById failed, falling back to backend API:', err);
+      }
+    }
+    return request(`/lawyers/${id}`);
+  },
   compareLawyers: (lawyerIds) => request('/lawyers/compare', { method: 'POST', body: JSON.stringify({ lawyerIds }) }),
   toggleLawyerBookmark: (id) => request(`/lawyers/${id}/bookmark`, { method: 'POST' }),
   addLawyerReview: (id, body) => request(`/lawyers/${id}/reviews`, { method: 'POST', body: JSON.stringify(body) }),
