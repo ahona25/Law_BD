@@ -54,9 +54,22 @@ export function BookmarkProvider({ children }) {
 
   const [isSavedDrawerOpen, setIsSavedDrawerOpen] = useState(false);
 
-  // Sync awareness bookmarks from backend when a registered user logs in
+  // Sync bookmarks from backend/Supabase when a registered user logs in
   useEffect(() => {
     if (isAuthenticated && user) {
+      api.getSavedItems()
+        .then((res) => {
+          if (res.success) {
+            if (Array.isArray(res.savedLaws) && res.savedLaws.length > 0) {
+              setSavedLaws(prev => Array.from(new Set([...prev, ...res.savedLaws])));
+            }
+            if (Array.isArray(res.savedLawyers) && res.savedLawyers.length > 0) {
+              setSavedLawyers(prev => Array.from(new Set([...prev, ...res.savedLawyers])));
+            }
+          }
+        })
+        .catch(() => {});
+
       api.getAwarenessBookmarks()
         .then((res) => {
           if (res.success) {

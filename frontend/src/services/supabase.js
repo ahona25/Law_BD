@@ -1,5 +1,4 @@
 import { createClient } from '@supabase/supabase-js';
-import { ALL_30_LEGAL_CATEGORIES } from '../data/categoriesData';
 
 const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || '';
 const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || '';
@@ -8,27 +7,41 @@ export const isSupabaseConfigured = () => {
   return (
     typeof SUPABASE_URL === 'string' &&
     SUPABASE_URL.trim().length > 0 &&
-    !SUPABASE_URL.includes('your-supabase') &&
     !SUPABASE_URL.includes('your-project') &&
+    !SUPABASE_URL.includes('your-supabase') &&
     typeof SUPABASE_ANON_KEY === 'string' &&
     SUPABASE_ANON_KEY.trim().length > 0 &&
-    !SUPABASE_ANON_KEY.includes('your-anon-key')
+    !SUPABASE_ANON_KEY.includes('your-anon-key') &&
+    !SUPABASE_ANON_KEY.includes('your-supabase-anon-key')
   );
 };
 
-// Create client if configured, otherwise fallback to null
 export const supabase = isSupabaseConfigured()
   ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
   : null;
 
-/**
- * Normalizes Supabase lawyer row (snake_case) to frontend camelCase expectations
- */
+// Track if Supabase has denied table access (42501) so we skip redundant failing requests in the same session
+let supabasePermissionBlocked = false;
+export function isSupabaseUsable() {
+  return Boolean(supabase && !supabasePermissionBlocked);
+}
+export function handleSupabaseError(err) {
+  if (err && (err.code === '42501' || err.status === 401 || String(err.message || '').includes('permission denied'))) {
+    supabasePermissionBlocked = true;
+  }
+  throw err;
+}
+
+// ============================================================================
+// FIELD NORMALIZERS
+// ============================================================================
+
 export function normalizeLawyer(row) {
   if (!row) return null;
   return {
     ...row,
     id: row.id,
+    user_id: row.user_id,
     name: row.name,
     initials: row.initials || 'BD',
     gender: row.gender || 'male',
@@ -51,14 +64,10 @@ export function normalizeLawyer(row) {
     responseTime: row.response_time || row.responseTime || '< 1 hour',
     languages: Array.isArray(row.languages) ? row.languages : ['Bangla', 'English'],
     verified: row.verified !== false,
-    modes: Array.isArray(row.modes)
-      ? row.modes
-      : ['Video Consultation', 'In-person Chamber', 'Phone Call', 'Chat'],
+    modes: Array.isArray(row.modes) ? row.modes : ['Video Consultation', 'In-person Chamber', 'Phone Call', 'Chat'],
     availableSlots: Array.isArray(row.available_slots)
       ? row.available_slots
-      : Array.isArray(row.availableSlots)
-        ? row.availableSlots
-        : ['Today 4:00 PM', 'Tomorrow 11:30 AM'],
+      : (Array.isArray(row.availableSlots) ? row.availableSlots : ['Today 4:00 PM', 'Tomorrow 11:30 AM']),
     bio: row.bio || '',
     successRate: row.success_rate || row.successRate || '',
     casesHandled: row.cases_handled || row.casesHandled || '',
@@ -66,9 +75,13 @@ export function normalizeLawyer(row) {
   };
 }
 
-/**
- * Normalizes Supabase law row so JSONB/TEXT fields match frontend expectations
- */
+export function normalizeUser(row) {
+  if (!row) return null;
+  const safe = { ...row };
+  delete safe.password_hash;
+  return safe;
+}
+
 export function normalizeLaw(row) {
   if (!row) return null;
   const toText = (val) => {
@@ -116,13 +129,12 @@ export function normalizeLaw(row) {
   };
 }
 
-/**
- * Fetch lawyers directly from Supabase with search, filter, and sorting
- */
+// ============================================================================
+// LAWYERS
+// ============================================================================
+
 export async function getSupabaseLawyers(params = {}) {
-  if (!supabase) {
-    throw new Error('Supabase is not configured. Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY.');
-  }
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
 
   const {
     specialty,
@@ -136,460 +148,533 @@ export async function getSupabaseLawyers(params = {}) {
     verifiedOnly
   } = params;
 
-  let query = supabase.from('lawyers').select('*').limit(1000);
+  let query = supabase.from('lawyers').select('*');
+
+  if (district && district !== 'All Districts' && district !== 'all' && district !== 'undefined') {
+    query = query.ilike('district', `%${district.trim()}%`);
+  } else if (division && division !== 'All Locations' && division !== 'all' && division !== 'undefined') {
+    query = query.ilike('division', `%${division.trim()}%`);
+  }
+
+  if (court && court !== 'All Court Levels' && court !== 'all' && court !== 'undefined') {
+    query = query.ilike('court_level', `%${court.trim()}%`);
+  }
 
   if (verifiedOnly === 'true' || verifiedOnly === true) {
     query = query.eq('verified', true);
   }
 
-  if (minFee) {
-    query = query.gte('fee_video', Number(minFee));
+  if (minFee) query = query.gte('fee_video', Number(minFee));
+  if (maxFee) query = query.lte('fee_video', Number(maxFee));
+
+  if (search && search.trim()) {
+    const q = search.trim();
+    query = query.or(`name.ilike.%${q}%,chamber_address.ilike.%${q}%,qualification.ilike.%${q}%,bar_council_no.ilike.%${q}%`);
   }
 
-  if (maxFee) {
-    query = query.lte('fee_video', Number(maxFee));
-  }
-
-  // Sorting
-  if (sortBy === 'top-rated') {
-    query = query.order('rating', { ascending: false });
-  } else if (sortBy === 'most-experienced') {
-    query = query.order('experience_years', { ascending: false });
-  } else if (sortBy === 'lowest-fee') {
-    query = query.order('fee_video', { ascending: true });
-  } else if (sortBy === 'most-reviews') {
-    query = query.order('reviews_count', { ascending: false });
-  } else {
-    query = query.order('id', { ascending: true });
-  }
+  if (sortBy === 'top-rated') query = query.order('rating', { ascending: false });
+  else if (sortBy === 'most-experienced') query = query.order('experience_years', { ascending: false });
+  else if (sortBy === 'lowest-fee') query = query.order('fee_video', { ascending: true });
+  else if (sortBy === 'most-reviews') query = query.order('reviews_count', { ascending: false });
+  else query = query.order('id', { ascending: true });
 
   const { data, error } = await query;
-  if (error) throw error;
+  if (error) handleSupabaseError(error);
 
   let results = (data || []).map(normalizeLawyer);
 
-  // Apply rich filters client-side so district/division/court/specialty/search mirror backend exactly
   if (specialty && specialty !== 'All Specialties' && specialty !== 'all') {
-    const sLower = specialty.trim().toLowerCase();
-    results = results.filter(
-      (l) => l.specialties && l.specialties.some((s) => s.toLowerCase().includes(sLower))
-    );
+    const sLower = specialty.toLowerCase();
+    results = results.filter(l => l.specialties?.some(s => s.toLowerCase().includes(sLower)));
   }
 
-  if (district && district !== 'All Districts' && district !== 'all' && district !== 'undefined') {
-    const dLower = district.trim().toLowerCase();
-    const districtMatches = results.filter(
-      (l) =>
-        (l.district && l.district.toLowerCase().includes(dLower)) ||
-        (l.chamberAddress && l.chamberAddress.toLowerCase().includes(dLower)) ||
-        (l.courtLevel && l.courtLevel.toLowerCase().includes(dLower)) ||
-        (l.location && l.location.toLowerCase().includes(dLower))
-    );
-    if (districtMatches.length > 0) {
-      results = districtMatches;
-    } else if (division && division !== 'All Locations' && division !== 'all' && division !== 'undefined') {
-      const divLower = division.trim().toLowerCase();
-      const divMatches = results.filter(
-        (l) =>
-          (l.division && l.division.toLowerCase().includes(divLower)) ||
-          (l.chamberAddress && l.chamberAddress.toLowerCase().includes(divLower)) ||
-          (l.location && l.location.toLowerCase().includes(divLower))
-      );
-      if (divMatches.length > 0) results = divMatches;
-    }
-  } else if (division && division !== 'All Locations' && division !== 'all' && division !== 'undefined') {
-    const divLower = division.trim().toLowerCase();
-    const divMatches = results.filter(
-      (l) =>
-        (l.division && l.division.toLowerCase().includes(divLower)) ||
-        (l.chamberAddress && l.chamberAddress.toLowerCase().includes(divLower)) ||
-        (l.location && l.location.toLowerCase().includes(divLower)) ||
-        (l.district && l.district.toLowerCase().includes(divLower))
-    );
-    if (divMatches.length > 0) results = divMatches;
-  }
-
-  if (court && court !== 'All Court Levels' && court !== 'all' && court !== 'undefined') {
-    const cLower = court.trim().toLowerCase();
-    const courtMatches = results.filter(
-      (l) =>
-        (l.courtLevel && l.courtLevel.toLowerCase().includes(cLower)) ||
-        (l.chamberAddress && l.chamberAddress.toLowerCase().includes(cLower))
-    );
-    if (courtMatches.length > 0) results = courtMatches;
-  }
-
-  if (search && search.trim()) {
-    const q = search.trim().toLowerCase();
-    results = results.filter(
-      (l) =>
-        (l.name && l.name.toLowerCase().includes(q)) ||
-        (l.qualification && l.qualification.toLowerCase().includes(q)) ||
-        (l.bio && l.bio.toLowerCase().includes(q)) ||
-        (l.chamberAddress && l.chamberAddress.toLowerCase().includes(q)) ||
-        (l.barCouncilNo && l.barCouncilNo.toLowerCase().includes(q)) ||
-        (l.district && l.district.toLowerCase().includes(q)) ||
-        (l.specialties && l.specialties.some((s) => s.toLowerCase().includes(q)))
-    );
-  }
-
-  return {
-    success: true,
-    count: results.length,
-    lawyers: results
-  };
+  return { success: true, count: results.length, lawyers: results };
 }
 
-/**
- * Fetch a single lawyer by ID directly from Supabase (with client reviews)
- */
 export async function getSupabaseLawyerById(id) {
-  if (!supabase) {
-    throw new Error('Supabase is not configured.');
-  }
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
 
-  const { data, error } = await supabase
-    .from('lawyers')
-    .select('*')
-    .eq('id', Number(id))
-    .single();
-
-  if (error) throw error;
+  const { data, error } = await supabase.from('lawyers').select('*').eq('id', id).single();
+  if (error) handleSupabaseError(error);
   if (!data) return null;
 
-  let clientReviews = [];
-  try {
-    const { data: revData } = await supabase
-      .from('reviews')
-      .select('*')
-      .eq('lawyer_id', Number(id))
-      .order('created_at', { ascending: false });
-    if (Array.isArray(revData)) clientReviews = revData;
-  } catch {
-    // Reviews table optional
-  }
+  const { data: reviews } = await supabase
+    .from('reviews')
+    .select('*')
+    .eq('lawyer_id', Number(id))
+    .order('created_at', { ascending: false });
 
   return {
     success: true,
     lawyer: {
       ...normalizeLawyer(data),
-      clientReviews
+      clientReviews: reviews || []
     }
   };
 }
 
-/**
- * Compare up to 3 lawyers directly from Supabase
- */
 export async function compareSupabaseLawyers(lawyerIds = []) {
-  if (!supabase) throw new Error('Supabase is not configured.');
-  const ids = lawyerIds.slice(0, 3).map((x) => Number(x)).filter((x) => !Number.isNaN(x));
-  if (ids.length === 0) return { success: true, lawyers: [] };
-
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const ids = lawyerIds.slice(0, 3).map(Number);
   const { data, error } = await supabase.from('lawyers').select('*').in('id', ids);
-  if (error) throw error;
-
-  return {
-    success: true,
-    lawyers: (data || []).map(normalizeLawyer)
-  };
+  if (error) handleSupabaseError(error);
+  return { success: true, lawyers: (data || []).map(normalizeLawyer) };
 }
 
-/**
- * Fetch laws from Supabase with category, subcategory, status, year, and full-text search
- */
-export async function getSupabaseLaws(params = {}) {
-  if (!supabase) throw new Error('Supabase is not configured.');
+export async function addSupabaseLawyerReview(lawyerId, user, { rating, comment }) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data: review, error } = await supabase
+    .from('reviews')
+    .upsert({
+      lawyer_id: Number(lawyerId),
+      client_id: user.id,
+      client_name: user.name,
+      rating: Number(rating),
+      comment
+    }, { onConflict: 'lawyer_id,client_id' })
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
 
-  const { q, category, status, year, subcategory } = params;
+  const { data: allReviews } = await supabase.from('reviews').select('rating').eq('lawyer_id', Number(lawyerId));
+  if (allReviews && allReviews.length > 0) {
+    const avg = Number((allReviews.reduce((s, r) => s + r.rating, 0) / allReviews.length).toFixed(2));
+    await supabase.from('lawyers').update({ rating: avg, reviews_count: allReviews.length }).eq('id', Number(lawyerId));
+  }
+
+  return { success: true, message: 'Review submitted successfully', review };
+}
+
+// ============================================================================
+// USERS / AUTH
+// ============================================================================
+
+export async function findSupabaseUserByEmail(email) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('users')
+    .select('*')
+    .eq('email', String(email).trim().toLowerCase())
+    .maybeSingle();
+  if (error) handleSupabaseError(error);
+  return data;
+}
+
+export async function findSupabaseUserById(id) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('users').select('*').eq('id', Number(id)).maybeSingle();
+  if (error) handleSupabaseError(error);
+  return data;
+}
+
+export async function getSupabaseLawyerProfileByUserId(userId) {
+  if (!isSupabaseUsable()) return null;
+  const { data, error } = await supabase.from('lawyers').select('*').eq('user_id', Number(userId)).maybeSingle();
+  if (error) return null;
+  return normalizeLawyer(data);
+}
+
+export async function createSupabaseUser(userPayload) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('users')
+    .insert({
+      name: userPayload.name,
+      email: userPayload.email.trim().toLowerCase(),
+      password_hash: userPayload.password_hash || '',
+      role: userPayload.role || 'client',
+      phone: userPayload.phone || '',
+      location: userPayload.location || 'Dhaka, Bangladesh',
+      avatar: userPayload.avatar || `https://ui-avatars.com/api/?name=${encodeURIComponent(userPayload.name)}&background=064E3B&color=fff`,
+      status: 'active',
+      bar_council_no: userPayload.barCouncilNo || null
+    })
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+
+  if (data.role === 'lawyer') {
+    const initials = data.name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase() || 'BD';
+    await supabase.from('lawyers').insert({
+      user_id: data.id,
+      name: data.name,
+      initials,
+      gender: 'other',
+      qualification: 'LL.B (Hons)',
+      bar_council_no: userPayload.barCouncilNo || `BC/PENDING-${Date.now().toString().slice(-5)}`,
+      court_level: userPayload.courtLevel || 'District & Sessions Judge Court',
+      association: userPayload.association || 'Dhaka Bar Association',
+      specialties: ['Civil Law', 'Criminal Law'],
+      experience_years: 1,
+      location: data.location || 'Dhaka',
+      division: 'Dhaka',
+      district: data.location || 'Dhaka',
+      chamber_address: 'Pending Chamber Verification',
+      rating: 5.0,
+      reviews_count: 0,
+      fee_in_person: 1000,
+      fee_video: 800,
+      fee_phone: 500,
+      fee_display: '৳800',
+      response_time: '< 2 hours',
+      verified: false,
+      modes: ['Video Consultation', 'In-person Chamber', 'Phone Call'],
+      available_slots: ['Tomorrow 11:00 AM', 'Tomorrow 4:00 PM'],
+      bio: 'Enrolled Advocate pending Bar Council verification.',
+      success_rate: 'New Practitioner',
+      cases_handled: '0 Cases'
+    });
+  }
+
+  return normalizeUser(data);
+}
+
+export async function updateSupabaseUserProfile(userId, updates) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('users')
+    .update({
+      ...(updates.name ? { name: updates.name } : {}),
+      ...(updates.phone !== undefined ? { phone: updates.phone } : {}),
+      ...(updates.location !== undefined ? { location: updates.location } : {}),
+      updated_at: new Date().toISOString()
+    })
+    .eq('id', Number(userId))
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return normalizeUser(data);
+}
+
+// ============================================================================
+// LAWS
+// ============================================================================
+
+export async function getSupabaseLaws() {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('laws').select('*').order('seq', { ascending: true });
+  if (error) handleSupabaseError(error);
+  return (data || []).map(normalizeLaw);
+}
+
+export async function getSupabaseLawById(id) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('laws').select('*').eq('id', id).maybeSingle();
+  if (error) handleSupabaseError(error);
+  return normalizeLaw(data);
+}
+
+export async function createSupabaseLaw(lawBody) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const id = lawBody.id || `law-${Date.now()}`;
   const { data, error } = await supabase
     .from('laws')
-    .select('*')
-    .order('seq', { ascending: true });
-
-  if (error) throw error;
-
-  let laws = (data || []).map(normalizeLaw);
-
-  if (category && category !== 'all' && category !== 'All Legal Areas') {
-    const catQ = category.toLowerCase();
-    const catAliases = catQ.split(/[-_\s]+/);
-    laws = laws.filter((l) => {
-      const id = (l.category || '').toLowerCase();
-      const label = (l.category_label || '').toLowerCase();
-      const catBn = (l.category_bangla || '').toLowerCase();
-      return (
-        id === catQ ||
-        catAliases.some((a) => id.includes(a) || label.includes(a) || catBn.includes(a))
-      );
-    });
-  }
-
-  if (subcategory && subcategory.trim()) {
-    const subQ = subcategory.trim().toLowerCase();
-    laws = laws.filter(
-      (l) =>
-        l.title.toLowerCase().includes(subQ) ||
-        l.bangla_title.toLowerCase().includes(subQ) ||
-        l.simple_summary.toLowerCase().includes(subQ) ||
-        l.simple_summary_bn.toLowerCase().includes(subQ) ||
-        l.key_provisions.some((p) => String(p).toLowerCase().includes(subQ)) ||
-        l.acts.some((a) => String(a).toLowerCase().includes(subQ)) ||
-        l.subcategories.some((s) => String(s).toLowerCase().includes(subQ)) ||
-        l.bangla_subcategories.some((s) => String(s).toLowerCase().includes(subQ)) ||
-        l.keywords.some((k) => String(k).toLowerCase().includes(subQ))
-    );
-  }
-
-  if (status && status !== 'all') {
-    const filterStatus = status.toLowerCase();
-    laws = laws.filter((l) => {
-      const lawStatus = (l.status || 'active').toLowerCase();
-      if (filterStatus === 'current') return ['active', 'current', 'enacted'].includes(lawStatus);
-      return lawStatus === filterStatus;
-    });
-  }
-
-  if (year) {
-    laws = laws.filter(
-      (l) =>
-        (l.act_no_year && l.act_no_year.includes(year)) ||
-        (l.enactment_date && l.enactment_date.includes(year))
-    );
-  }
-
-  if (q && q.trim()) {
-    const query = q.trim().toLowerCase();
-    laws = laws.filter(
-      (l) =>
-        l.title.toLowerCase().includes(query) ||
-        l.bangla_title.toLowerCase().includes(query) ||
-        l.category.toLowerCase().includes(query) ||
-        l.category_label.toLowerCase().includes(query) ||
-        l.category_bangla.toLowerCase().includes(query) ||
-        l.simple_summary.toLowerCase().includes(query) ||
-        l.simple_summary_bn.toLowerCase().includes(query) ||
-        l.tag.toLowerCase().includes(query) ||
-        l.act_no_year.toLowerCase().includes(query) ||
-        l.acts.some((a) => String(a).toLowerCase().includes(query)) ||
-        l.key_provisions.some((p) => String(p).toLowerCase().includes(query)) ||
-        l.subcategories.some((s) => String(s).toLowerCase().includes(query)) ||
-        l.bangla_subcategories.some((s) => String(s).toLowerCase().includes(query)) ||
-        l.keywords.some((k) => String(k).toLowerCase().includes(query)) ||
-        l.penalties.toLowerCase().includes(query) ||
-        l.specialist_match.toLowerCase().includes(query)
-    );
-  }
-
-  return {
-    success: true,
-    count: laws.length,
-    laws
-  };
+    .insert({
+      id,
+      seq: lawBody.seq || 99,
+      title: lawBody.title,
+      bangla_title: lawBody.bangla_title || lawBody.title,
+      category: lawBody.category || 'civil',
+      category_label: lawBody.category_label || lawBody.category || 'Civil',
+      category_bangla: lawBody.category_bangla || 'আইন',
+      act_no_year: lawBody.act_no_year || 'Bangladesh Code',
+      tag: lawBody.tag || 'Enacted Statute',
+      status: lawBody.status || 'active',
+      acts: lawBody.acts || [lawBody.title],
+      simple_summary: lawBody.simple_summary || '',
+      simple_summary_bn: lawBody.simple_summary_bn || '',
+      key_provisions: lawBody.key_provisions || [],
+      penalties: lawBody.penalties || '',
+      penalties_bn: lawBody.penalties_bn || '',
+      specialist_match: lawBody.specialist_match || 'Civil Law',
+      keywords: lawBody.keywords || []
+    })
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return data;
 }
 
-/**
- * Fetch single law detail by ID from Supabase
- */
-export async function getSupabaseLawById(id) {
-  if (!supabase) throw new Error('Supabase is not configured.');
-
-  const { data, error } = await supabase.from('laws').select('*').eq('id', id).single();
-  if (error) throw error;
-  if (!data) return null;
-
-  return {
-    success: true,
-    law: normalizeLaw(data)
-  };
-}
-
-/**
- * Compute law categories with live counts from Supabase
- */
-export async function getSupabaseLawCategories() {
-  const { laws } = await getSupabaseLaws();
-  const categoryCounts = {};
-  laws.forEach((law) => {
-    const cat = law.category || 'other';
-    categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
-  });
-
-  const categories = ALL_30_LEGAL_CATEGORIES.map((cat) => ({
-    ...cat,
-    count:
-      categoryCounts[cat.id] ||
-      laws.filter(
-        (l) =>
-          l.category.toLowerCase() === cat.id.toLowerCase() ||
-          l.category_label.toLowerCase() === cat.name.toLowerCase()
-      ).length ||
-      1
-  }));
-
-  return {
-    success: true,
-    totalCount: categories.length,
-    categories
-  };
-}
-
-/**
- * Autocomplete law suggestions from Supabase
- */
-export async function suggestSupabaseLaws(q = '') {
-  const query = q.trim().toLowerCase();
-  if (query.length < 2) return { success: true, suggestions: [] };
-
-  const { laws } = await getSupabaseLaws();
-  const suggestions = [];
-  const seen = new Set();
-
-  const push = (item) => {
-    const key = `${item.type}::${item.value}`;
-    if (!seen.has(key)) {
-      seen.add(key);
-      suggestions.push(item);
-    }
-  };
-
-  laws.forEach((law) => {
-    if (law.title.toLowerCase().includes(query)) {
-      push({
-        type: 'law',
-        label: law.title,
-        sublabel: law.category_label || law.category,
-        value: law.title,
-        lawId: law.id,
-        icon: 'scale'
-      });
-    }
-    if (law.bangla_title.toLowerCase().includes(query)) {
-      push({
-        type: 'law',
-        label: law.bangla_title,
-        sublabel: law.category_bangla || law.category_label,
-        value: law.bangla_title,
-        lawId: law.id,
-        icon: 'scale'
-      });
-    }
-    if (law.category_label.toLowerCase().includes(query)) {
-      push({
-        type: 'category',
-        label: law.category_label,
-        sublabel: `Browse all ${law.category_label} laws`,
-        value: law.category_label,
-        categoryId: law.category,
-        icon: 'folder'
-      });
-    }
-    law.subcategories.forEach((sub) => {
-      if (sub.toLowerCase().includes(query)) {
-        push({
-          type: 'subcategory',
-          label: sub,
-          sublabel: `Incident in ${law.category_label || law.category}`,
-          value: sub,
-          categoryId: law.category,
-          icon: 'tag'
-        });
-      }
-    });
-    law.keywords.forEach((kw) => {
-      if (kw.toLowerCase().includes(query)) {
-        push({
-          type: 'keyword',
-          label: kw,
-          sublabel: `Related: ${law.category_label || law.category}`,
-          value: kw,
-          lawId: law.id,
-          icon: 'search'
-        });
-      }
-    });
-  });
-
-  const ORDER = { law: 0, category: 1, subcategory: 2, keyword: 3, act: 4, snippet: 5 };
-  suggestions.sort((a, b) => (ORDER[a.type] ?? 9) - (ORDER[b.type] ?? 9));
-  return { success: true, suggestions: suggestions.slice(0, 10) };
-}
-
-/**
- * Fetch dictionary terms from Supabase
- */
-export async function getSupabaseDictionary(params = {}) {
-  if (!supabase) throw new Error('Supabase is not configured.');
-  const { q, category } = params;
-
+export async function updateSupabaseLaw(id, body) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
   const { data, error } = await supabase
-    .from('dictionary')
-    .select('*')
-    .order('id', { ascending: true });
-  if (error) throw error;
+    .from('laws')
+    .update({ ...body, updated_at: new Date().toISOString() })
+    .eq('id', id)
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return data;
+}
 
-  let terms = data || [];
-  if (category && category !== 'All Terms') {
-    terms = terms.filter((t) => t.category === category);
+// ============================================================================
+// SAVED ITEMS (BOOKMARKS FOR LAWS & LAWYERS)
+// ============================================================================
+
+export async function getSupabaseSavedItems(userId) {
+  if (!isSupabaseUsable() || !userId) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('saved_items').select('*').eq('user_id', Number(userId));
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
+
+export async function toggleSupabaseSavedItem(userId, itemType, itemId) {
+  if (!isSupabaseUsable() || !userId) throw new Error('Supabase unavailable');
+  const itemKey = String(itemId);
+  const { data: existing, error: selErr } = await supabase
+    .from('saved_items')
+    .select('id')
+    .eq('user_id', Number(userId))
+    .eq('item_type', itemType)
+    .eq('item_id', itemKey)
+    .maybeSingle();
+  if (selErr) handleSupabaseError(selErr);
+
+  if (existing) {
+    const { error: delErr } = await supabase.from('saved_items').delete().eq('id', existing.id);
+    if (delErr) handleSupabaseError(delErr);
+    return { success: true, saved: false };
+  } else {
+    const { error: insErr } = await supabase
+      .from('saved_items')
+      .insert({ user_id: Number(userId), item_type: itemType, item_id: itemKey });
+    if (insErr) handleSupabaseError(insErr);
+    return { success: true, saved: true };
   }
-  if (q && q.trim()) {
-    const query = q.trim().toLowerCase();
-    terms = terms.filter(
-      (t) =>
-        (t.term && t.term.toLowerCase().includes(query)) ||
-        (t.bangla && t.bangla.includes(query)) ||
-        (t.definition && t.definition.toLowerCase().includes(query))
-    );
+}
+
+// ============================================================================
+// AI CHAT HISTORY
+// ============================================================================
+
+export async function saveSupabaseAiChatMessage({ userId = null, sessionId, role, message, language = 'en', metadata = {} }) {
+  if (!isSupabaseUsable()) return null;
+  try {
+    const { data, error } = await supabase
+      .from('ai_chat_history')
+      .insert({
+        user_id: userId ? Number(userId) : null,
+        session_id: String(sessionId || 'default-session'),
+        role,
+        message,
+        language,
+        metadata
+      })
+      .select()
+      .single();
+    if (error) return null;
+    return data;
+  } catch {
+    return null;
   }
-
-  return { success: true, count: terms.length, terms };
 }
 
-/**
- * Fetch emergency helplines from Supabase
- */
-export async function getSupabaseEmergencyResources() {
-  if (!supabase) throw new Error('Supabase is not configured.');
-  const { data, error } = await supabase
-    .from('emergency_resources')
-    .select('*')
-    .order('id', { ascending: true });
-  if (error) throw error;
-  return { success: true, resources: data || [] };
+export async function getSupabaseAiChatHistory({ userId = null, sessionId = null, limit = 50 } = {}) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  let query = supabase.from('ai_chat_history').select('*').order('created_at', { ascending: true }).limit(limit);
+  if (userId) query = query.eq('user_id', Number(userId));
+  else if (sessionId) query = query.eq('session_id', String(sessionId));
+  const { data, error } = await query;
+  if (error) handleSupabaseError(error);
+  return data || [];
 }
 
-/**
- * Fetch legal checklists / templates from Supabase
- */
-export async function getSupabaseChecklists() {
-  if (!supabase) throw new Error('Supabase is not configured.');
-  const { data, error } = await supabase
-    .from('checklists')
-    .select('*')
-    .order('id', { ascending: true });
-  if (error) throw error;
-  return { success: true, checklists: data || [] };
+export async function clearSupabaseAiChatHistory({ userId = null, sessionId = null } = {}) {
+  if (!isSupabaseUsable()) return false;
+  let query = supabase.from('ai_chat_history').delete();
+  if (userId) query = query.eq('user_id', Number(userId));
+  else if (sessionId) query = query.eq('session_id', String(sessionId));
+  else return false;
+  const { error } = await query;
+  return !error;
 }
 
-/**
- * Fetch legal awareness articles from Supabase
- */
-export async function getSupabaseArticles() {
-  if (!supabase) throw new Error('Supabase is not configured.');
+// ============================================================================
+// APPOINTMENTS & MESSAGES
+// ============================================================================
+
+export async function createSupabaseAppointment(payload) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('appointments').insert(payload).select().single();
+  if (error) handleSupabaseError(error);
+  return data;
+}
+
+export async function getSupabaseAppointments(user) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  let query = supabase.from('appointments').select('*').order('created_at', { ascending: false });
+  if (user.role === 'client') {
+    query = query.eq('client_id', Number(user.id));
+  } else if (user.role === 'lawyer') {
+    const prof = await getSupabaseLawyerProfileByUserId(user.id);
+    if (prof) query = query.eq('lawyer_id', Number(prof.id));
+    else query = query.eq('lawyer_name', user.name);
+  }
+  const { data, error } = await query;
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
+
+export async function updateSupabaseAppointmentStatus(id, status) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
   const { data, error } = await supabase
-    .from('articles')
+    .from('appointments')
+    .update({ status, updated_at: new Date().toISOString() })
+    .eq('id', id)
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return data;
+}
+
+export async function getSupabaseMessages(appointmentId) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('messages')
     .select('*')
-    .eq('published', true)
-    .order('id', { ascending: true });
-  if (error) throw error;
+    .eq('appointment_id', appointmentId)
+    .order('created_at', { ascending: true });
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
 
-  const articles = (data || []).map((a) => ({
-    ...a,
-    readTime: a.read_time || a.readTime || '5 min read',
-    date: a.date || 'Nov 2026',
-    excerpt: a.excerpt || (a.content ? a.content.slice(0, 180) + '...' : ''),
-    fullText: a.full_text || a.fullText || a.content || ''
-  }));
+export async function sendSupabaseMessage(msg) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('messages').insert(msg).select().single();
+  if (error) handleSupabaseError(error);
+  return data;
+}
 
-  return { success: true, count: articles.length, articles };
+// ============================================================================
+// CASES & CASE NOTIFICATIONS
+// ============================================================================
+
+export async function getSupabaseCases(user) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  let query = supabase.from('cases').select('*').order('created_at', { ascending: false });
+  if (user.role === 'client') {
+    query = query.eq('client_id', Number(user.id));
+  } else if (user.role === 'lawyer') {
+    const prof = await getSupabaseLawyerProfileByUserId(user.id);
+    if (prof) query = query.eq('lawyer_id', Number(prof.id));
+  }
+  const { data, error } = await query;
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
+
+export async function createSupabaseCase(casePayload) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('cases').insert(casePayload).select().single();
+  if (error) handleSupabaseError(error);
+  return data;
+}
+
+export async function updateSupabaseCase(id, updates) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('cases')
+    .update({ ...updates, updated_at: new Date().toISOString() })
+    .eq('id', Number(id))
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return data;
+}
+
+export async function getSupabaseCaseNotifications(user) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  let query = supabase.from('case_notifications').select('*').order('created_at', { ascending: false });
+  if (user.role === 'client') {
+    query = query.eq('client_id', Number(user.id));
+  } else if (user.role === 'lawyer') {
+    const prof = await getSupabaseLawyerProfileByUserId(user.id);
+    if (prof) query = query.eq('lawyer_id', Number(prof.id));
+  }
+  const { data, error } = await query;
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
+
+export async function createSupabaseCaseNotification(notif) {
+  if (!isSupabaseUsable()) return null;
+  const { data } = await supabase.from('case_notifications').insert(notif).select().single();
+  return data;
+}
+
+export async function updateSupabaseNotificationReadBy(notifId, readBy) {
+  if (!isSupabaseUsable()) return null;
+  const { data } = await supabase
+    .from('case_notifications')
+    .update({ read_by: readBy, updated_at: new Date().toISOString() })
+    .eq('id', Number(notifId))
+    .select()
+    .single();
+  return data;
+}
+
+// ============================================================================
+// CONTENT TABLES (DICTIONARY, CHECKLISTS, EMERGENCY, ARTICLES)
+// ============================================================================
+
+export async function getSupabaseContentTable(tableName) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from(tableName).select('*').order('id', { ascending: true });
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
+
+// ============================================================================
+// ADMIN HELPERS
+// ============================================================================
+
+export async function getSupabaseAdminUsers() {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase.from('users').select('*').order('id', { ascending: true });
+  if (error) handleSupabaseError(error);
+  return (data || []).map(normalizeUser);
+}
+
+export async function updateSupabaseAdminUserStatus(id, status) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('users')
+    .update({ status, updated_at: new Date().toISOString() })
+    .eq('id', Number(id))
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return normalizeUser(data);
+}
+
+export async function verifySupabaseLawyer(id, approved) {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('lawyers')
+    .update({ verified: approved, updated_at: new Date().toISOString() })
+    .eq('id', Number(id))
+    .select()
+    .single();
+  if (error) handleSupabaseError(error);
+  return normalizeLawyer(data);
+}
+
+export async function getSupabaseAuditLogs() {
+  if (!isSupabaseUsable()) throw new Error('Supabase unavailable');
+  const { data, error } = await supabase
+    .from('audit_logs')
+    .select('*')
+    .order('created_at', { ascending: false })
+    .limit(50);
+  if (error) handleSupabaseError(error);
+  return data || [];
+}
+
+export async function logSupabaseAudit(entry) {
+  if (!isSupabaseUsable()) return;
+  try {
+    await supabase.from('audit_logs').insert(entry);
+  } catch {
+    // non-fatal
+  }
 }

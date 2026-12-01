@@ -265,16 +265,23 @@ Describe your legal matter below to begin:`
   const [searchParams, setSearchParams] = useSearchParams();
   const initialPromptHandledRef = useRef(false);
 
-  // Check backend AI readiness on mount
+  // Check backend AI readiness & restore saved chat history on mount
   useEffect(() => {
     api.getAiStatus()
       .then(res => {
         if (res.success) setAiStatus(res);
       })
       .catch(() => {
-        // Fallback status
         setAiStatus({ activeProvider: 'Grounded BD Statutory Engine' });
       });
+
+    api.getAiChatHistory()
+      .then(res => {
+        if (res.success && Array.isArray(res.messages) && res.messages.length > 0) {
+          setMessages(prev => [prev[0], ...res.messages]);
+        }
+      })
+      .catch(() => {});
   }, []);
 
   // Auto-submit contextual question when navigated via /ai-assistant?prompt=...
@@ -342,10 +349,11 @@ Describe your legal matter below to begin:`
   };
 
   const handleResetChat = () => {
-    setMessages([messages[0]]);
+    setMessages(prev => [prev[0]]);
     setErrorMessage(null);
     setLastFailedMessage(null);
     setInput('');
+    api.clearAiChatHistory().catch(() => {});
   };
 
   const samplePrompts = [
