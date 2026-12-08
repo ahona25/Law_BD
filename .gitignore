@@ -9,3 +9,6 @@ backend/.env.local
 dist
 .DS_Store
 *.log
+~$*.docx
+~$*.pptx
+~$*.xlsx
