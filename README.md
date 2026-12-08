@@ -6,10 +6,12 @@
 ---
 ## 🏛️ System Architecture
 
-- **Frontend**: React 18, Vite, Tailwind CSS, Lucide React, React Router v6.
-- **Backend API**: Node.js, Express.js REST API with JWT authentication, Role-Based Access Control (RBAC), and full search and incident triage engines.
-- **Database**: Relational file-backed ACID store with JSON persistence, audit trails, and automatic seeding.
-- **Design & Theme**: Inspired by the National Flag of Bangladesh — Deep Forest Green (`#064E3B`), Crimson Red (`#F42A41`), Dark Background (`#071A14`), and Clean Slate White.
+- **Frontend**: React 18, Vite 6, Tailwind CSS, Lucide React, React Router v6, and Supabase JS client (`@supabase/supabase-js`).
+- **Backend API**: Node.js & Express.js REST API with JWT authentication, `bcryptjs` password hashing, Role-Based Access Control (RBAC), and incident triage & search engines.
+- **Database**: **Supabase (PostgreSQL)** with 15 relational tables and Row-Level Security (RLS) policies, paired with an automatic JSON/in-memory ACID fallback store for seamless offline/local development.
+- **AI Legal Engine**: Multi-provider **Google Gemini (`@google/genai`)** & **OpenAI (`openai`)** integration grounded in verified Bangladesh statutory datasets with an offline deterministic legal fallback engine.
+- **Design & Theme**: Inspired by the National Flag of Bangladesh — Deep Forest Green (`#064E3B`), Crimson Red (`#F42A41`), Dark Background (`#071A14`), and Clean Slate White, featuring **Automatic Sunrise/Sunset Day & Night Mode** (`suncalc`) with full light/dark WCAG contrast support.
+- **Deployment**: Frontend configured for **Vercel** SPA deployment (`vercel.json`) with environment-driven API routing and Supabase direct integration.
 
 ---
 
