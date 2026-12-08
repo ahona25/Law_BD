@@ -10,7 +10,7 @@
 - **Backend API**: Node.js & Express.js REST API with JWT authentication, `bcryptjs` password hashing, Role-Based Access Control (RBAC), and incident triage & search engines.
 - **Database**: **Supabase (PostgreSQL)** with 15 relational tables and Row-Level Security (RLS) policies, paired with an automatic JSON/in-memory ACID fallback store for seamless offline/local development.
 - **AI Legal Engine**: Multi-provider **Google Gemini (`@google/genai`)** & **OpenAI (`openai`)** integration grounded in verified Bangladesh statutory datasets with an offline deterministic legal fallback engine.
-- **Design & Theme**: Inspired by the National Flag of Bangladesh — Deep Forest Green (`#064E3B`), Crimson Red (`#F42A41`), Dark Background (`#071A14`), and Clean Slate White, featuring **Automatic Sunrise/Sunset Day & Night Mode** (`suncalc`) with full light/dark WCAG contrast support.
+- **Design & Theme**: Inspired by the National Flag of Bangladesh — Deep Forest Green (`#064E3B`), Crimson Red (`#F42A41`), Dark Background (`#071A14`), and Clean Slate White, featuring a **Manual Day/Night (Light & Dark) Mode** toggle persisted in `localStorage` with full light/dark WCAG contrast support.
 - **Deployment**: Frontend configured for **Vercel** SPA deployment (`vercel.json`) with environment-driven API routing and Supabase direct integration.
 
 ---

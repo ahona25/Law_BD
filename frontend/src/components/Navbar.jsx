@@ -15,8 +15,8 @@ import {
   ShieldCheck,
   ArrowRight,
   FileText,
-  SunMoon,
-  Check
+  Sun,
+  Moon
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
@@ -30,7 +30,7 @@ export default function Navbar() {
   const { user, isAuthenticated, role, logout, demoLogin } = useAuth();
   const { lang, t } = useLanguage();
   const { savedLaws, savedLawyers, setIsSavedDrawerOpen } = useBookmarks();
-  const { themeMode, toggleAutoMode } = useTheme();
+  const { isDark, setThemeMode, toggleDayNight } = useTheme();
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -177,35 +177,48 @@ export default function Navbar() {
                       <span className="px-1.5 py-0.5 text-[9px] bg-bdGreen-800 text-white rounded font-mono font-bold">1–30</span>
                     </button>
 
-                    <button
-                      type="button"
-                      role="menuitem"
-                      aria-pressed={themeMode === 'auto'}
-                      onClick={() => {
-                        toggleAutoMode();
-                        setMoreMenuOpen(false);
-                      }}
-                      className={`w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-sm font-bold border transition-all shadow-2xs text-left ${
-                        themeMode === 'auto'
-                          ? 'bg-emerald-50 text-bdGreen-900 border-emerald-300'
-                          : 'bg-slate-50 hover:bg-emerald-50 text-bdGreen-900 border-slate-200 hover:border-emerald-300'
-                      }`}
+                    <div
+                      role="group"
+                      aria-label={lang === 'bn' ? 'দিন ও রাত মোড নির্বাচন' : 'Day and Night Mode'}
+                      className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-sm font-bold bg-slate-50 text-bdGreen-900 border border-slate-200 shadow-2xs"
                     >
-                      <span className="flex items-center gap-2.5">
-                        <SunMoon className="w-4 h-4 text-bdGreen-800 shrink-0" />
-                        <span>{lang === 'bn' ? 'স্বয়ংক্রিয় দিন/রাত' : 'Auto Day/Night'}</span>
+                      <span className="flex items-center gap-2 shrink-0">
+                        {isDark ? (
+                          <Moon className="w-4 h-4 text-emerald-400 shrink-0" />
+                        ) : (
+                          <Sun className="w-4 h-4 text-amber-500 shrink-0" />
+                        )}
+                        <span>{lang === 'bn' ? 'দিন/রাত' : 'Theme'}</span>
                       </span>
-                      <span
-                        className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-bold uppercase ${
-                          themeMode === 'auto'
-                            ? 'bg-emerald-600 text-white'
-                            : 'bg-slate-200 text-slate-600'
-                        }`}
-                      >
-                        {themeMode === 'auto' && <Check className="w-3 h-3 shrink-0" />}
-                        {themeMode === 'auto' ? (lang === 'bn' ? 'চালু' : 'ON') : lang === 'bn' ? 'বন্ধ' : 'OFF'}
-                      </span>
-                    </button>
+                      <div className="inline-flex items-center p-0.5 rounded-lg bg-slate-100 border border-slate-200">
+                        <button
+                          type="button"
+                          onClick={() => setThemeMode('light')}
+                          aria-pressed={!isDark}
+                          className={`inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-bold transition-all ${
+                            !isDark
+                              ? 'bg-bdGreen-800 text-white shadow-2xs'
+                              : 'text-slate-600 hover:text-bdGreen-900'
+                          }`}
+                        >
+                          <Sun className="w-3 h-3 shrink-0" />
+                          <span>{lang === 'bn' ? 'দিন' : 'Light'}</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setThemeMode('dark')}
+                          aria-pressed={isDark}
+                          className={`inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-bold transition-all ${
+                            isDark
+                              ? 'bg-bdGreen-800 text-white shadow-2xs'
+                              : 'text-slate-600 hover:text-bdGreen-900'
+                          }`}
+                        >
+                          <Moon className="w-3 h-3 shrink-0" />
+                          <span>{lang === 'bn' ? 'রাত' : 'Dark'}</span>
+                        </button>
+                      </div>
+                    </div>
 
                     {!isAuthenticated ? (
                       <>
@@ -318,6 +331,38 @@ export default function Navbar() {
 
               {/* Language Switcher */}
               <LanguageToggle compact />
+
+              {/* Manual Light / Dark Mode Toggle */}
+              <button
+                type="button"
+                onClick={toggleDayNight}
+                aria-pressed={isDark}
+                aria-label={
+                  isDark
+                    ? lang === 'bn'
+                      ? 'লাইট মোডে পরিবর্তন করুন'
+                      : 'Switch to Light Mode'
+                    : lang === 'bn'
+                      ? 'ডার্ক মোডে পরিবর্তন করুন'
+                      : 'Switch to Dark Mode'
+                }
+                title={
+                  isDark
+                    ? lang === 'bn'
+                      ? 'লাইট মোডে যান'
+                      : 'Switch to Light Mode'
+                    : lang === 'bn'
+                      ? 'ডার্ক মোডে যান'
+                      : 'Switch to Dark Mode'
+                }
+                className="p-1.5 2xl:p-2 rounded-xl bg-slate-50 hover:bg-emerald-50 text-bdGreen-900 border border-slate-200 hover:border-emerald-300 transition-all shadow-2xs shrink-0"
+              >
+                {isDark ? (
+                  <Sun className="w-4 h-4 text-amber-400 shrink-0" />
+                ) : (
+                  <Moon className="w-4 h-4 shrink-0" />
+                )}
+              </button>
 
               {/* Saved Laws Drawer Trigger */}
               <button
@@ -495,6 +540,37 @@ export default function Navbar() {
 
             {/* 4. MOBILE CONTROLS & HAMBURGER */}
             <div className="flex xl:hidden items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={toggleDayNight}
+                aria-pressed={isDark}
+                aria-label={
+                  isDark
+                    ? lang === 'bn'
+                      ? 'লাইট মোডে পরিবর্তন করুন'
+                      : 'Switch to Light Mode'
+                    : lang === 'bn'
+                      ? 'ডার্ক মোডে পরিবর্তন করুন'
+                      : 'Switch to Dark Mode'
+                }
+                title={
+                  isDark
+                    ? lang === 'bn'
+                      ? 'লাইট মোডে যান'
+                      : 'Switch to Light Mode'
+                    : lang === 'bn'
+                      ? 'ডার্ক মোডে যান'
+                      : 'Switch to Dark Mode'
+                }
+                className="p-2 rounded-xl border border-slate-200 text-bdGreen-900 bg-slate-50 hover:bg-emerald-50 shrink-0"
+              >
+                {isDark ? (
+                  <Sun className="w-4 h-4 text-amber-400 shrink-0" />
+                ) : (
+                  <Moon className="w-4 h-4 shrink-0" />
+                )}
+              </button>
+
               <button
                 onClick={() => setIsSavedDrawerOpen(true)}
                 className="relative p-2 rounded-xl border border-slate-200 text-slate-600 hover:text-bdGreen-800 hover:bg-slate-50 shrink-0"
