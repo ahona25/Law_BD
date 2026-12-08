@@ -31,8 +31,8 @@
 - Cites specific Acts and sections, explains terms in simple English and Bengali, suggests specialist advocate categories, and presents mandatory statutory legal disclaimers.
 
 ### 4. 👨‍⚖️ Verified Advocate Directory & Comparison Matrix (`/lawyers` & `/compare-lawyers`)
-- Directory of verified advocates enrolled with the **Bangladesh Bar Council**, Supreme Court Bar Association (SCBA), and District Bars.
-- Search and filter by Specialization, Division/District (Dhaka, Chattogram, Sylhet, Rajshahi, Khulna, Cumilla), Court Level (High Court Division, Metropolitan Sessions, Cyber Tribunal, Labour Court), and sort by Top Rated, Lowest Fee, or Most Experienced.
+- Directory of **300 verified advocates** enrolled with the **Bangladesh Bar Council**, Supreme Court Bar Association (SCBA), and District Bars across all **64 districts**.
+- Instant live autocomplete search dropdown plus filters by **30 Legal Specializations**, Division/District, Court Level (High Court Division, Metropolitan Sessions, Cyber Tribunal, Labour Court), and sorting by Top Rated, Lowest Fee, or Most Experienced.
 - **Side-by-Side Comparison Matrix**: Select up to 3 advocates to directly compare credentials, courtroom admissions, chamber locations, and fees.
 
 ### 5. 📅 Multi-Mode Booking & Digital Appointment Pass Generator (`/booking/:lawyerId`)
@@ -79,6 +79,16 @@
   - General Diary (GD) format for police stations.
   - Section 33 Grievance Application to Employer under Bangladesh Labour Act.
   - Printable formatting and 1-click clipboard copy.
+
+### 10. 📚 Legal Awareness & Educational Hub (`/awareness` & `/awareness/:type/:id`)
+- Bilingual **Legal Dictionary** (24 core Bangladesh legal terms with real-world examples), **Citizen Rights Articles** (10 practical guides), and **Step-by-Step Procedural Guides** (10 actionable walkthroughs across 10 legal categories).
+- Live search autocomplete across terms, articles, and guides, with bookmarking to the Saved Vault, direct specialist advocate recommendations, and one-click AI Assistant deep links.
+
+### 11. 📂 Client Case Tracking System (`/case-tracking`)
+- Real-time legal case timeline tracker with status milestones (**Under Review**, **Investigation / Filing**, **Hearing / Ongoing**, **Resolved**), case notes, court dates, and assigned advocate visibility.
+
+### 12. 🏛️ Bangladesh All Courts Directory (`/courts`)
+- Searchable directory of Bangladesh's judiciary — Supreme Court (Appellate & High Court Divisions), District & Sessions Judge Courts, Metropolitan Magistrates, Cyber Tribunals, Nari o Shishu Nirjatan Daman Tribunals, and Labour Courts — with jurisdiction details and filing guidance.
 
 ---
 
