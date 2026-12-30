@@ -356,16 +356,22 @@ export default function AwarenessDetailPage() {
 
             {/* Real-Life Practical Example */}
             {(item.example || item.exampleBn) && (
-              <div className="bg-amber-50/70 rounded-3xl p-6 sm:p-7 border border-amber-200 space-y-3">
-                <h2 className="font-serif font-bold text-base sm:text-lg text-amber-900 flex items-center gap-2">
-                  <Lightbulb className="w-5 h-5 text-amber-600" />
+              <div
+                className={`rounded-3xl p-6 sm:p-7 border space-y-3 ${
+                  isDark
+                    ? 'bg-amber-950/45 border-amber-500/35'
+                    : 'bg-amber-50 border-amber-200'
+                }`}
+              >
+                <h2 className={`font-serif font-bold text-base sm:text-lg flex items-center gap-2 ${isDark ? 'text-amber-300' : 'text-amber-900'}`}>
+                  <Lightbulb className={`w-5 h-5 ${isDark ? 'text-amber-400' : 'text-amber-600'}`} />
                   <span>{lang === 'bn' ? 'বাস্তব জীবনের উদাহরণ (সহজে বুঝুন)' : 'Real-Life Practical Example'}</span>
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                <p className={`text-xs sm:text-sm leading-relaxed ${isDark ? 'text-slate-100' : 'text-slate-800'}`}>
                   {lang === 'bn' ? item.exampleBn || item.example : item.example}
                 </p>
                 {item.example && item.exampleBn && (
-                  <p className="text-xs text-slate-600 pt-2 border-t border-amber-200/70 font-bangla leading-relaxed">
+                  <p className={`text-xs pt-2 border-t font-bangla leading-relaxed ${isDark ? 'border-amber-500/25 text-slate-300' : 'border-amber-200/80 text-slate-700'}`}>
                     {lang === 'bn' ? item.example : item.exampleBn}
                   </p>
                 )}
@@ -430,12 +436,18 @@ export default function AwarenessDetailPage() {
 
             {/* Practical Everyday Example */}
             {(item.practicalExample || item.practicalExampleBn) && (
-              <div className="bg-amber-50/70 rounded-3xl p-6 sm:p-7 border border-amber-200 space-y-2.5">
-                <h2 className="font-serif font-bold text-base sm:text-lg text-amber-900 flex items-center gap-2">
-                  <Lightbulb className="w-5 h-5 text-amber-600" />
+              <div
+                className={`rounded-3xl p-6 sm:p-7 border space-y-2.5 ${
+                  isDark
+                    ? 'bg-amber-950/45 border-amber-500/35'
+                    : 'bg-amber-50 border-amber-200'
+                }`}
+              >
+                <h2 className={`font-serif font-bold text-base sm:text-lg flex items-center gap-2 ${isDark ? 'text-amber-300' : 'text-amber-900'}`}>
+                  <Lightbulb className={`w-5 h-5 ${isDark ? 'text-amber-400' : 'text-amber-600'}`} />
                   <span>{lang === 'bn' ? 'বাস্তব জীবনের উদাহরণ' : 'Everyday Practical Example'}</span>
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                <p className={`text-xs sm:text-sm leading-relaxed ${isDark ? 'text-slate-100' : 'text-slate-800'}`}>
                   {lang === 'bn' ? item.practicalExampleBn || item.practicalExample : item.practicalExample}
                 </p>
               </div>
@@ -511,12 +523,18 @@ export default function AwarenessDetailPage() {
 
             {/* Practical Example */}
             {(item.practicalExample || item.practicalExampleBn) && (
-              <div className="bg-amber-50/70 rounded-3xl p-6 border border-amber-200 space-y-2">
-                <h2 className="font-serif font-bold text-base text-amber-900 flex items-center gap-2">
-                  <Lightbulb className="w-5 h-5 text-amber-600" />
+              <div
+                className={`rounded-3xl p-6 border space-y-2 ${
+                  isDark
+                    ? 'bg-amber-950/45 border-amber-500/35'
+                    : 'bg-amber-50 border-amber-200'
+                }`}
+              >
+                <h2 className={`font-serif font-bold text-base flex items-center gap-2 ${isDark ? 'text-amber-300' : 'text-amber-900'}`}>
+                  <Lightbulb className={`w-5 h-5 ${isDark ? 'text-amber-400' : 'text-amber-600'}`} />
                   <span>{lang === 'bn' ? 'বাস্তব জীবনের উদাহরণ' : 'Real-Life Scenario Example'}</span>
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                <p className={`text-xs sm:text-sm leading-relaxed ${isDark ? 'text-slate-100' : 'text-slate-800'}`}>
                   {lang === 'bn' ? item.practicalExampleBn || item.practicalExample : item.practicalExample}
                 </p>
               </div>
