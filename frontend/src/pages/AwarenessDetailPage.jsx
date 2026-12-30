@@ -359,7 +359,7 @@ export default function AwarenessDetailPage() {
               <div
                 className={`rounded-3xl p-6 sm:p-7 border space-y-3 ${
                   isDark
-                    ? 'bg-amber-950/45 border-amber-500/35'
+                    ? 'bg-[#162820] border-amber-500/45'
                     : 'bg-amber-50 border-amber-200'
                 }`}
               >
@@ -439,7 +439,7 @@ export default function AwarenessDetailPage() {
               <div
                 className={`rounded-3xl p-6 sm:p-7 border space-y-2.5 ${
                   isDark
-                    ? 'bg-amber-950/45 border-amber-500/35'
+                    ? 'bg-[#162820] border-amber-500/45'
                     : 'bg-amber-50 border-amber-200'
                 }`}
               >
@@ -526,7 +526,7 @@ export default function AwarenessDetailPage() {
               <div
                 className={`rounded-3xl p-6 border space-y-2 ${
                   isDark
-                    ? 'bg-amber-950/45 border-amber-500/35'
+                    ? 'bg-[#162820] border-amber-500/45'
                     : 'bg-amber-50 border-amber-200'
                 }`}
               >

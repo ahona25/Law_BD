@@ -1017,7 +1017,7 @@ export default function AwarenessPage() {
                             <div
                               className={`p-3 rounded-xl border text-xs flex items-start gap-2 leading-relaxed ${
                                 isDark
-                                  ? 'bg-amber-950/50 border-amber-500/35 text-slate-100'
+                                  ? 'bg-[#162820] border-amber-500/45 text-slate-100'
                                   : 'bg-amber-50 border-amber-200 text-slate-800'
                               }`}
                             >

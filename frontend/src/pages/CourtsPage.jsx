@@ -50,7 +50,7 @@ function Highlight({ text = '', query = '' }) {
   return (
     <span>
       {text.slice(0, idx)}
-      <mark className="bg-amber-200 text-inherit rounded px-0.5">
+      <mark className="bg-amber-200 dark:bg-amber-600/45 text-slate-900 dark:text-amber-100 rounded px-0.5 font-semibold">
         {text.slice(idx, idx + query.length)}
       </mark>
       {text.slice(idx + query.length)}
