@@ -29,16 +29,18 @@ export default function BookingPage() {
   const [lawyer, setLawyer] = useState(null);
   const [loading, setLoading] = useState(true);
 
+  const todayDate = new Date().toISOString().split('T')[0];
+  const defaultTomorrow = new Date(Date.now() + 86400000).toISOString().split('T')[0];
 
-  const [step, setStep] = useState(1);
   const [consultationMode, setConsultationMode] = useState('Video Consultation');
-  const [selectedDate, setSelectedDate] = useState('2026-11-20');
+  const [selectedDate, setSelectedDate] = useState(defaultTomorrow);
   const [selectedSlot, setSelectedSlot] = useState('Tomorrow 3:00 PM');
   const [caseCategory, setCaseCategory] = useState('Land & Property');
   const [problemDescription, setProblemDescription] = useState('');
   const [documentName, setDocumentName] = useState('Deed_Khatian_Copy.pdf');
   const [paymentMethod, setPaymentMethod] = useState('bKash');
   const [submitting, setSubmitting] = useState(false);
+  const [formError, setFormError] = useState('');
   const [confirmedAppointment, setConfirmedAppointment] = useState(null);
 
   useEffect(() => {
@@ -72,13 +74,14 @@ export default function BookingPage() {
   };
 
   const handleBookingSubmit = async () => {
+    setFormError('');
     if (!problemDescription.trim()) {
-      alert('Please provide a brief summary of your legal matter.');
+      setFormError('Please provide a brief summary of your legal matter before confirming.');
       return;
     }
 
     if (!isAuthenticated) {
-      alert('Please sign in or use one of the demo logins in the navbar to confirm your booking.');
+      setFormError('Please sign in first to confirm your consultation booking.');
       navigate('/login');
       return;
     }
@@ -91,16 +94,18 @@ export default function BookingPage() {
         date: selectedDate,
         timeSlot: selectedSlot,
         caseCategory,
-        problemDescription,
+        problemDescription: problemDescription.trim(),
         paymentMethod,
-        documents: [documentName]
+        documents: documentName ? [documentName] : []
       });
 
       if (res.success) {
         setConfirmedAppointment(res.appointment);
+      } else {
+        setFormError(res.error || 'Booking failed. Please try again.');
       }
     } catch (err) {
-      alert(err.message || 'Booking failed');
+      setFormError(err.message || 'Booking failed. Please try again.');
     } finally {
       setSubmitting(false);
     }
@@ -210,6 +215,7 @@ export default function BookingPage() {
                 <label className="block text-xs font-semibold text-slate-600 mb-1">Preferred Date:</label>
                 <input
                   type="date"
+                  min={todayDate}
                   value={selectedDate}
                   onChange={(e) => setSelectedDate(e.target.value)}
                   className="w-full p-3 rounded-xl border border-slate-200 text-xs font-medium focus:outline-none focus:border-bdGreen-800"
@@ -265,14 +271,23 @@ export default function BookingPage() {
 
             <div>
               <label className="block text-xs font-semibold text-slate-600 mb-1">Attach Documents (Khatian, Deed, FIR, Cheque scan):</label>
-              <div className="p-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 flex items-center justify-between text-xs">
+              <div className="p-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 flex flex-wrap items-center justify-between gap-2 text-xs">
                 <div className="flex items-center gap-2 text-slate-600">
-                  <FileText className="w-4 h-4 text-bdGreen-700" />
-                  <span>{documentName}</span>
+                  <FileText className="w-4 h-4 text-bdGreen-700 shrink-0" />
+                  <span className="truncate max-w-xs">{documentName || 'No file selected'}</span>
                 </div>
-                <span className="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-semibold text-slate-600">
-                  Attached (Ready)
-                </span>
+                <label className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-200 hover:border-bdGreen-800 rounded-lg text-[11px] font-semibold text-slate-700 cursor-pointer transition-colors">
+                  <Upload className="w-3.5 h-3.5 text-bdGreen-700" />
+                  <span>Choose File</span>
+                  <input
+                    type="file"
+                    className="hidden"
+                    onChange={(e) => {
+                      const file = e.target.files?.[0];
+                      if (file) setDocumentName(file.name);
+                    }}
+                  />
+                </label>
               </div>
             </div>
           </div>
@@ -319,7 +334,13 @@ export default function BookingPage() {
           </div>
 
           {/* Confirmation Submit Button */}
-          <div className="pt-6 border-t border-slate-100">
+          <div className="pt-6 border-t border-slate-100 space-y-3">
+            {formError && (
+              <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-xs font-semibold text-bdRed-600 flex items-center gap-2">
+                <AlertCircle className="w-4 h-4 shrink-0" />
+                <span>{formError}</span>
+              </div>
+            )}
             <button
               onClick={handleBookingSubmit}
               disabled={submitting}
